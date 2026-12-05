@@ -2,6 +2,7 @@
 
 You are continuing a YouTube animation project. **Before doing anything, read these, completely and in this order:**
 0. **The WORK BOARD: `C:\Users\Mitul\OneDrive\Desktop\Turtel Things Studio\WORK-BOARD.md`**. It shows what each agent is doing right now. Claim a task there (IN PROGRESS + your files) before you start, and mark it DONE when finished. Never touch anything the other agent has claimed.
+0b. **`CLAUDE-HANDOFF-LOG.md` and `BIG-UPGRADE-PLAN.md`** (5 Dec 2026): everything Claude did and the big quality plan. Claude's account ends in Dec 2026; after that Antigravity follows these alone. Every agent adds an entry to the log after each piece of work.
 1. This file (`AGENTS.md`), then `IMPROVEMENTS-PLAN.md` (free upgrades; who builds what; every new video must use the upgrades listed under "UPGRADES READY").
 2. `MISTAKES-FIND.md`: the mistakes found in earlier videos, the CHARACTER BIBLE and the exact code patterns to use. Required for every agent.
 3. `CONTENT-PLAN-v2.md`, especially **"NEW DAILY FORMAT"** and the **daily calendar**. It is the schedule; it wins over older plans.
@@ -11,7 +12,7 @@ You are continuing a YouTube animation project. **Before doing anything, read th
 
 ## What this project is
 - Channel **Turtel Things Studio** (spelled "Turtel"). A paper-cutout animated jungle world hosted by **Turtel** the turtle, with Zip (rabbit), Mango (monkey), Pip (parrot), Ellie (elephant), Snooze (sloth) and Leo (lion). New animals are being added (see the plan).
-- **DAILY FORMAT (from 27 Nov 2026):** every day = **1 main video of about 5 minutes (4:30–5:30, 1920×1080) + 1 Short (1080×1920, 30–50 s) related to that main video** (its funniest moment re-staged for vertical, or a spin-off/teaser). The Short's "Related video" is that day's main video. Never repeat a topic or joke.
+- **DAILY FORMAT (from 27 Nov 2026, confirmed again by the owner on 5 Dec 2026: ALWAYS 1 main + 1 Short every day, never fewer mains):** every day = **1 main video of about 5 minutes (4:30–5:30, 1920×1080) + 1 Short (1080×1920, 30–50 s) related to that main video** (its funniest moment re-staged for vertical, or a spin-off/teaser). The Short's "Related video" is that day's main video. Never repeat a topic or joke.
 - **"Make today's video"** means: find today's date in the calendar in `CONTENT-PLAN-v2.md`, check `Videos/` for what is already made, research this week's trends, write a script that can go viral, then build both videos, both thumbnails and the upload text, check still frames, render, and file everything in today's folder. If the calendar has no good topic, research trends and add one yourself.
 
 ## Where things are

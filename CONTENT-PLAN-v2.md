@@ -1,5 +1,7 @@
 # Turtel Things Studio: content plan v2 (Shorts-first)
 
+> **5 Dec 2026, owner confirmed: ALWAYS 1 main video (~5 min) + 1 Short EVERY day. Never fewer mains.**
+
 > **UPDATE 27 Nov 2026: the format is now DAILY 1-minute Main + 1 related Short. See "NEW DAILY FORMAT" and the calendar below. Where older rules here disagree, the daily format wins.**
 
 **Replaces the old 30-day calendar and formats in the production guide (section 4). Day 1 and Day 2 stay as they are.**

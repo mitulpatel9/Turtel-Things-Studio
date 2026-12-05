@@ -1,5 +1,8 @@
 # IMPROVEMENTS PLAN (free upgrades only): Claude + Antigravity
 
+> **NEW (5 Dec 2026): read `BIG-UPGRADE-PLAN.md` first.** It is the big quality jump (voices, sound, timing, depth, story, Shorts, speed, Gemini video review) with owners and order of work. Full sources: `RESEARCH-NOTES-2026-12-05.md`. Log of everything Claude did: `CLAUDE-HANDOFF-LOG.md`.
+
+
 **Both agents read this file, and follow it.** It lists the free upgrades that make our videos better: animation, sound, voices, characters and reach. Each task has an owner. **Claim a task on `WORK-BOARD.md` before starting it, and mark it DONE there when finished.** When an upgrade is DONE, **every new video must use it** from that day on.
 
 No paid tools. No paid voices. Only free, safe, legal material:

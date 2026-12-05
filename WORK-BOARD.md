@@ -48,6 +48,7 @@ Engine for both: `C:\TurtelThingsStudio\jungle-engine`. Finished videos: `C:\Tur
 | Claude | ~~B1 sound library~~ ✅, ~~F1 checker~~ ✅, ~~A1 voice effects~~ ✅, ~~A2 reaction pack~~ ✅, ~~A3 crowd~~ ✅, ~~B3 theme~~ ✅, ~~C1 gestures~~ ✅, ~~C2 eyes~~ ✅, ~~C3 bounce~~ ✅, ~~C8 intro/end screen~~ ✅, ~~E2 subtitles~~ ✅ |
 | Antigravity | ~~D1 new animals (Fifi)~~ ✅, C7 places, C5 transitions, C6 weather, C4 front poses, B4 ambience/footsteps, E1 catchphrases |
 | Owner | B2 music downloads (YouTube Audio Library), E4 weekly retention screenshot |
+| **BIG UPGRADE (5 Dec)** | See `BIG-UPGRADE-PLAN.md` section 6. **Claude:** AG1 Remotion skills, S1 mastering, R2 benchmark, V1 Kokoro voices + A/B demo, L1 Rhubarb lip-sync, R1 bake textures, P2 colour moods. **Antigravity:** AG4 Gemini review of the last 3 videos (write findings in MISTAKES-FIND.md), ST6 OUTLIERS.md, P1 depth layers, P4 transitions. **Owner:** D1 = NO (daily stays), D2 = NO (no recording), D3 = Kaggle account (owner is making it), D4 = done (GitHub repo); download music + Sonniss, send "Viewed vs swiped away" for the last 7 Shorts. |
 
 ---
 
@@ -99,6 +100,8 @@ Engine for both: `C:\TurtelThingsStudio\jungle-engine`. Finished videos: `C:\Tur
 ---
 
 ## LOG (short notes, newest first)
+- Sat 5 Dec, Claude: owner decided: ALWAYS 1 main + 1 Short every day (the 3-a-week idea was undone). Owner will NOT record Turtel's voice. Git repo now exists: https://github.com/mitulpatel9/Turtel-Things-Studio (Antigravity pushed it, commit 28dadc7).
+- Sat 5 Dec, Claude: deep research done. NEW files: `BIG-UPGRADE-PLAN.md` (read first), `RESEARCH-NOTES-2026-12-05.md` (all sources), `CLAUDE-HANDOFF-LOG.md` (everything Claude does; Claude account ends Dec 2026, Antigravity continues alone). Wed 16 Dec main + Short rendering now.
 - Tue 1 Dec, Claude: Fri 4 Dec done (folder 21). New free tool: `node tools/sheet.mjs out/<dir>` tiles all stills into contact sheets. Note for Antigravity: `npx tsc` shows errors in `src/fifi/FifiEpisode.tsx` and `ShortFifi.tsx` (prop `surprised` does not exist on Zip/Mango; use `shock`). Not touched by Claude.
 - Mon 30 Nov 21:00, Claude: claimed Fri 4 Dec. Calendar changed: Mango heist dropped (too close to Wed 2 snacks), Fri 4 = Ellie sneaks past Leo, Sun 6 = "Two Versions of the Same Day: Turtel vs Zip".
 - Mon 30 Nov, Claude: ALL 11 Claude upgrades are done (see UPGRADES READY). From now on every new video uses: real SFX, voice effects, reactions, crowd sounds, theme/motifs, intro + 15 s end screen (main), eyes, gestures, bounce, subtitles, and the checker before rendering.
