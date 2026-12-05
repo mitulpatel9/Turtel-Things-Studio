@@ -1,0 +1,423 @@
+{
+  "duration": 30,
+  "lines": [
+    {
+      "who": "pip",
+      "text": "Round one! What terrifying beast is this?!",
+      "s": 0.4,
+      "e": 3.534
+    },
+    {
+      "who": "zip",
+      "text": "A deadly viper! I win!",
+      "s": 3.8,
+      "e": 6.239
+    },
+    {
+      "who": "turtel",
+      "text": "I pulled a muscle.",
+      "s": 6.5,
+      "e": 7.456
+    },
+    {
+      "who": "mango",
+      "text": "IT'S A 50-FOOT MONSTER! RUN!",
+      "s": 8.4,
+      "e": 11.386
+    },
+    {
+      "who": "zip",
+      "text": "IT WANTS OUR SNACKS!",
+      "s": 11,
+      "e": 12.43
+    },
+    {
+      "who": "pip",
+      "text": "Fear my majestic aura.",
+      "s": 13.2,
+      "e": 14.655
+    },
+    {
+      "who": "pip",
+      "text": "Final round! WHAT. IS. THIS?!",
+      "s": 15.6,
+      "e": 19.785
+    },
+    {
+      "who": "zip",
+      "text": "A hairy coconut!",
+      "s": 18.6,
+      "e": 19.805
+    },
+    {
+      "who": "mango",
+      "text": "A bag of moldy mangos!",
+      "s": 20.2,
+      "e": 21.78
+    },
+    {
+      "who": "snooze",
+      "text": "Five more minutes...",
+      "s": 25,
+      "e": 27.176
+    },
+    {
+      "who": "pip",
+      "text": "He's been hanging there since Tuesday.",
+      "s": 27.4,
+      "e": 29.147
+    }
+  ],
+  "words": [
+    {
+      "w": "Round",
+      "n": "round",
+      "who": "pip",
+      "s": 0.491,
+      "e": 0.829
+    },
+    {
+      "w": "one",
+      "n": "one",
+      "who": "pip",
+      "s": 0.839,
+      "e": 1.239
+    },
+    {
+      "w": "What",
+      "n": "what",
+      "who": "pip",
+      "s": 1.937,
+      "e": 2.121
+    },
+    {
+      "w": "terrifying",
+      "n": "terrifying",
+      "who": "pip",
+      "s": 2.132,
+      "e": 2.664
+    },
+    {
+      "w": "beast",
+      "n": "beast",
+      "who": "pip",
+      "s": 2.675,
+      "e": 2.961
+    },
+    {
+      "w": "is",
+      "n": "is",
+      "who": "pip",
+      "s": 2.972,
+      "e": 3.084
+    },
+    {
+      "w": "this",
+      "n": "this",
+      "who": "pip",
+      "s": 3.095,
+      "e": 3.443
+    },
+    {
+      "w": "A",
+      "n": "a",
+      "who": "zip",
+      "s": 3.892,
+      "e": 4.019
+    },
+    {
+      "w": "deadly",
+      "n": "deadly",
+      "who": "zip",
+      "s": 4.03,
+      "e": 4.411
+    },
+    {
+      "w": "viper",
+      "n": "viper",
+      "who": "zip",
+      "s": 4.422,
+      "e": 4.92
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "zip",
+      "s": 5.643,
+      "e": 5.802
+    },
+    {
+      "w": "win",
+      "n": "win",
+      "who": "zip",
+      "s": 5.813,
+      "e": 6.183
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "turtel",
+      "s": 6.606,
+      "e": 6.66
+    },
+    {
+      "w": "pulled",
+      "n": "pulled",
+      "who": "turtel",
+      "s": 6.673,
+      "e": 6.872
+    },
+    {
+      "w": "a",
+      "n": "a",
+      "who": "turtel",
+      "s": 6.886,
+      "e": 6.912
+    },
+    {
+      "w": "muscle",
+      "n": "muscle",
+      "who": "turtel",
+      "s": 6.926,
+      "e": 7.351
+    },
+    {
+      "w": "IT'S",
+      "n": "its",
+      "who": "mango",
+      "s": 8.495,
+      "e": 8.723
+    },
+    {
+      "w": "A",
+      "n": "a",
+      "who": "mango",
+      "s": 8.745,
+      "e": 8.825
+    },
+    {
+      "w": "50-FOOT MONSTER",
+      "n": "50footmonster",
+      "who": "mango",
+      "s": 8.848,
+      "e": 9.995
+    },
+    {
+      "w": "RUN",
+      "n": "run",
+      "who": "mango",
+      "s": 10.786,
+      "e": 11.286
+    },
+    {
+      "w": "IT",
+      "n": "it",
+      "who": "zip",
+      "s": 11.092,
+      "e": 11.241
+    },
+    {
+      "w": "WANTS",
+      "n": "wants",
+      "who": "zip",
+      "s": 11.251,
+      "e": 11.58
+    },
+    {
+      "w": "OUR",
+      "n": "our",
+      "who": "zip",
+      "s": 11.59,
+      "e": 11.707
+    },
+    {
+      "w": "SNACKS",
+      "n": "snacks",
+      "who": "zip",
+      "s": 11.717,
+      "e": 12.311
+    },
+    {
+      "w": "Fear",
+      "n": "fear",
+      "who": "pip",
+      "s": 13.291,
+      "e": 13.557
+    },
+    {
+      "w": "my",
+      "n": "my",
+      "who": "pip",
+      "s": 13.568,
+      "e": 13.691
+    },
+    {
+      "w": "majestic",
+      "n": "majestic",
+      "who": "pip",
+      "s": 13.701,
+      "e": 14.182
+    },
+    {
+      "w": "aura",
+      "n": "aura",
+      "who": "pip",
+      "s": 14.193,
+      "e": 14.582
+    },
+    {
+      "w": "Final",
+      "n": "final",
+      "who": "pip",
+      "s": 15.691,
+      "e": 16.121
+    },
+    {
+      "w": "round",
+      "n": "round",
+      "who": "pip",
+      "s": 16.132,
+      "e": 16.552
+    },
+    {
+      "w": "WHAT",
+      "n": "what",
+      "who": "pip",
+      "s": 17.25,
+      "e": 17.649
+    },
+    {
+      "w": "IS",
+      "n": "is",
+      "who": "pip",
+      "s": 18.346,
+      "e": 18.643
+    },
+    {
+      "w": "THIS",
+      "n": "this",
+      "who": "pip",
+      "s": 19.35,
+      "e": 19.709
+    },
+    {
+      "w": "A",
+      "n": "a",
+      "who": "zip",
+      "s": 18.692,
+      "e": 18.767
+    },
+    {
+      "w": "hairy",
+      "n": "hairy",
+      "who": "zip",
+      "s": 18.777,
+      "e": 19.169
+    },
+    {
+      "w": "coconut",
+      "n": "coconut",
+      "who": "zip",
+      "s": 19.18,
+      "e": 19.773
+    },
+    {
+      "w": "A",
+      "n": "a",
+      "who": "mango",
+      "s": 20.295,
+      "e": 20.409
+    },
+    {
+      "w": "bag",
+      "n": "bag",
+      "who": "mango",
+      "s": 20.432,
+      "e": 20.693
+    },
+    {
+      "w": "of",
+      "n": "of",
+      "who": "mango",
+      "s": 20.705,
+      "e": 20.795
+    },
+    {
+      "w": "moldy",
+      "n": "moldy",
+      "who": "mango",
+      "s": 20.818,
+      "e": 21.125
+    },
+    {
+      "w": "mangos",
+      "n": "mangos",
+      "who": "mango",
+      "s": 21.148,
+      "e": 21.705
+    },
+    {
+      "w": "Five",
+      "n": "five",
+      "who": "snooze",
+      "s": 25.136,
+      "e": 25.847
+    },
+    {
+      "w": "more",
+      "n": "more",
+      "who": "snooze",
+      "s": 25.869,
+      "e": 26.235
+    },
+    {
+      "w": "minutes",
+      "n": "minutes",
+      "who": "snooze",
+      "s": 26.257,
+      "e": 27.097
+    },
+    {
+      "w": "He's",
+      "n": "hes",
+      "who": "pip",
+      "s": 27.491,
+      "e": 27.665
+    },
+    {
+      "w": "been",
+      "n": "been",
+      "who": "pip",
+      "s": 27.675,
+      "e": 27.798
+    },
+    {
+      "w": "hanging",
+      "n": "hanging",
+      "who": "pip",
+      "s": 27.809,
+      "e": 28.116
+    },
+    {
+      "w": "there",
+      "n": "there",
+      "who": "pip",
+      "s": 28.126,
+      "e": 28.229
+    },
+    {
+      "w": "since",
+      "n": "since",
+      "who": "pip",
+      "s": 28.239,
+      "e": 28.516
+    },
+    {
+      "w": "Tuesday",
+      "n": "tuesday",
+      "who": "pip",
+      "s": 28.526,
+      "e": 29.079
+    }
+  ]
+}

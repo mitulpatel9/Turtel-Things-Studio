@@ -1,0 +1,93 @@
+{
+  "title": "When You Tell Zip to Take It Slow",
+  "duration": 34,
+  "voices": {
+    "turtel": [
+      "en-US-AndrewNeural",
+      {
+        "rate": "-6%",
+        "pitch": "-2Hz"
+      }
+    ],
+    "zip": [
+      "en-US-AnaNeural",
+      {
+        "rate": "+18%",
+        "pitch": "+6Hz"
+      }
+    ],
+    "mango": [
+      "en-US-GuyNeural",
+      {
+        "rate": "+10%",
+        "pitch": "+14Hz"
+      }
+    ],
+    "pip": [
+      "en-GB-MaisieNeural",
+      {
+        "rate": "+22%",
+        "pitch": "+12Hz"
+      }
+    ],
+    "snooze": [
+      "en-US-GuyNeural",
+      {
+        "rate": "-42%",
+        "pitch": "-14Hz"
+      }
+    ]
+  },
+  "lines": [
+    [
+      "turtel",
+      "Zip. Today, try to take it slow. Okay?",
+      0.6
+    ],
+    [
+      "zip",
+      "Slow. Got it. Super slow.",
+      4.4
+    ],
+    [
+      "pip",
+      "That was three laps!",
+      9.8
+    ],
+    [
+      "zip",
+      "Slow laps!",
+      11.3
+    ],
+    [
+      "mango",
+      "Here. Eat it slowly.",
+      12.8
+    ],
+    [
+      "zip",
+      "Delicious. Very slow.",
+      15.4
+    ],
+    [
+      "snooze",
+      "Rookie.",
+      19.6
+    ],
+    [
+      "turtel",
+      "Okay. Just stand still for ten seconds.",
+      23
+    ],
+    [
+      "zip",
+      "One... second... THIS IS TORTURE!",
+      26.4
+    ],
+    [
+      "turtel",
+      "New record.",
+      30.6
+    ]
+  ]
+}

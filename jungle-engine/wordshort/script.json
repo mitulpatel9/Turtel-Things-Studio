@@ -1,0 +1,27 @@
+{
+ "title": "...and Won't Stop Saying It (Short)",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["pip", "Actually...", 0.4],
+   ["zip", "Here we go.", 1.8],
+   ["pip", "Actually, rabbit teeth never stop growing.", 3.6],
+   ["mango", "Pip, I'm eating.", 8.4],
+   ["pip", "Actually, you're chewing.", 10.4],
+   ["ellie", "Good morning, Pip!", 13.4],
+   ["pip", "Actually, it's afternoon.", 15.6],
+   ["turtel", "Pip, please.", 18.8],
+   ["pip", "Actually, turtles can't take off their shells.", 20.6],
+   ["turtel", "I KNOW.", 25.2],
+   ["snooze", "Pip... actually...", 27.0],
+   ["snooze", "I'm... asleep.", 32.4]
+  ]}
+ ]
+}

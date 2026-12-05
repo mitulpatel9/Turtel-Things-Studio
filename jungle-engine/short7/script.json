@@ -1,0 +1,24 @@
+{
+  "title": "Guess the Jungle Animal by Its Shadow",
+  "duration": 30.0,
+  "voices": {
+    "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+    "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+    "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+    "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+    "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+  },
+  "lines": [
+    ["pip", "Round one! What terrifying beast is this?!", 0.4],
+    ["zip", "A deadly viper! I win!", 3.8],
+    ["turtel", "I pulled a muscle.", 6.5],
+    ["mango", "IT'S A 50-FOOT MONSTER! RUN!", 8.4],
+    ["zip", "IT WANTS OUR SNACKS!", 11.0],
+    ["pip", "Fear my majestic aura.", 13.2],
+    ["pip", "Final round! WHAT. IS. THIS?!", 15.6],
+    ["zip", "A hairy coconut!", 18.6],
+    ["mango", "A bag of moldy mangos!", 20.2],
+    ["snooze", "Five more minutes...", 25.0],
+    ["pip", "He's been hanging there since Tuesday.", 27.4]
+  ]
+}

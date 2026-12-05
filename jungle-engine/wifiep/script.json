@@ -1,0 +1,482 @@
+{
+ "title": "The Day the Jungle Wi-Fi Died (5:00)",
+ "voices": {
+  "turtel": [
+   "en-US-AndrewNeural",
+   {
+    "rate": "-6%",
+    "pitch": "-2Hz"
+   }
+  ],
+  "zip": [
+   "en-US-AnaNeural",
+   {
+    "rate": "+18%",
+    "pitch": "+6Hz"
+   }
+  ],
+  "mango": [
+   "en-US-GuyNeural",
+   {
+    "rate": "+10%",
+    "pitch": "+14Hz"
+   }
+  ],
+  "pip": [
+   "en-GB-MaisieNeural",
+   {
+    "rate": "+22%",
+    "pitch": "+12Hz"
+   }
+  ],
+  "ellie": [
+   "en-US-JennyNeural",
+   {
+    "rate": "-10%",
+    "pitch": "-8Hz"
+   }
+  ],
+  "snooze": [
+   "en-US-GuyNeural",
+   {
+    "rate": "-42%",
+    "pitch": "-14Hz"
+   }
+  ],
+  "leo": [
+   "en-US-ChristopherNeural",
+   {
+    "rate": "-4%",
+    "pitch": "-2Hz"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cold",
+   "dur": 14,
+   "lines": [
+    [
+     "pip",
+     "Good morning, followers! Today we",
+     0.4
+    ],
+    [
+     "pip",
+     "NOOOO!",
+     3.4
+    ],
+    [
+     "zip",
+     "My game! I was on level ninety-nine!",
+     5
+    ],
+    [
+     "mango",
+     "My videos!",
+     8.6
+    ],
+    [
+     "ellie",
+     "My... soup recipe.",
+     10.4
+    ]
+   ]
+  },
+  {
+   "id": "panic",
+   "dur": 22,
+   "lines": [
+    [
+     "turtel",
+     "Okay. Everybody breathe.",
+     0.8
+    ],
+    [
+     "zip",
+     "I can't breathe without Wi-Fi!",
+     3
+    ],
+    [
+     "pip",
+     "My followers! All three of them!",
+     5.8
+    ],
+    [
+     "mango",
+     "We'll have to... TALK to each other?",
+     9
+    ],
+    [
+     "ellie",
+     "Like animals?",
+     12.6
+    ],
+    [
+     "turtel",
+     "We ARE animals.",
+     14.2
+    ],
+    [
+     "turtel",
+     "Nobody panic. We fix it together.",
+     17
+    ]
+   ]
+  },
+  {
+   "id": "mango",
+   "dur": 30,
+   "lines": [
+    [
+     "mango",
+     "Leave it to me. I'm basically an expert.",
+     1
+    ],
+    [
+     "mango",
+     "Step one. Turn it off...",
+     7
+    ],
+    [
+     "mango",
+     "...and on again!",
+     10.2
+    ],
+    [
+     "turtel",
+     "Mango. That's a coconut.",
+     16.4
+    ],
+    [
+     "mango",
+     "A very WET coconut. Fixed?",
+     19.4
+    ],
+    [
+     "pip",
+     "Still nothing.",
+     23.2
+    ],
+    [
+     "mango",
+     "Then it's broken. Not my fault.",
+     25.2
+    ]
+   ]
+  },
+  {
+   "id": "zip",
+   "dur": 30,
+   "lines": [
+    [
+     "zip",
+     "Higher means more signal! Everybody knows that!",
+     0.8
+    ],
+    [
+     "zip",
+     "One bar! I got ONE BAR!",
+     9.6
+    ],
+    [
+     "zip",
+     "Loading... loading...",
+     13
+    ],
+    [
+     "zip",
+     "Still loading.",
+     21
+    ],
+    [
+     "turtel",
+     "Zip! Are you okay?",
+     23
+    ],
+    [
+     "zip",
+     "I saw the Wi-Fi. It was beautiful.",
+     25.4
+    ]
+   ]
+  },
+  {
+   "id": "pip",
+   "dur": 24,
+   "lines": [
+    [
+     "pip",
+     "Fine. I'll BE the Wi-Fi!",
+     0.8
+    ],
+    [
+     "pip",
+     "Beep. Boop. Bzzzt!",
+     3.8
+    ],
+    [
+     "ellie",
+     "Anything?",
+     8.6
+    ],
+    [
+     "mango",
+     "Nope.",
+     9.8
+    ],
+    [
+     "pip",
+     "Try standing on one leg!",
+     11.6
+    ],
+    [
+     "ellie",
+     "Still nothing. But my balance is great.",
+     17.2
+    ]
+   ]
+  },
+  {
+   "id": "hill",
+   "dur": 40,
+   "lines": [
+    [
+     "ellie",
+     "I have an idea. Higher ground. Hop on!",
+     0.6
+    ],
+    [
+     "zip",
+     "Faster, Ellie!",
+     6
+    ],
+    [
+     "ellie",
+     "I'm an elephant. Not a lift.",
+     8
+    ],
+    [
+     "leo",
+     "No signal up here either.",
+     13.4
+    ],
+    [
+     "turtel",
+     "Leo? How long have you been up here?",
+     16
+    ],
+    [
+     "leo",
+     "Since Tuesday.",
+     19.2
+    ],
+    [
+     "zip",
+     "It's SATURDAY!",
+     20.8
+    ],
+    [
+     "ellie",
+     "Wait. My trunk. I'm an antenna!",
+     23
+    ],
+    [
+     "pip",
+     "Two bars! Nobody move!",
+     27.8
+    ],
+    [
+     "ellie",
+     "I think... I'm going to... ACHOO!",
+     30.5
+    ]
+   ]
+  },
+  {
+   "id": "sad",
+   "dur": 24,
+   "lines": [
+    [
+     "mango",
+     "I miss my videos.",
+     1.8
+    ],
+    [
+     "zip",
+     "I miss level ninety-nine.",
+     4.4
+    ],
+    [
+     "pip",
+     "I miss my three followers.",
+     7.2
+    ],
+    [
+     "ellie",
+     "Has anyone seen Snooze today?",
+     10.6
+    ],
+    [
+     "mango",
+     "Now that you mention it... no.",
+     13.4
+    ],
+    [
+     "turtel",
+     "Wait. Look. The cable.",
+     17
+    ],
+    [
+     "turtel",
+     "Let's follow it.",
+     20.4
+    ]
+   ]
+  },
+  {
+   "id": "follow",
+   "dur": 36,
+   "lines": [
+    [
+     "zip",
+     "I'll find it first!",
+     1
+    ],
+    [
+     "zip",
+     "Which way is first?",
+     4.8
+    ],
+    [
+     "turtel",
+     "Slow and steady. Follow the cable.",
+     7
+    ],
+    [
+     "mango",
+     "The cable goes INTO the river?!",
+     12.6
+    ],
+    [
+     "ellie",
+     "Who puts a cable in a river?",
+     15.8
+    ],
+    [
+     "turtel",
+     "Someone very lazy.",
+     18.6
+    ],
+    [
+     "zip",
+     "I hear something...",
+     27.2
+    ],
+    [
+     "pip",
+     "It's a snoring bush!",
+     30.6
+    ]
+   ]
+  },
+  {
+   "id": "reveal",
+   "dur": 30,
+   "lines": [
+    [
+     "zip",
+     "SNOOZE! You're lying on the cable!",
+     1.4
+    ],
+    [
+     "snooze",
+     "It's... comfy.",
+     5
+    ],
+    [
+     "turtel",
+     "Snooze. How long have you been here?",
+     8.8
+    ],
+    [
+     "snooze",
+     "Since... the Wi-Fi... went down.",
+     12
+    ],
+    [
+     "mango",
+     "That's because YOU took it down!",
+     17.4
+    ],
+    [
+     "snooze",
+     "...Oh.",
+     20.8
+    ],
+    [
+     "pip",
+     "So... we just move him?",
+     25.6
+    ]
+   ]
+  },
+  {
+   "id": "play",
+   "dur": 30,
+   "lines": [
+    [
+     "turtel",
+     "Wait. Let him sleep.",
+     0.8
+    ],
+    [
+     "turtel",
+     "Today we climbed, flew, fell and laughed. All without Wi-Fi.",
+     3
+    ],
+    [
+     "zip",
+     "Huh. That was actually fun.",
+     8.6
+    ],
+    [
+     "mango",
+     "I even got a bath!",
+     11.4
+    ],
+    [
+     "turtel",
+     "So... let's just play!",
+     13.9
+    ],
+    [
+     "turtel",
+     "Best. Day. Ever.",
+     26.4
+    ]
+   ]
+  },
+  {
+   "id": "button",
+   "dur": 20,
+   "lines": [
+    [
+     "pip",
+     "It's BACK!",
+     2
+    ],
+    [
+     "zip",
+     "Forty-seven HOURS?!",
+     6.8
+    ],
+    [
+     "snooze",
+     "Perfect.",
+     9.4
+    ]
+   ]
+  }
+ ]
+}

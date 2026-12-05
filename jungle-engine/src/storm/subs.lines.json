@@ -1,0 +1,327 @@
+[
+ {
+  "id": "1",
+  "who": "pip",
+  "text": "MY NEST!"
+ },
+ {
+  "id": "2",
+  "who": "zip",
+  "text": "Hold on, Pip!"
+ },
+ {
+  "id": "3",
+  "who": "turtel",
+  "text": "Everyone! Big storm tonight!"
+ },
+ {
+  "id": "4",
+  "who": "turtel",
+  "text": "The storm is coming fast."
+ },
+ {
+  "id": "5",
+  "who": "pip",
+  "text": "My whole family's nest is up there!"
+ },
+ {
+  "id": "6",
+  "who": "ellie",
+  "text": "And the eggs! The little eggs!"
+ },
+ {
+  "id": "7",
+  "who": "mango",
+  "text": "We have to save every nest."
+ },
+ {
+  "id": "8",
+  "who": "zip",
+  "text": "I'll check on Snooze!"
+ },
+ {
+  "id": "9",
+  "who": "zip",
+  "text": "He's asleep. Of course he's asleep."
+ },
+ {
+  "id": "10",
+  "who": "turtel",
+  "text": "Let him sleep. Let's go!"
+ },
+ {
+  "id": "11",
+  "who": "ellie",
+  "text": "I'll be the umbrella!"
+ },
+ {
+  "id": "12",
+  "who": "pip",
+  "text": "Ellie, you're a hero!"
+ },
+ {
+  "id": "13",
+  "who": "mango",
+  "text": "Uh oh. Big wind!"
+ },
+ {
+  "id": "14",
+  "who": "ellie",
+  "text": "Whoa! Whoa! WHOA!"
+ },
+ {
+  "id": "15",
+  "who": "zip",
+  "text": "Ellie's flying!"
+ },
+ {
+  "id": "16",
+  "who": "ellie",
+  "text": "I'm not flying. I'm... hovering."
+ },
+ {
+  "id": "17",
+  "who": "turtel",
+  "text": "New plan. Bring the nests down!"
+ },
+ {
+  "id": "18",
+  "who": "pip",
+  "text": "Carefully! Carefully!"
+ },
+ {
+  "id": "19",
+  "who": "mango",
+  "text": "The river is rising!"
+ },
+ {
+  "id": "20",
+  "who": "pip",
+  "text": "NO! The eggs are floating away!"
+ },
+ {
+  "id": "21",
+  "who": "zip",
+  "text": "I'll grab them! I'm fast!"
+ },
+ {
+  "id": "22",
+  "who": "zip",
+  "text": "Fast on land. Not in water!"
+ },
+ {
+  "id": "23",
+  "who": "turtel",
+  "text": "I'll swim!"
+ },
+ {
+  "id": "24",
+  "who": "ellie",
+  "text": "Turtel... what are those eyes?"
+ },
+ {
+  "id": "25",
+  "who": "mango",
+  "text": "CROCODILE!!"
+ },
+ {
+  "id": "26",
+  "who": "coco",
+  "text": "Um... hi. Is this... yours?"
+ },
+ {
+  "id": "27",
+  "who": "pip",
+  "text": "My eggs!"
+ },
+ {
+  "id": "28",
+  "who": "coco",
+  "text": "I didn't eat them. Promise."
+ },
+ {
+  "id": "29",
+  "who": "zip",
+  "text": "You have a LOT of teeth."
+ },
+ {
+  "id": "30",
+  "who": "coco",
+  "text": "I know. Sorry about the teeth."
+ },
+ {
+  "id": "31",
+  "who": "ellie",
+  "text": "He's... polite?"
+ },
+ {
+  "id": "32",
+  "who": "turtel",
+  "text": "Thank you, friend!"
+ },
+ {
+  "id": "33",
+  "who": "coco",
+  "text": "Everyone always runs away from me."
+ },
+ {
+  "id": "34",
+  "who": "coco",
+  "text": "I'll go now."
+ },
+ {
+  "id": "35",
+  "who": "pip",
+  "text": "Wait! The big tree is falling!"
+ },
+ {
+  "id": "36",
+  "who": "turtel",
+  "text": "There are six more nests up there."
+ },
+ {
+  "id": "37",
+  "who": "zip",
+  "text": "And the river is between us!"
+ },
+ {
+  "id": "38",
+  "who": "mango",
+  "text": "We'll never carry them all in time."
+ },
+ {
+  "id": "39",
+  "who": "pip",
+  "text": "COCO! Come back!"
+ },
+ {
+  "id": "40",
+  "who": "coco",
+  "text": "Me?"
+ },
+ {
+  "id": "41",
+  "who": "pip",
+  "text": "You carried my eggs so gently."
+ },
+ {
+  "id": "42",
+  "who": "coco",
+  "text": "Crocodile moms carry their babies in their mouths. Very gently."
+ },
+ {
+  "id": "43",
+  "who": "turtel",
+  "text": "Then you're the one who can do this."
+ },
+ {
+  "id": "44",
+  "who": "coco",
+  "text": "I'll try!"
+ },
+ {
+  "id": "45",
+  "who": "zip",
+  "text": "Let's GO, team!"
+ },
+ {
+  "id": "46",
+  "who": "mango",
+  "text": "Nest one!"
+ },
+ {
+  "id": "47",
+  "who": "ellie",
+  "text": "Got it! To Coco!"
+ },
+ {
+  "id": "48",
+  "who": "coco",
+  "text": "Mm-hmm!"
+ },
+ {
+  "id": "49",
+  "who": "zip",
+  "text": "Nest two, three, four!"
+ },
+ {
+  "id": "50",
+  "who": "pip",
+  "text": "Left, Coco! Now right!"
+ },
+ {
+  "id": "51",
+  "who": "turtel",
+  "text": "Last nest! Hurry!"
+ },
+ {
+  "id": "52",
+  "who": "mango",
+  "text": "Jump, nest! I mean... catch!"
+ },
+ {
+  "id": "53",
+  "who": "coco",
+  "text": "Got it!"
+ },
+ {
+  "id": "54",
+  "who": "ellie",
+  "text": "Everyone is safe!"
+ },
+ {
+  "id": "55",
+  "who": "pip",
+  "text": "The storm is over! And every egg is safe!"
+ },
+ {
+  "id": "56",
+  "who": "zip",
+  "text": "Coco, you're a hero!"
+ },
+ {
+  "id": "57",
+  "who": "coco",
+  "text": "Really? Me?"
+ },
+ {
+  "id": "58",
+  "who": "ellie",
+  "text": "Will you be our friend?"
+ },
+ {
+  "id": "59",
+  "who": "coco",
+  "text": "I'd love that!"
+ },
+ {
+  "id": "60",
+  "who": "mango",
+  "text": "We'll get used to the smile."
+ },
+ {
+  "id": "61",
+  "who": "turtel",
+  "text": "Welcome to the crew, Coco."
+ },
+ {
+  "id": "62",
+  "who": "pip",
+  "text": "They're hatching!"
+ },
+ {
+  "id": "63",
+  "who": "snooze",
+  "text": "Morning... did it... rain?"
+ },
+ {
+  "id": "64",
+  "who": "zip",
+  "text": "You slept through the WHOLE storm!"
+ },
+ {
+  "id": "65",
+  "who": "snooze",
+  "text": "Nice... night."
+ }
+]

@@ -1,0 +1,322 @@
+[
+ {
+  "id": "1",
+  "who": "mango",
+  "text": "My GOLDEN MANGO! It's GONE!"
+ },
+ {
+  "id": "2",
+  "who": "pip",
+  "text": "The last mango in the jungle?!"
+ },
+ {
+  "id": "3",
+  "who": "turtel",
+  "text": "This is a job for... a detective."
+ },
+ {
+  "id": "4",
+  "who": "turtel",
+  "text": "Detective Turtel, at your service."
+ },
+ {
+  "id": "5",
+  "who": "mango",
+  "text": "I saved it all week. It was on this table."
+ },
+ {
+  "id": "6",
+  "who": "mango",
+  "text": "Last night it was here. This morning, gone!"
+ },
+ {
+  "id": "7",
+  "who": "zip",
+  "text": "Who would do this?"
+ },
+ {
+  "id": "8",
+  "who": "turtel",
+  "text": "Everyone is a suspect."
+ },
+ {
+  "id": "9",
+  "who": "ellie",
+  "text": "Even me?!"
+ },
+ {
+  "id": "10",
+  "who": "turtel",
+  "text": "Even you, Ellie."
+ },
+ {
+  "id": "11",
+  "who": "ellie",
+  "text": "Oh, this is exciting."
+ },
+ {
+  "id": "12",
+  "who": "turtel",
+  "text": "Clue one. Big paw prints."
+ },
+ {
+  "id": "13",
+  "who": "pip",
+  "text": "Big paws! Not a bird!"
+ },
+ {
+  "id": "14",
+  "who": "turtel",
+  "text": "Clue two. Sticky mango juice."
+ },
+ {
+  "id": "15",
+  "who": "zip",
+  "text": "It goes all the way to the hill!"
+ },
+ {
+  "id": "16",
+  "who": "turtel",
+  "text": "Clue three. A golden hair."
+ },
+ {
+  "id": "17",
+  "who": "mango",
+  "text": "Golden? Like... spots?"
+ },
+ {
+  "id": "18",
+  "who": "jaya",
+  "text": "Hey! Why is everyone looking at me?"
+ },
+ {
+  "id": "19",
+  "who": "turtel",
+  "text": "Let's ask some questions."
+ },
+ {
+  "id": "20",
+  "who": "turtel",
+  "text": "Zip. Where were you last night?"
+ },
+ {
+  "id": "21",
+  "who": "zip",
+  "text": "Running laps! Four hundred laps!"
+ },
+ {
+  "id": "22",
+  "who": "turtel",
+  "text": "Can anyone confirm that?"
+ },
+ {
+  "id": "23",
+  "who": "pip",
+  "text": "I counted. It was four hundred and two."
+ },
+ {
+  "id": "24",
+  "who": "turtel",
+  "text": "Ellie. Your feet are big."
+ },
+ {
+  "id": "25",
+  "who": "ellie",
+  "text": "My feet are round! No claws!"
+ },
+ {
+  "id": "26",
+  "who": "turtel",
+  "text": "True. Round feet. No claws."
+ },
+ {
+  "id": "27",
+  "who": "mango",
+  "text": "So it wasn't Ellie either."
+ },
+ {
+  "id": "28",
+  "who": "turtel",
+  "text": "Coco. You have big teeth."
+ },
+ {
+  "id": "29",
+  "who": "coco",
+  "text": "I was in the pond. All night. Hiding from bugs."
+ },
+ {
+  "id": "30",
+  "who": "zip",
+  "text": "He's scared of bugs?"
+ },
+ {
+  "id": "31",
+  "who": "coco",
+  "text": "They tickle."
+ },
+ {
+  "id": "32",
+  "who": "turtel",
+  "text": "Jaya. Golden fur. Spots. Big paws."
+ },
+ {
+  "id": "33",
+  "who": "jaya",
+  "text": "I was fishing! And I don't even LIKE mangoes!"
+ },
+ {
+  "id": "34",
+  "who": "mango",
+  "text": "Who doesn't like mangoes?!"
+ },
+ {
+  "id": "35",
+  "who": "turtel",
+  "text": "Hmm. Everyone has an alibi."
+ },
+ {
+  "id": "36",
+  "who": "mango",
+  "text": "Somebody is lying!"
+ },
+ {
+  "id": "37",
+  "who": "zip",
+  "text": "Maybe it was Pip!"
+ },
+ {
+  "id": "38",
+  "who": "pip",
+  "text": "Maybe it was YOU!"
+ },
+ {
+  "id": "39",
+  "who": "ellie",
+  "text": "Stop! We're friends!"
+ },
+ {
+  "id": "40",
+  "who": "mango",
+  "text": "I just wanted my mango."
+ },
+ {
+  "id": "41",
+  "who": "snooze",
+  "text": "Ask... the... lion."
+ },
+ {
+  "id": "42",
+  "who": "turtel",
+  "text": "Snooze? What lion?"
+ },
+ {
+  "id": "43",
+  "who": "pip",
+  "text": "Wait! My phone! I left it filming last night!"
+ },
+ {
+  "id": "44",
+  "who": "turtel",
+  "text": "Let's watch the video."
+ },
+ {
+  "id": "45",
+  "who": "zip",
+  "text": "It's dark. I can't see anything."
+ },
+ {
+  "id": "46",
+  "who": "pip",
+  "text": "There! Something big is coming!"
+ },
+ {
+  "id": "47",
+  "who": "ellie",
+  "text": "It's walking with its eyes closed."
+ },
+ {
+  "id": "48",
+  "who": "turtel",
+  "text": "That's LEO! He's sleepwalking!"
+ },
+ {
+  "id": "49",
+  "who": "leo",
+  "text": "Mangoes... so... golden."
+ },
+ {
+  "id": "50",
+  "who": "zip",
+  "text": "He's still asleep!"
+ },
+ {
+  "id": "51",
+  "who": "mango",
+  "text": "And there's mango on his mane!"
+ },
+ {
+  "id": "52",
+  "who": "leo",
+  "text": "Huh?! What? Why is my mane sticky?"
+ },
+ {
+  "id": "53",
+  "who": "turtel",
+  "text": "Leo, you ate the golden mango. In your sleep."
+ },
+ {
+  "id": "54",
+  "who": "pip",
+  "text": "Lions can rest up to twenty hours a day!"
+ },
+ {
+  "id": "55",
+  "who": "leo",
+  "text": "I'm so sorry, Mango. I didn't know!"
+ },
+ {
+  "id": "56",
+  "who": "mango",
+  "text": "You were ASLEEP. It's okay."
+ },
+ {
+  "id": "57",
+  "who": "leo",
+  "text": "Let me make it up to you. Follow me!"
+ },
+ {
+  "id": "58",
+  "who": "mango",
+  "text": "A whole TREE of golden mangoes?!"
+ },
+ {
+  "id": "59",
+  "who": "leo",
+  "text": "I guard it. When I'm awake."
+ },
+ {
+  "id": "60",
+  "who": "mango",
+  "text": "Best. Day. EVER!"
+ },
+ {
+  "id": "61",
+  "who": "turtel",
+  "text": "Case closed."
+ },
+ {
+  "id": "62",
+  "who": "turtel",
+  "text": "That night..."
+ },
+ {
+  "id": "63",
+  "who": "zip",
+  "text": "Mango! You're sleepwalking!"
+ },
+ {
+  "id": "64",
+  "who": "mango",
+  "text": "Case... closed..."
+ }
+]

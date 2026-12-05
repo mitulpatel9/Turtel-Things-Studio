@@ -1,0 +1,312 @@
+[
+ {
+  "id": "1",
+  "who": "turtel",
+  "text": "Pip. Is that you on my shell?"
+ },
+ {
+  "id": "2",
+  "who": "pip",
+  "text": "Your eyes are CLOSED! How did you know?!"
+ },
+ {
+  "id": "3",
+  "who": "turtel",
+  "text": "I... felt it."
+ },
+ {
+  "id": "4",
+  "who": "pip",
+  "text": "Turtel can feel through his SHELL!"
+ },
+ {
+  "id": "5",
+  "who": "zip",
+  "text": "That's a SUPERPOWER!"
+ },
+ {
+  "id": "6",
+  "who": "mango",
+  "text": "Every hero needs a cape!"
+ },
+ {
+  "id": "7",
+  "who": "turtel",
+  "text": "A cape? For me?"
+ },
+ {
+  "id": "8",
+  "who": "ellie",
+  "text": "And a hero name!"
+ },
+ {
+  "id": "9",
+  "who": "zip",
+  "text": "Shell Man! Turbo Turtle!"
+ },
+ {
+  "id": "10",
+  "who": "turtel",
+  "text": "Call me... Captain Shell."
+ },
+ {
+  "id": "11",
+  "who": "mango",
+  "text": "Ooooh. Chills."
+ },
+ {
+  "id": "12",
+  "who": "zip",
+  "text": "Test time! Close your eyes."
+ },
+ {
+  "id": "13",
+  "who": "turtel",
+  "text": "Something light. A leaf."
+ },
+ {
+  "id": "14",
+  "who": "zip",
+  "text": "Correct!"
+ },
+ {
+  "id": "15",
+  "who": "turtel",
+  "text": "Something heavy. Ellie's trunk."
+ },
+ {
+  "id": "16",
+  "who": "ellie",
+  "text": "Wow!"
+ },
+ {
+  "id": "17",
+  "who": "turtel",
+  "text": "Something sticky. Mango. Banana."
+ },
+ {
+  "id": "18",
+  "who": "mango",
+  "text": "How?!"
+ },
+ {
+  "id": "19",
+  "who": "pip",
+  "text": "Real turtles can feel touch through their shells!"
+ },
+ {
+  "id": "20",
+  "who": "mango",
+  "text": "What other powers do you have?"
+ },
+ {
+  "id": "21",
+  "who": "turtel",
+  "text": "Super speed! Watch this!"
+ },
+ {
+  "id": "22",
+  "who": "zip",
+  "text": "Is he... moving?"
+ },
+ {
+  "id": "23",
+  "who": "pip",
+  "text": "I think he's moving."
+ },
+ {
+  "id": "24",
+  "who": "zip",
+  "text": "I just ran around him ten times!"
+ },
+ {
+  "id": "25",
+  "who": "turtel",
+  "text": "How fast was I?"
+ },
+ {
+  "id": "26",
+  "who": "snooze",
+  "text": "I... passed... you."
+ },
+ {
+  "id": "27",
+  "who": "turtel",
+  "text": "Okay. Super strength!"
+ },
+ {
+  "id": "28",
+  "who": "mango",
+  "text": "That rock is HUGE."
+ },
+ {
+  "id": "29",
+  "who": "turtel",
+  "text": "Hnnnng!"
+ },
+ {
+  "id": "30",
+  "who": "pip",
+  "text": "It's moving!"
+ },
+ {
+  "id": "31",
+  "who": "turtel",
+  "text": "I'm SO strong!"
+ },
+ {
+  "id": "32",
+  "who": "zip",
+  "text": "Uh... Ellie is lifting it."
+ },
+ {
+  "id": "33",
+  "who": "ellie",
+  "text": "Sorry! I wanted to help!"
+ },
+ {
+  "id": "34",
+  "who": "ellie",
+  "text": "Achoo!"
+ },
+ {
+  "id": "35",
+  "who": "turtel",
+  "text": "Last power. FLYING!"
+ },
+ {
+  "id": "36",
+  "who": "zip",
+  "text": "From the top of the stump?!"
+ },
+ {
+  "id": "37",
+  "who": "pip",
+  "text": "I'll help! I'll carry you!"
+ },
+ {
+  "id": "38",
+  "who": "pip",
+  "text": "You are SO heavy!"
+ },
+ {
+  "id": "39",
+  "who": "turtel",
+  "text": "Captain Shell... is going down."
+ },
+ {
+  "id": "40",
+  "who": "mango",
+  "text": "He landed in the bush!"
+ },
+ {
+  "id": "41",
+  "who": "turtel",
+  "text": "I meant to do that."
+ },
+ {
+  "id": "42",
+  "who": "turtel",
+  "text": "I'm not a superhero. I'm just slow."
+ },
+ {
+  "id": "43",
+  "who": "ellie",
+  "text": "Turtel..."
+ },
+ {
+  "id": "44",
+  "who": "snooze",
+  "text": "Slow... is... okay."
+ },
+ {
+  "id": "45",
+  "who": "turtel",
+  "text": "Thanks, Snooze."
+ },
+ {
+  "id": "46",
+  "who": "mango",
+  "text": "Hey. Where is Zip?"
+ },
+ {
+  "id": "47",
+  "who": "pip",
+  "text": "The grass is too tall! I can't see him!"
+ },
+ {
+  "id": "48",
+  "who": "mango",
+  "text": "ZIP! Where are you?"
+ },
+ {
+  "id": "49",
+  "who": "ellie",
+  "text": "It's getting dark!"
+ },
+ {
+  "id": "50",
+  "who": "turtel",
+  "text": "Wait. Everyone be quiet."
+ },
+ {
+  "id": "51",
+  "who": "turtel",
+  "text": "Thump. Thump. I can feel it!"
+ },
+ {
+  "id": "52",
+  "who": "turtel",
+  "text": "This way!"
+ },
+ {
+  "id": "53",
+  "who": "zip",
+  "text": "Turtel! You found me!"
+ },
+ {
+  "id": "54",
+  "who": "zip",
+  "text": "I was stomping my foot for help!"
+ },
+ {
+  "id": "55",
+  "who": "mango",
+  "text": "He felt it through his SHELL!"
+ },
+ {
+  "id": "56",
+  "who": "pip",
+  "text": "A real superpower!"
+ },
+ {
+  "id": "57",
+  "who": "zip",
+  "text": "Three cheers for Captain Shell!"
+ },
+ {
+  "id": "58",
+  "who": "turtel",
+  "text": "Slow and steady saves the day."
+ },
+ {
+  "id": "59",
+  "who": "mango",
+  "text": "Captain Shell! What's this?"
+ },
+ {
+  "id": "60",
+  "who": "turtel",
+  "text": "Banana."
+ },
+ {
+  "id": "61",
+  "who": "mango",
+  "text": "HOW?!"
+ },
+ {
+  "id": "62",
+  "who": "turtel",
+  "text": "I can smell it."
+ }
+]

@@ -1,0 +1,544 @@
+{
+  "duration": 34,
+  "lines": [
+    {
+      "who": "zip",
+      "text": "Fifi says she's the GREATEST hide-and-seek player ever!",
+      "t0": 0.5,
+      "t1": 3.133,
+      "file": "public/fifi/vo_short/6f3109ea45/audio.mp3"
+    },
+    {
+      "who": "fifi",
+      "text": "Indeed! My concealment tactics are flawless!",
+      "t0": 3.8,
+      "t1": 7.144,
+      "file": "public/fifi/vo_short/3bdfa9890d/audio.mp3"
+    },
+    {
+      "who": "zip",
+      "text": "Ten seconds to hide! GO!",
+      "t0": 7.364,
+      "t1": 9.883,
+      "file": "public/fifi/vo_short/9030a949b9/audio.mp3"
+    },
+    {
+      "who": "fifi",
+      "text": "Watch and learn! I shall become one with this single leaf!",
+      "t0": 10.103,
+      "t1": 13.84,
+      "file": "public/fifi/vo_short/0da7610da2/audio.mp3"
+    },
+    {
+      "who": "zip",
+      "text": "Three, two, one... ready or not...",
+      "t0": 14.06,
+      "t1": 16.387,
+      "file": "public/fifi/vo_short/06e6994a5e/audio.mp3"
+    },
+    {
+      "who": "zip",
+      "text": "FIFI! You're a SIX-FOOT NEON PINK FLAMINGO behind ONE dandelion!",
+      "t0": 16.607,
+      "t1": 21.022,
+      "file": "public/fifi/vo_short/e3f18f08d1/audio.mp3"
+    },
+    {
+      "who": "fifi",
+      "text": "Shh! If you pretend you do not see me, my camouflage works!",
+      "t0": 21.242,
+      "t1": 25.358,
+      "file": "public/fifi/vo_short/48c8e0036e/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "Fifi, you are glowing! We can see you from space!",
+      "t0": 25.578,
+      "t1": 29.451,
+      "file": "public/fifi/vo_short/595f067ae6/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "Standing out is great, Fifi. You bring color to our jungle!",
+      "t0": 29.671,
+      "t1": 33.788,
+      "file": "public/fifi/vo_short/fdfbb76504/audio.mp3"
+    }
+  ],
+  "words": [
+    {
+      "w": "Fifi",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "says",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "she's",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "GREATEST",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "hide-and-seek",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "player",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "ever",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Indeed",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "My",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "concealment",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "tactics",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "are",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "flawless",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "Ten",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "seconds",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "to",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "hide",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "GO",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Watch",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "and",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "learn",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "I",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "shall",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "become",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "one",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "with",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "this",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "single",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "leaf",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "Three",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "two",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "one",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "ready",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "or",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "not",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "FIFI",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "You're",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "a",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "SIX-FOOT",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "NEON",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "PINK",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "FLAMINGO",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "behind",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "ONE",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "dandelion",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Shh",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "If",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "pretend",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "do",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "not",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "see",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "me",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "my",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "camouflage",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "works",
+      "s": null,
+      "e": null,
+      "who": "fifi"
+    },
+    {
+      "w": "Fifi",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "are",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "glowing",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "We",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "can",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "see",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "from",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "space",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Standing",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "out",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "is",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "great",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Fifi",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "You",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "bring",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "color",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "to",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "our",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "jungle",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    }
+  ]
+}

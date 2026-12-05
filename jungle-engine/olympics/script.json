@@ -1,0 +1,106 @@
+{
+ "title": "The Jungle Olympics",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}],
+  "coco": ["en-US-EricNeural", {"rate": "-8%", "pitch": "-6Hz"}],
+  "jaya": ["en-US-AriaNeural", {"rate": "+4%", "pitch": "-2Hz"}]
+ },
+ "scenes": [
+  {"id": "cold", "dur": 10, "lines": [
+   ["turtel", "Welcome to... the JUNGLE OLYMPICS!", 0.6],
+   ["zip", "Gold medal! Gold medal!", 3.5],
+   ["snooze", "Wake me... for the medals.", 6.2]
+  ]},
+  {"id": "intro", "dur": 2.2, "lines": []},
+  {"id": "setup", "dur": 28, "lines": [
+   ["turtel", "Five events. One gold medal each.", 0.8],
+   ["pip", "And I'm the official cheerleader!", 4.6],
+   ["mango", "I'm winning vine swinging. Obviously.", 8.4],
+   ["ellie", "I'm doing weightlifting!", 12.4],
+   ["jaya", "Swimming. Easy.", 15.4],
+   ["coco", "I'm just... happy to be here.", 18.2],
+   ["zip", "And I'm winning EVERYTHING else!", 22.4]
+  ]},
+  {"id": "sprint", "dur": 34, "lines": [
+   ["turtel", "Event one! The hundred-meter dash!", 0.8],
+   ["turtel", "Ready... set... GO!", 5.0],
+   ["pip", "Zip wins! In one second!", 9.0],
+   ["zip", "Gold medal number one!", 12.4],
+   ["mango", "Where's Turtel?", 16.8],
+   ["ellie", "Still at the start.", 19.4],
+   ["turtel", "I'm pacing myself.", 23.4],
+   ["pip", "Turtel will finish... tomorrow!", 28.2]
+  ]},
+  {"id": "lifting", "dur": 32, "lines": [
+   ["turtel", "Event two! Weightlifting!", 0.8],
+   ["ellie", "Watch this!", 4.2],
+   ["mango", "That's just a log.", 7.4],
+   ["ellie", "Okay. Watch THIS.", 10.2],
+   ["zip", "Whoa! Whoa!", 15.2],
+   ["coco", "Can I try?", 19.0],
+   ["coco", "...Silver?", 24.8],
+   ["pip", "Gold for Ellie!", 28.0]
+  ]},
+  {"id": "gym", "dur": 32, "lines": [
+   ["turtel", "Event three! Vine gymnastics!", 0.8],
+   ["mango", "Swing, flip, and... TA-DA!", 4.6],
+   ["pip", "Ten! Ten! Ten!", 9.6],
+   ["zip", "My turn! I'm fast at swinging too!", 13.2],
+   ["mango", "That was fast, yes.", 20.6],
+   ["zip", "I'm okay!", 24.4],
+   ["turtel", "Gold for Mango!", 28.0]
+  ]},
+  {"id": "swim", "dur": 40, "lines": [
+   ["turtel", "Event four! Swimming!", 0.8],
+   ["jaya", "Let's go!", 4.4],
+   ["coco", "Ready!", 6.4],
+   ["zip", "I'm ready! Slowly!", 8.6],
+   ["turtel", "And... GO!", 12.0],
+   ["pip", "Jaya is in the lead! No, Coco!", 15.4],
+   ["pip", "Wait. Who is THAT?", 20.6],
+   ["ellie", "It's Snooze! He fell in!", 23.4],
+   ["pip", "And he's swimming?! Fast?!", 27.0],
+   ["jaya", "Sloths are actually great swimmers!", 30.8],
+   ["turtel", "Gold for... SNOOZE?!", 35.4]
+  ]},
+  {"id": "low", "dur": 28, "lines": [
+   ["pip", "Everyone has a medal. Except me.", 1.0],
+   ["pip", "I can't run fast. Or lift. Or swim.", 5.0],
+   ["zip", "You can fly!", 10.0],
+   ["pip", "There's no flying event.", 12.6],
+   ["ellie", "Hmm. What is Pip the best at?", 16.6],
+   ["mango", "Talking. Loudly. All the time.", 21.0]
+  ]},
+  {"id": "solution", "dur": 32, "lines": [
+   ["turtel", "Event five! The cheering contest!", 0.8],
+   ["pip", "Cheering?!", 4.8],
+   ["pip", "GO TEAM! YOU'RE AMAZING! WOOO!", 7.0],
+   ["zip", "My ears!", 11.6],
+   ["jaya", "That's the loudest bird I've ever heard.", 14.4],
+   ["turtel", "Gold for Pip!", 19.6],
+   ["pip", "I won! I WON!", 23.0],
+   ["snooze", "Too... loud.", 26.8]
+  ]},
+  {"id": "payoff", "dur": 34, "lines": [
+   ["turtel", "The medal ceremony!", 0.8],
+   ["zip", "One gold!", 5.0],
+   ["ellie", "One gold!", 7.4],
+   ["mango", "One gold!", 9.8],
+   ["pip", "One LOUD gold!", 12.4],
+   ["turtel", "And the swimming gold goes to Snooze!", 16.4],
+   ["zip", "He's asleep on the podium.", 22.4],
+   ["coco", "I got a medal too! For trying!", 26.0],
+   ["jaya", "Best sport! Nice, Coco!", 30.4]
+  ]},
+  {"id": "button", "dur": 12.8, "lines": [
+   ["pip", "And Turtel crosses the finish line!", 0.8],
+   ["turtel", "Told you. Pacing myself.", 6.6]
+  ]},
+  {"id": "end", "dur": 15, "lines": []}
+ ]
+}

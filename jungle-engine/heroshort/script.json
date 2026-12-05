@@ -1,0 +1,27 @@
+{
+ "title": "The Speedy Rabbit Is TOO Fast (Short)",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["pip", "Blur! Can you get me a snack?", 0.4],
+   ["zip", "Done!", 3.0],
+   ["pip", "I didn't even finish!", 4.4],
+   ["mango", "Blur, can you clean my tree?", 7.0],
+   ["zip", "Done!", 9.2],
+   ["mango", "My tree is... SHINY.", 10.8],
+   ["turtel", "Blur. Please slow down.", 14.0],
+   ["zip", "I can't! I don't have brakes!", 17.4],
+   ["pip", "Where did he go?", 21.6],
+   ["zip", "I went around the whole jungle!", 24.4],
+   ["turtel", "Can you just... stop?", 28.2],
+   ["zip", "Stopping is HARD!", 31.0],
+   ["pip", "Blur! Can you get me a—", 34.0],
+   ["zip", "Done!", 36.2]
+  ]}
+ ]
+}

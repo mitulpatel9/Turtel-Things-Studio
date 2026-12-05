@@ -1,0 +1,544 @@
+{
+  "duration": 30.5,
+  "lines": [
+    {
+      "who": "turtel",
+      "text": "Dinner is NOT ready yet, Mango!",
+      "s": 0.4,
+      "e": 2.612
+    },
+    {
+      "who": "mango",
+      "text": "I'm not eating! I'm performing safety inspections!",
+      "s": 2.911583333333333,
+      "e": 6.407
+    },
+    {
+      "who": "turtel",
+      "text": "Everyone bow your heads in silent thanks.",
+      "s": 6.706979166666666,
+      "e": 9.324
+    },
+    {
+      "who": "mango",
+      "text": "Mmm, this roll is so blessed!",
+      "s": 9.8,
+      "e": 11.644
+    },
+    {
+      "who": "leo",
+      "text": "So Mango, when are you getting a real job in the canopy?",
+      "s": 13,
+      "e": 16.348
+    },
+    {
+      "who": "mango",
+      "text": "Wish I could answer, Uncle Leo, but my mouth is legally occupied!",
+      "s": 16.8,
+      "e": 20.317
+    },
+    {
+      "who": "ellie",
+      "text": "Wait! Who ate the four-tier berry pie?!",
+      "s": 21,
+      "e": 24.515
+    },
+    {
+      "who": "turtel",
+      "text": "Mango, you have whipped cream on your eyebrows.",
+      "s": 24.814729166666666,
+      "e": 27.443
+    },
+    {
+      "who": "mango",
+      "text": "It hydrates the pores!",
+      "s": 27.742791666666665,
+      "e": 29.223
+    }
+  ],
+  "words": [
+    {
+      "w": "Dinner",
+      "n": "dinner",
+      "who": "turtel",
+      "s": 0.505,
+      "e": 0.729
+    },
+    {
+      "w": "is",
+      "n": "is",
+      "who": "turtel",
+      "s": 0.742,
+      "e": 0.861
+    },
+    {
+      "w": "NOT",
+      "n": "not",
+      "who": "turtel",
+      "s": 0.874,
+      "e": 1.229
+    },
+    {
+      "w": "ready",
+      "n": "ready",
+      "who": "turtel",
+      "s": 1.242,
+      "e": 1.44
+    },
+    {
+      "w": "yet",
+      "n": "yet",
+      "who": "turtel",
+      "s": 1.453,
+      "e": 1.742
+    },
+    {
+      "w": "Mango",
+      "n": "mango",
+      "who": "turtel",
+      "s": 2.018,
+      "e": 2.466
+    },
+    {
+      "w": "I'm",
+      "n": "im",
+      "who": "mango",
+      "s": 3.006,
+      "e": 3.218
+    },
+    {
+      "w": "not",
+      "n": "not",
+      "who": "mango",
+      "s": 3.241,
+      "e": 3.464
+    },
+    {
+      "w": "eating",
+      "n": "eating",
+      "who": "mango",
+      "s": 3.475,
+      "e": 3.81
+    },
+    {
+      "w": "I'm",
+      "n": "im",
+      "who": "mango",
+      "s": 4.575,
+      "e": 4.775
+    },
+    {
+      "w": "performing",
+      "n": "performing",
+      "who": "mango",
+      "s": 4.798,
+      "e": 5.266
+    },
+    {
+      "w": "safety",
+      "n": "safety",
+      "who": "mango",
+      "s": 5.289,
+      "e": 5.635
+    },
+    {
+      "w": "inspections",
+      "n": "inspections",
+      "who": "mango",
+      "s": 5.657,
+      "e": 6.327
+    },
+    {
+      "w": "Everyone",
+      "n": "everyone",
+      "who": "turtel",
+      "s": 6.812,
+      "e": 7.207
+    },
+    {
+      "w": "bow",
+      "n": "bow",
+      "who": "turtel",
+      "s": 7.22,
+      "e": 7.496
+    },
+    {
+      "w": "your",
+      "n": "your",
+      "who": "turtel",
+      "s": 7.51,
+      "e": 7.667
+    },
+    {
+      "w": "heads",
+      "n": "heads",
+      "who": "turtel",
+      "s": 7.681,
+      "e": 8.089
+    },
+    {
+      "w": "in",
+      "n": "in",
+      "who": "turtel",
+      "s": 8.102,
+      "e": 8.22
+    },
+    {
+      "w": "silent",
+      "n": "silent",
+      "who": "turtel",
+      "s": 8.233,
+      "e": 8.668
+    },
+    {
+      "w": "thanks",
+      "n": "thanks",
+      "who": "turtel",
+      "s": 8.681,
+      "e": 9.207
+    },
+    {
+      "w": "Mmm",
+      "n": "mmm",
+      "who": "mango",
+      "s": 9.895,
+      "e": 10.129
+    },
+    {
+      "w": "this",
+      "n": "this",
+      "who": "mango",
+      "s": 10.308,
+      "e": 10.486
+    },
+    {
+      "w": "roll",
+      "n": "roll",
+      "who": "mango",
+      "s": 10.497,
+      "e": 10.765
+    },
+    {
+      "w": "is",
+      "n": "is",
+      "who": "mango",
+      "s": 10.788,
+      "e": 10.888
+    },
+    {
+      "w": "so",
+      "n": "so",
+      "who": "mango",
+      "s": 10.91,
+      "e": 11.1
+    },
+    {
+      "w": "blessed",
+      "n": "blessed",
+      "who": "mango",
+      "s": 11.111,
+      "e": 11.558
+    },
+    {
+      "w": "So",
+      "n": "so",
+      "who": "leo",
+      "s": 13.102,
+      "e": 13.415
+    },
+    {
+      "w": "Mango",
+      "n": "mango",
+      "who": "leo",
+      "s": 13.428,
+      "e": 13.975
+    },
+    {
+      "w": "when",
+      "n": "when",
+      "who": "leo",
+      "s": 14.222,
+      "e": 14.352
+    },
+    {
+      "w": "are",
+      "n": "are",
+      "who": "leo",
+      "s": 14.365,
+      "e": 14.456
+    },
+    {
+      "w": "you",
+      "n": "you",
+      "who": "leo",
+      "s": 14.469,
+      "e": 14.586
+    },
+    {
+      "w": "getting",
+      "n": "getting",
+      "who": "leo",
+      "s": 14.599,
+      "e": 14.86
+    },
+    {
+      "w": "a",
+      "n": "a",
+      "who": "leo",
+      "s": 14.873,
+      "e": 14.938
+    },
+    {
+      "w": "real",
+      "n": "real",
+      "who": "leo",
+      "s": 14.951,
+      "e": 15.237
+    },
+    {
+      "w": "job",
+      "n": "job",
+      "who": "leo",
+      "s": 15.251,
+      "e": 15.563
+    },
+    {
+      "w": "in",
+      "n": "in",
+      "who": "leo",
+      "s": 15.576,
+      "e": 15.628
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "leo",
+      "s": 15.641,
+      "e": 15.706
+    },
+    {
+      "w": "canopy",
+      "n": "canopy",
+      "who": "leo",
+      "s": 15.719,
+      "e": 16.305
+    },
+    {
+      "w": "Wish",
+      "n": "wish",
+      "who": "mango",
+      "s": 16.895,
+      "e": 17.118
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "mango",
+      "s": 17.14,
+      "e": 17.207
+    },
+    {
+      "w": "could",
+      "n": "could",
+      "who": "mango",
+      "s": 17.229,
+      "e": 17.375
+    },
+    {
+      "w": "answer",
+      "n": "answer",
+      "who": "mango",
+      "s": 17.397,
+      "e": 17.721
+    },
+    {
+      "w": "Uncle",
+      "n": "uncle",
+      "who": "mango",
+      "s": 17.866,
+      "e": 18.122
+    },
+    {
+      "w": "Leo",
+      "n": "leo",
+      "who": "mango",
+      "s": 18.145,
+      "e": 18.424
+    },
+    {
+      "w": "but",
+      "n": "but",
+      "who": "mango",
+      "s": 18.591,
+      "e": 18.714
+    },
+    {
+      "w": "my",
+      "n": "my",
+      "who": "mango",
+      "s": 18.736,
+      "e": 18.825
+    },
+    {
+      "w": "mouth",
+      "n": "mouth",
+      "who": "mango",
+      "s": 18.848,
+      "e": 19.127
+    },
+    {
+      "w": "is",
+      "n": "is",
+      "who": "mango",
+      "s": 19.149,
+      "e": 19.261
+    },
+    {
+      "w": "legally",
+      "n": "legally",
+      "who": "mango",
+      "s": 19.283,
+      "e": 19.651
+    },
+    {
+      "w": "occupied",
+      "n": "occupied",
+      "who": "mango",
+      "s": 19.674,
+      "e": 20.221
+    },
+    {
+      "w": "Wait",
+      "n": "wait",
+      "who": "ellie",
+      "s": 21.104,
+      "e": 21.675
+    },
+    {
+      "w": "Who",
+      "n": "who",
+      "who": "ellie",
+      "s": 22.617,
+      "e": 22.861
+    },
+    {
+      "w": "ate",
+      "n": "ate",
+      "who": "ellie",
+      "s": 22.875,
+      "e": 23.052
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "ellie",
+      "s": 23.065,
+      "e": 23.16
+    },
+    {
+      "w": "four-tier",
+      "n": "fourtier",
+      "who": "ellie",
+      "s": 23.174,
+      "e": 23.663
+    },
+    {
+      "w": "berry",
+      "n": "berry",
+      "who": "ellie",
+      "s": 23.677,
+      "e": 23.948
+    },
+    {
+      "w": "pie",
+      "n": "pie",
+      "who": "ellie",
+      "s": 23.962,
+      "e": 24.424
+    },
+    {
+      "w": "Mango",
+      "n": "mango",
+      "who": "turtel",
+      "s": 24.92,
+      "e": 25.354
+    },
+    {
+      "w": "you",
+      "n": "you",
+      "who": "turtel",
+      "s": 25.762,
+      "e": 25.815
+    },
+    {
+      "w": "have",
+      "n": "have",
+      "who": "turtel",
+      "s": 25.828,
+      "e": 25.999
+    },
+    {
+      "w": "whipped",
+      "n": "whipped",
+      "who": "turtel",
+      "s": 26.012,
+      "e": 26.209
+    },
+    {
+      "w": "cream",
+      "n": "cream",
+      "who": "turtel",
+      "s": 26.223,
+      "e": 26.486
+    },
+    {
+      "w": "on",
+      "n": "on",
+      "who": "turtel",
+      "s": 26.499,
+      "e": 26.591
+    },
+    {
+      "w": "your",
+      "n": "your",
+      "who": "turtel",
+      "s": 26.604,
+      "e": 26.723
+    },
+    {
+      "w": "eyebrows",
+      "n": "eyebrows",
+      "who": "turtel",
+      "s": 26.736,
+      "e": 27.341
+    },
+    {
+      "w": "It",
+      "n": "it",
+      "who": "mango",
+      "s": 27.837,
+      "e": 27.994
+    },
+    {
+      "w": "hydrates",
+      "n": "hydrates",
+      "who": "mango",
+      "s": 28.016,
+      "e": 28.496
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "mango",
+      "s": 28.518,
+      "e": 28.63
+    },
+    {
+      "w": "pores",
+      "n": "pores",
+      "who": "mango",
+      "s": 28.641,
+      "e": 29.132
+    }
+  ]
+}

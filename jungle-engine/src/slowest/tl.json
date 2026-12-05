@@ -1,0 +1,2896 @@
+{
+  "duration": 300,
+  "lines": [
+    {
+      "who": "turtel",
+      "text": "Zip, stop! You're creating a tornado!",
+      "s": 2.5,
+      "e": 5.681
+    },
+    {
+      "who": "zip",
+      "text": "Can't stop! Got three thousand places to be!",
+      "s": 6.2,
+      "e": 9.732
+    },
+    {
+      "who": "turtel",
+      "text": "I bet you one golden carrot you can't go slow for one full day.",
+      "s": 10.2,
+      "e": 13.692
+    },
+    {
+      "who": "zip",
+      "text": "Slow?! I invented slow! You're on, Turtel!",
+      "s": 14.5,
+      "e": 18.934
+    },
+    {
+      "who": "mango",
+      "text": "Zip being slow? I'll sell tickets to this!",
+      "s": 19.5,
+      "e": 22.74
+    },
+    {
+      "who": "pip",
+      "text": "Bet starts right now! Clock is ticking!",
+      "s": 23.5,
+      "e": 26.393
+    },
+    {
+      "who": "zip",
+      "text": "Watch this. Pure zen master energy.",
+      "s": 27,
+      "e": 30.188
+    },
+    {
+      "who": "turtel",
+      "text": "Step one: match my walking pace.",
+      "s": 38,
+      "e": 40.625
+    },
+    {
+      "who": "zip",
+      "text": "Easy. Just one tiny gentle step...",
+      "s": 41.5,
+      "e": 44.465
+    },
+    {
+      "who": "zip",
+      "text": "Why is my left foot vibrating at Mach four?!",
+      "s": 46,
+      "e": 48.507
+    },
+    {
+      "who": "turtel",
+      "text": "Breathe, Gerald. Even the snail just passed you.",
+      "s": 51,
+      "e": 54.44
+    },
+    {
+      "who": "zip",
+      "text": "The snail gave me a smug look!",
+      "s": 56,
+      "e": 57.946
+    },
+    {
+      "who": "turtel",
+      "text": "He's just pacing himself.",
+      "s": 60,
+      "e": 61.708
+    },
+    {
+      "who": "zip",
+      "text": "I am pacing! Very intensely pacing!",
+      "s": 64,
+      "e": 67.354
+    },
+    {
+      "who": "mango",
+      "text": "Challenge two: slow fruit stacking!",
+      "s": 77,
+      "e": 78.989
+    },
+    {
+      "who": "mango",
+      "text": "Stack three ripe papayas without squishing them.",
+      "s": 81,
+      "e": 83.472
+    },
+    {
+      "who": "zip",
+      "text": "Gentle paws... soft touch... no zooming...",
+      "s": 86,
+      "e": 88.954
+    },
+    {
+      "who": "mango",
+      "text": "Careful, Zip, you're trembling like an earthquake!",
+      "s": 91,
+      "e": 93.623
+    },
+    {
+      "who": "zip",
+      "text": "I got it! Papaya number one is—whoops!",
+      "s": 96,
+      "e": 99.565
+    },
+    {
+      "who": "mango",
+      "text": "And it launched into orbit. Delicious catch, though!",
+      "s": 101,
+      "e": 104.528
+    },
+    {
+      "who": "turtel",
+      "text": "Still counting. Ten seconds without sprinting.",
+      "s": 106,
+      "e": 109.063
+    },
+    {
+      "who": "snooze",
+      "text": "Welcome to sloth class.",
+      "s": 117,
+      "e": 119.77
+    },
+    {
+      "who": "zip",
+      "text": "Snooze! Teach me the ways of ultimate stillness!",
+      "s": 122,
+      "e": 125.593
+    },
+    {
+      "who": "snooze",
+      "text": "Breathe in for twenty minutes.",
+      "s": 127,
+      "e": 130.021
+    },
+    {
+      "who": "zip",
+      "text": "Twenty minutes?! My brain will melt!",
+      "s": 132,
+      "e": 134.964
+    },
+    {
+      "who": "pip",
+      "text": "Look at his ears! They're smoking!",
+      "s": 136.5,
+      "e": 139.1
+    },
+    {
+      "who": "zip",
+      "text": "I'm calm! I'm completely zen! Do not look at me!",
+      "s": 140.5,
+      "e": 144.967
+    },
+    {
+      "who": "snooze",
+      "text": "Good. Now close one eyelid.",
+      "s": 146,
+      "e": 150.767
+    },
+    {
+      "who": "ellie",
+      "text": "Final training test: the royal dandelion tea.",
+      "s": 157,
+      "e": 160.44
+    },
+    {
+      "who": "ellie",
+      "text": "Cross the balance log without spilling a single drop.",
+      "s": 162,
+      "e": 165.218
+    },
+    {
+      "who": "zip",
+      "text": "One teacup. One log. Infinite discipline.",
+      "s": 167.5,
+      "e": 171.688
+    },
+    {
+      "who": "turtel",
+      "text": "Halfway there, Zip. Keep that focus.",
+      "s": 173,
+      "e": 176.202
+    },
+    {
+      "who": "zip",
+      "text": "Don't wobble... don't sneeze... don't think about carrots...",
+      "s": 178,
+      "e": 181.364
+    },
+    {
+      "who": "ellie",
+      "text": "He actually crossed it! Not a single spill!",
+      "s": 183.5,
+      "e": 187.503
+    },
+    {
+      "who": "zip",
+      "text": "I am a monk! I am the slowest rabbit alive!",
+      "s": 188.5,
+      "e": 192.025
+    },
+    {
+      "who": "turtel",
+      "text": "Sunset in two minutes. Zip might actually pull this off.",
+      "s": 197,
+      "e": 200.888
+    },
+    {
+      "who": "mango",
+      "text": "Just let me park my giant harvest cart here...",
+      "s": 203,
+      "e": 205.398
+    },
+    {
+      "who": "ellie",
+      "text": "Mango, watch the wooden wheel block!",
+      "s": 208.5,
+      "e": 210.842
+    },
+    {
+      "who": "mango",
+      "text": "Uh oh. The brakes just snapped!",
+      "s": 213,
+      "e": 215.736
+    },
+    {
+      "who": "pip",
+      "text": "Hundreds of mangoes rolling down the canyon!",
+      "s": 217.5,
+      "e": 219.766
+    },
+    {
+      "who": "mango",
+      "text": "My sweet papayas! My golden bananas! Save them!",
+      "s": 222.5,
+      "e": 227.344
+    },
+    {
+      "who": "ellie",
+      "text": "They're rolling too fast! We can't reach them in time!",
+      "s": 228,
+      "e": 232.263
+    },
+    {
+      "who": "zip",
+      "text": "I can't move! The bet! My golden carrot!",
+      "s": 234,
+      "e": 237.988
+    },
+    {
+      "who": "turtel",
+      "text": "Zip, forget the bet! Unleash the speed!",
+      "s": 239,
+      "e": 241.919
+    },
+    {
+      "who": "zip",
+      "text": "THAT'S WHAT I'VE BEEN WAITING TO HEAR!",
+      "s": 252,
+      "e": 253.757
+    },
+    {
+      "who": "mango",
+      "text": "He caught every single fruit in midair?!",
+      "s": 268,
+      "e": 270.033
+    },
+    {
+      "who": "ellie",
+      "text": "A thirty-foot fruit pyramid! Not a single bruise!",
+      "s": 273,
+      "e": 277.213
+    },
+    {
+      "who": "turtel",
+      "text": "You failed the slow bet... but you saved the whole harvest.",
+      "s": 279,
+      "e": 282.414
+    },
+    {
+      "who": "turtel",
+      "text": "You still earned this golden carrot, Gerald.",
+      "s": 284.5,
+      "e": 287.048
+    },
+    {
+      "who": "zip",
+      "text": "Best slowest day of my entire life!",
+      "s": 290,
+      "e": 292.504
+    },
+    {
+      "who": "snooze",
+      "text": "Did the bet start yet?",
+      "s": 295,
+      "e": 297.384
+    }
+  ],
+  "words": [
+    {
+      "w": "Zip",
+      "n": "zip",
+      "who": "turtel",
+      "s": 2.6,
+      "e": 3.026
+    },
+    {
+      "w": "stop",
+      "n": "stop",
+      "who": "turtel",
+      "s": 3.385,
+      "e": 3.783
+    },
+    {
+      "w": "You're",
+      "n": "youre",
+      "who": "turtel",
+      "s": 4.172,
+      "e": 4.398
+    },
+    {
+      "w": "creating",
+      "n": "creating",
+      "who": "turtel",
+      "s": 4.412,
+      "e": 4.851
+    },
+    {
+      "w": "a",
+      "n": "a",
+      "who": "turtel",
+      "s": 4.864,
+      "e": 4.917
+    },
+    {
+      "w": "tornado",
+      "n": "tornado",
+      "who": "turtel",
+      "s": 4.93,
+      "e": 5.542
+    },
+    {
+      "w": "Can't",
+      "n": "cant",
+      "who": "zip",
+      "s": 6.292,
+      "e": 6.6
+    },
+    {
+      "w": "stop",
+      "n": "stop",
+      "who": "zip",
+      "s": 6.61,
+      "e": 7.044
+    },
+    {
+      "w": "Got",
+      "n": "got",
+      "who": "zip",
+      "s": 7.778,
+      "e": 8.043
+    },
+    {
+      "w": "three",
+      "n": "three",
+      "who": "zip",
+      "s": 8.054,
+      "e": 8.287
+    },
+    {
+      "w": "thousand",
+      "n": "thousand",
+      "who": "zip",
+      "s": 8.297,
+      "e": 8.774
+    },
+    {
+      "w": "places",
+      "n": "places",
+      "who": "zip",
+      "s": 8.785,
+      "e": 9.23
+    },
+    {
+      "w": "to",
+      "n": "to",
+      "who": "zip",
+      "s": 9.24,
+      "e": 9.357
+    },
+    {
+      "w": "be",
+      "n": "be",
+      "who": "zip",
+      "s": 9.367,
+      "e": 9.664
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "turtel",
+      "s": 10.3,
+      "e": 10.486
+    },
+    {
+      "w": "bet",
+      "n": "bet",
+      "who": "turtel",
+      "s": 10.499,
+      "e": 10.646
+    },
+    {
+      "w": "you",
+      "n": "you",
+      "who": "turtel",
+      "s": 10.659,
+      "e": 10.765
+    },
+    {
+      "w": "one",
+      "n": "one",
+      "who": "turtel",
+      "s": 10.779,
+      "e": 10.978
+    },
+    {
+      "w": "golden",
+      "n": "golden",
+      "who": "turtel",
+      "s": 10.991,
+      "e": 11.377
+    },
+    {
+      "w": "carrot",
+      "n": "carrot",
+      "who": "turtel",
+      "s": 11.39,
+      "e": 11.736
+    },
+    {
+      "w": "you",
+      "n": "you",
+      "who": "turtel",
+      "s": 11.749,
+      "e": 11.843
+    },
+    {
+      "w": "can't",
+      "n": "cant",
+      "who": "turtel",
+      "s": 11.856,
+      "e": 12.175
+    },
+    {
+      "w": "go",
+      "n": "go",
+      "who": "turtel",
+      "s": 12.188,
+      "e": 12.348
+    },
+    {
+      "w": "slow",
+      "n": "slow",
+      "who": "turtel",
+      "s": 12.361,
+      "e": 12.68
+    },
+    {
+      "w": "for",
+      "n": "for",
+      "who": "turtel",
+      "s": 12.694,
+      "e": 12.853
+    },
+    {
+      "w": "one",
+      "n": "one",
+      "who": "turtel",
+      "s": 12.866,
+      "e": 13.013
+    },
+    {
+      "w": "full",
+      "n": "full",
+      "who": "turtel",
+      "s": 13.026,
+      "e": 13.239
+    },
+    {
+      "w": "day",
+      "n": "day",
+      "who": "turtel",
+      "s": 13.252,
+      "e": 13.518
+    },
+    {
+      "w": "Slow",
+      "n": "slow",
+      "who": "zip",
+      "s": 14.592,
+      "e": 15.048
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "zip",
+      "s": 15.764,
+      "e": 15.944
+    },
+    {
+      "w": "invented",
+      "n": "invented",
+      "who": "zip",
+      "s": 15.955,
+      "e": 16.474
+    },
+    {
+      "w": "slow",
+      "n": "slow",
+      "who": "zip",
+      "s": 16.485,
+      "e": 16.898
+    },
+    {
+      "w": "You're",
+      "n": "youre",
+      "who": "zip",
+      "s": 17.625,
+      "e": 17.911
+    },
+    {
+      "w": "on",
+      "n": "on",
+      "who": "zip",
+      "s": 17.922,
+      "e": 18.186
+    },
+    {
+      "w": "Turtel",
+      "n": "turtel",
+      "who": "zip",
+      "s": 18.43,
+      "e": 18.875
+    },
+    {
+      "w": "Zip",
+      "n": "zip",
+      "who": "mango",
+      "s": 19.595,
+      "e": 19.891
+    },
+    {
+      "w": "being",
+      "n": "being",
+      "who": "mango",
+      "s": 19.902,
+      "e": 20.141
+    },
+    {
+      "w": "slow",
+      "n": "slow",
+      "who": "mango",
+      "s": 20.164,
+      "e": 20.573
+    },
+    {
+      "w": "I'll",
+      "n": "ill",
+      "who": "mango",
+      "s": 21.364,
+      "e": 21.591
+    },
+    {
+      "w": "sell",
+      "n": "sell",
+      "who": "mango",
+      "s": 21.614,
+      "e": 21.83
+    },
+    {
+      "w": "tickets",
+      "n": "tickets",
+      "who": "mango",
+      "s": 21.852,
+      "e": 22.193
+    },
+    {
+      "w": "to",
+      "n": "to",
+      "who": "mango",
+      "s": 22.216,
+      "e": 22.307
+    },
+    {
+      "w": "this",
+      "n": "this",
+      "who": "mango",
+      "s": 22.318,
+      "e": 22.682
+    },
+    {
+      "w": "Bet",
+      "n": "bet",
+      "who": "pip",
+      "s": 23.591,
+      "e": 23.796
+    },
+    {
+      "w": "starts",
+      "n": "starts",
+      "who": "pip",
+      "s": 23.806,
+      "e": 24.155
+    },
+    {
+      "w": "right",
+      "n": "right",
+      "who": "pip",
+      "s": 24.165,
+      "e": 24.39
+    },
+    {
+      "w": "now",
+      "n": "now",
+      "who": "pip",
+      "s": 24.4,
+      "e": 24.718
+    },
+    {
+      "w": "Clock",
+      "n": "clock",
+      "who": "pip",
+      "s": 25.416,
+      "e": 25.703
+    },
+    {
+      "w": "is",
+      "n": "is",
+      "who": "pip",
+      "s": 25.713,
+      "e": 25.857
+    },
+    {
+      "w": "ticking",
+      "n": "ticking",
+      "who": "pip",
+      "s": 25.867,
+      "e": 26.307
+    },
+    {
+      "w": "Watch",
+      "n": "watch",
+      "who": "zip",
+      "s": 27.092,
+      "e": 27.41
+    },
+    {
+      "w": "this",
+      "n": "this",
+      "who": "zip",
+      "s": 27.421,
+      "e": 27.791
+    },
+    {
+      "w": "Pure",
+      "n": "pure",
+      "who": "zip",
+      "s": 28.515,
+      "e": 28.864
+    },
+    {
+      "w": "zen",
+      "n": "zen",
+      "who": "zip",
+      "s": 28.875,
+      "e": 29.15
+    },
+    {
+      "w": "master",
+      "n": "master",
+      "who": "zip",
+      "s": 29.161,
+      "e": 29.627
+    },
+    {
+      "w": "energy",
+      "n": "energy",
+      "who": "zip",
+      "s": 29.638,
+      "e": 30.114
+    },
+    {
+      "w": "Step",
+      "n": "step",
+      "who": "turtel",
+      "s": 38.1,
+      "e": 38.499
+    },
+    {
+      "w": "one",
+      "n": "one",
+      "who": "turtel",
+      "s": 38.512,
+      "e": 38.752
+    },
+    {
+      "w": "match",
+      "n": "match",
+      "who": "turtel",
+      "s": 39.217,
+      "e": 39.443
+    },
+    {
+      "w": "my",
+      "n": "my",
+      "who": "turtel",
+      "s": 39.456,
+      "e": 39.589
+    },
+    {
+      "w": "walking",
+      "n": "walking",
+      "who": "turtel",
+      "s": 39.603,
+      "e": 40.002
+    },
+    {
+      "w": "pace",
+      "n": "pace",
+      "who": "turtel",
+      "s": 40.015,
+      "e": 40.507
+    },
+    {
+      "w": "Easy",
+      "n": "easy",
+      "who": "zip",
+      "s": 41.592,
+      "e": 42.027
+    },
+    {
+      "w": "Just",
+      "n": "just",
+      "who": "zip",
+      "s": 42.739,
+      "e": 43.036
+    },
+    {
+      "w": "one",
+      "n": "one",
+      "who": "zip",
+      "s": 43.047,
+      "e": 43.301
+    },
+    {
+      "w": "tiny",
+      "n": "tiny",
+      "who": "zip",
+      "s": 43.311,
+      "e": 43.65
+    },
+    {
+      "w": "gentle",
+      "n": "gentle",
+      "who": "zip",
+      "s": 43.661,
+      "e": 44.042
+    },
+    {
+      "w": "step",
+      "n": "step",
+      "who": "zip",
+      "s": 44.053,
+      "e": 44.445
+    },
+    {
+      "w": "Why",
+      "n": "why",
+      "who": "zip",
+      "s": 46.092,
+      "e": 46.336
+    },
+    {
+      "w": "is",
+      "n": "is",
+      "who": "zip",
+      "s": 46.347,
+      "e": 46.484
+    },
+    {
+      "w": "my",
+      "n": "my",
+      "who": "zip",
+      "s": 46.495,
+      "e": 46.633
+    },
+    {
+      "w": "left",
+      "n": "left",
+      "who": "zip",
+      "s": 46.643,
+      "e": 46.929
+    },
+    {
+      "w": "foot",
+      "n": "foot",
+      "who": "zip",
+      "s": 46.94,
+      "e": 47.152
+    },
+    {
+      "w": "vibrating",
+      "n": "vibrating",
+      "who": "zip",
+      "s": 47.162,
+      "e": 47.734
+    },
+    {
+      "w": "at",
+      "n": "at",
+      "who": "zip",
+      "s": 47.745,
+      "e": 47.851
+    },
+    {
+      "w": "Mach",
+      "n": "mach",
+      "who": "zip",
+      "s": 47.861,
+      "e": 48.105
+    },
+    {
+      "w": "four",
+      "n": "four",
+      "who": "zip",
+      "s": 48.116,
+      "e": 48.433
+    },
+    {
+      "w": "Breathe",
+      "n": "breathe",
+      "who": "turtel",
+      "s": 51.1,
+      "e": 51.658
+    },
+    {
+      "w": "Gerald",
+      "n": "gerald",
+      "who": "turtel",
+      "s": 51.885,
+      "e": 52.323
+    },
+    {
+      "w": "Even",
+      "n": "even",
+      "who": "turtel",
+      "s": 52.712,
+      "e": 52.992
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "turtel",
+      "s": 53.005,
+      "e": 53.071
+    },
+    {
+      "w": "snail",
+      "n": "snail",
+      "who": "turtel",
+      "s": 53.085,
+      "e": 53.51
+    },
+    {
+      "w": "just",
+      "n": "just",
+      "who": "turtel",
+      "s": 53.523,
+      "e": 53.749
+    },
+    {
+      "w": "passed",
+      "n": "passed",
+      "who": "turtel",
+      "s": 53.763,
+      "e": 54.108
+    },
+    {
+      "w": "you",
+      "n": "you",
+      "who": "turtel",
+      "s": 54.122,
+      "e": 54.295
+    },
+    {
+      "w": "The",
+      "n": "the",
+      "who": "zip",
+      "s": 56.092,
+      "e": 56.23
+    },
+    {
+      "w": "snail",
+      "n": "snail",
+      "who": "zip",
+      "s": 56.241,
+      "e": 56.664
+    },
+    {
+      "w": "gave",
+      "n": "gave",
+      "who": "zip",
+      "s": 56.675,
+      "e": 56.897
+    },
+    {
+      "w": "me",
+      "n": "me",
+      "who": "zip",
+      "s": 56.908,
+      "e": 57.046
+    },
+    {
+      "w": "a",
+      "n": "a",
+      "who": "zip",
+      "s": 57.056,
+      "e": 57.12
+    },
+    {
+      "w": "smug",
+      "n": "smug",
+      "who": "zip",
+      "s": 57.13,
+      "e": 57.522
+    },
+    {
+      "w": "look",
+      "n": "look",
+      "who": "zip",
+      "s": 57.533,
+      "e": 57.851
+    },
+    {
+      "w": "He's",
+      "n": "hes",
+      "who": "turtel",
+      "s": 60.1,
+      "e": 60.339
+    },
+    {
+      "w": "just",
+      "n": "just",
+      "who": "turtel",
+      "s": 60.353,
+      "e": 60.579
+    },
+    {
+      "w": "pacing",
+      "n": "pacing",
+      "who": "turtel",
+      "s": 60.592,
+      "e": 61.031
+    },
+    {
+      "w": "himself",
+      "n": "himself",
+      "who": "turtel",
+      "s": 61.044,
+      "e": 61.589
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "zip",
+      "s": 64.092,
+      "e": 64.262
+    },
+    {
+      "w": "am",
+      "n": "am",
+      "who": "zip",
+      "s": 64.272,
+      "e": 64.431
+    },
+    {
+      "w": "pacing",
+      "n": "pacing",
+      "who": "zip",
+      "s": 64.442,
+      "e": 65.003
+    },
+    {
+      "w": "Very",
+      "n": "very",
+      "who": "zip",
+      "s": 65.727,
+      "e": 66.129
+    },
+    {
+      "w": "intensely",
+      "n": "intensely",
+      "who": "zip",
+      "s": 66.14,
+      "e": 66.712
+    },
+    {
+      "w": "pacing",
+      "n": "pacing",
+      "who": "zip",
+      "s": 66.722,
+      "e": 67.252
+    },
+    {
+      "w": "Challenge",
+      "n": "challenge",
+      "who": "mango",
+      "s": 77.095,
+      "e": 77.505
+    },
+    {
+      "w": "two",
+      "n": "two",
+      "who": "mango",
+      "s": 77.527,
+      "e": 77.743
+    },
+    {
+      "w": "slow",
+      "n": "slow",
+      "who": "mango",
+      "s": 77.936,
+      "e": 78.209
+    },
+    {
+      "w": "fruit",
+      "n": "fruit",
+      "who": "mango",
+      "s": 78.22,
+      "e": 78.436
+    },
+    {
+      "w": "stacking",
+      "n": "stacking",
+      "who": "mango",
+      "s": 78.459,
+      "e": 78.88
+    },
+    {
+      "w": "Stack",
+      "n": "stack",
+      "who": "mango",
+      "s": 81.095,
+      "e": 81.436
+    },
+    {
+      "w": "three",
+      "n": "three",
+      "who": "mango",
+      "s": 81.459,
+      "e": 81.652
+    },
+    {
+      "w": "ripe",
+      "n": "ripe",
+      "who": "mango",
+      "s": 81.675,
+      "e": 81.914
+    },
+    {
+      "w": "papayas",
+      "n": "papayas",
+      "who": "mango",
+      "s": 81.925,
+      "e": 82.414
+    },
+    {
+      "w": "without",
+      "n": "without",
+      "who": "mango",
+      "s": 82.436,
+      "e": 82.709
+    },
+    {
+      "w": "squishing",
+      "n": "squishing",
+      "who": "mango",
+      "s": 82.72,
+      "e": 83.13
+    },
+    {
+      "w": "them",
+      "n": "them",
+      "who": "mango",
+      "s": 83.152,
+      "e": 83.357
+    },
+    {
+      "w": "Gentle",
+      "n": "gentle",
+      "who": "zip",
+      "s": 86.092,
+      "e": 86.495
+    },
+    {
+      "w": "paws",
+      "n": "paws",
+      "who": "zip",
+      "s": 86.505,
+      "e": 86.897
+    },
+    {
+      "w": "soft",
+      "n": "soft",
+      "who": "zip",
+      "s": 87.078,
+      "e": 87.501
+    },
+    {
+      "w": "touch",
+      "n": "touch",
+      "who": "zip",
+      "s": 87.512,
+      "e": 87.904
+    },
+    {
+      "w": "no",
+      "n": "no",
+      "who": "zip",
+      "s": 88.105,
+      "e": 88.349
+    },
+    {
+      "w": "zooming",
+      "n": "zooming",
+      "who": "zip",
+      "s": 88.359,
+      "e": 88.847
+    },
+    {
+      "w": "Careful",
+      "n": "careful",
+      "who": "mango",
+      "s": 91.095,
+      "e": 91.505
+    },
+    {
+      "w": "Zip",
+      "n": "zip",
+      "who": "mango",
+      "s": 91.698,
+      "e": 91.959
+    },
+    {
+      "w": "you're",
+      "n": "youre",
+      "who": "mango",
+      "s": 92.164,
+      "e": 92.289
+    },
+    {
+      "w": "trembling",
+      "n": "trembling",
+      "who": "mango",
+      "s": 92.311,
+      "e": 92.755
+    },
+    {
+      "w": "like",
+      "n": "like",
+      "who": "mango",
+      "s": 92.777,
+      "e": 92.925
+    },
+    {
+      "w": "an",
+      "n": "an",
+      "who": "mango",
+      "s": 92.936,
+      "e": 93.016
+    },
+    {
+      "w": "earthquake",
+      "n": "earthquake",
+      "who": "mango",
+      "s": 93.039,
+      "e": 93.55
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "zip",
+      "s": 96.092,
+      "e": 96.241
+    },
+    {
+      "w": "got",
+      "n": "got",
+      "who": "zip",
+      "s": 96.251,
+      "e": 96.495
+    },
+    {
+      "w": "it",
+      "n": "it",
+      "who": "zip",
+      "s": 96.505,
+      "e": 96.707
+    },
+    {
+      "w": "Papaya",
+      "n": "papaya",
+      "who": "zip",
+      "s": 97.441,
+      "e": 97.875
+    },
+    {
+      "w": "number",
+      "n": "number",
+      "who": "zip",
+      "s": 97.886,
+      "e": 98.256
+    },
+    {
+      "w": "one",
+      "n": "one",
+      "who": "zip",
+      "s": 98.267,
+      "e": 98.5
+    },
+    {
+      "w": "is",
+      "n": "is",
+      "who": "zip",
+      "s": 98.511,
+      "e": 98.775
+    },
+    {
+      "w": "whoops",
+      "n": "whoops",
+      "who": "zip",
+      "s": 99.008,
+      "e": 99.485
+    },
+    {
+      "w": "And",
+      "n": "and",
+      "who": "mango",
+      "s": 101.095,
+      "e": 101.243
+    },
+    {
+      "w": "it",
+      "n": "it",
+      "who": "mango",
+      "s": 101.266,
+      "e": 101.38
+    },
+    {
+      "w": "launched",
+      "n": "launched",
+      "who": "mango",
+      "s": 101.402,
+      "e": 101.743
+    },
+    {
+      "w": "into",
+      "n": "into",
+      "who": "mango",
+      "s": 101.766,
+      "e": 101.982
+    },
+    {
+      "w": "orbit",
+      "n": "orbit",
+      "who": "mango",
+      "s": 102.005,
+      "e": 102.414
+    },
+    {
+      "w": "Delicious",
+      "n": "delicious",
+      "who": "mango",
+      "s": 103.205,
+      "e": 103.682
+    },
+    {
+      "w": "catch",
+      "n": "catch",
+      "who": "mango",
+      "s": 103.705,
+      "e": 104.034
+    },
+    {
+      "w": "though",
+      "n": "though",
+      "who": "mango",
+      "s": 104.136,
+      "e": 104.443
+    },
+    {
+      "w": "Still",
+      "n": "still",
+      "who": "turtel",
+      "s": 106.1,
+      "e": 106.472
+    },
+    {
+      "w": "counting",
+      "n": "counting",
+      "who": "turtel",
+      "s": 106.486,
+      "e": 106.898
+    },
+    {
+      "w": "Ten",
+      "n": "ten",
+      "who": "turtel",
+      "s": 107.287,
+      "e": 107.593
+    },
+    {
+      "w": "seconds",
+      "n": "seconds",
+      "who": "turtel",
+      "s": 107.606,
+      "e": 108.058
+    },
+    {
+      "w": "without",
+      "n": "without",
+      "who": "turtel",
+      "s": 108.071,
+      "e": 108.404
+    },
+    {
+      "w": "sprinting",
+      "n": "sprinting",
+      "who": "turtel",
+      "s": 108.417,
+      "e": 108.922
+    },
+    {
+      "w": "Welcome",
+      "n": "welcome",
+      "who": "snooze",
+      "s": 117.136,
+      "e": 117.89
+    },
+    {
+      "w": "to",
+      "n": "to",
+      "who": "snooze",
+      "s": 117.934,
+      "e": 118.106
+    },
+    {
+      "w": "sloth",
+      "n": "sloth",
+      "who": "snooze",
+      "s": 118.128,
+      "e": 118.774
+    },
+    {
+      "w": "class",
+      "n": "class",
+      "who": "snooze",
+      "s": 118.796,
+      "e": 119.722
+    },
+    {
+      "w": "Snooze",
+      "n": "snooze",
+      "who": "zip",
+      "s": 122.092,
+      "e": 122.686
+    },
+    {
+      "w": "Teach",
+      "n": "teach",
+      "who": "zip",
+      "s": 123.398,
+      "e": 123.684
+    },
+    {
+      "w": "me",
+      "n": "me",
+      "who": "zip",
+      "s": 123.695,
+      "e": 123.843
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "zip",
+      "s": 123.854,
+      "e": 123.949
+    },
+    {
+      "w": "ways",
+      "n": "ways",
+      "who": "zip",
+      "s": 123.96,
+      "e": 124.267
+    },
+    {
+      "w": "of",
+      "n": "of",
+      "who": "zip",
+      "s": 124.278,
+      "e": 124.394
+    },
+    {
+      "w": "ultimate",
+      "n": "ultimate",
+      "who": "zip",
+      "s": 124.405,
+      "e": 124.839
+    },
+    {
+      "w": "stillness",
+      "n": "stillness",
+      "who": "zip",
+      "s": 124.85,
+      "e": 125.496
+    },
+    {
+      "w": "Breathe",
+      "n": "breathe",
+      "who": "snooze",
+      "s": 127.136,
+      "e": 127.718
+    },
+    {
+      "w": "in",
+      "n": "in",
+      "who": "snooze",
+      "s": 127.761,
+      "e": 128.106
+    },
+    {
+      "w": "for",
+      "n": "for",
+      "who": "snooze",
+      "s": 128.149,
+      "e": 128.472
+    },
+    {
+      "w": "twenty",
+      "n": "twenty",
+      "who": "snooze",
+      "s": 128.494,
+      "e": 129.054
+    },
+    {
+      "w": "minutes",
+      "n": "minutes",
+      "who": "snooze",
+      "s": 129.097,
+      "e": 129.938
+    },
+    {
+      "w": "Twenty",
+      "n": "twenty",
+      "who": "zip",
+      "s": 132.092,
+      "e": 132.442
+    },
+    {
+      "w": "minutes",
+      "n": "minutes",
+      "who": "zip",
+      "s": 132.453,
+      "e": 132.972
+    },
+    {
+      "w": "My",
+      "n": "my",
+      "who": "zip",
+      "s": 133.695,
+      "e": 133.896
+    },
+    {
+      "w": "brain",
+      "n": "brain",
+      "who": "zip",
+      "s": 133.907,
+      "e": 134.288
+    },
+    {
+      "w": "will",
+      "n": "will",
+      "who": "zip",
+      "s": 134.299,
+      "e": 134.447
+    },
+    {
+      "w": "melt",
+      "n": "melt",
+      "who": "zip",
+      "s": 134.458,
+      "e": 134.871
+    },
+    {
+      "w": "Look",
+      "n": "look",
+      "who": "pip",
+      "s": 136.591,
+      "e": 136.806
+    },
+    {
+      "w": "at",
+      "n": "at",
+      "who": "pip",
+      "s": 136.816,
+      "e": 136.96
+    },
+    {
+      "w": "his",
+      "n": "his",
+      "who": "pip",
+      "s": 136.97,
+      "e": 137.114
+    },
+    {
+      "w": "ears",
+      "n": "ears",
+      "who": "pip",
+      "s": 137.124,
+      "e": 137.503
+    },
+    {
+      "w": "They're",
+      "n": "theyre",
+      "who": "pip",
+      "s": 138.201,
+      "e": 138.395
+    },
+    {
+      "w": "smoking",
+      "n": "smoking",
+      "who": "pip",
+      "s": 138.406,
+      "e": 139.031
+    },
+    {
+      "w": "I'm",
+      "n": "im",
+      "who": "zip",
+      "s": 140.594,
+      "e": 140.838
+    },
+    {
+      "w": "calm",
+      "n": "calm",
+      "who": "zip",
+      "s": 140.849,
+      "e": 141.262
+    },
+    {
+      "w": "I'm",
+      "n": "im",
+      "who": "zip",
+      "s": 141.983,
+      "e": 142.205
+    },
+    {
+      "w": "completely",
+      "n": "completely",
+      "who": "zip",
+      "s": 142.216,
+      "e": 142.778
+    },
+    {
+      "w": "zen",
+      "n": "zen",
+      "who": "zip",
+      "s": 142.788,
+      "e": 143.138
+    },
+    {
+      "w": "Do",
+      "n": "do",
+      "who": "zip",
+      "s": 143.869,
+      "e": 144.017
+    },
+    {
+      "w": "not",
+      "n": "not",
+      "who": "zip",
+      "s": 144.028,
+      "e": 144.303
+    },
+    {
+      "w": "look",
+      "n": "look",
+      "who": "zip",
+      "s": 144.314,
+      "e": 144.494
+    },
+    {
+      "w": "at",
+      "n": "at",
+      "who": "zip",
+      "s": 144.504,
+      "e": 144.61
+    },
+    {
+      "w": "me",
+      "n": "me",
+      "who": "zip",
+      "s": 144.621,
+      "e": 144.886
+    },
+    {
+      "w": "Good",
+      "n": "good",
+      "who": "snooze",
+      "s": 146.136,
+      "e": 146.977
+    },
+    {
+      "w": "Now close",
+      "n": "nowclose",
+      "who": "snooze",
+      "s": 148.5,
+      "e": 149.534
+    },
+    {
+      "w": "one",
+      "n": "one",
+      "who": "snooze",
+      "s": 149.556,
+      "e": 149.879
+    },
+    {
+      "w": "eyelid",
+      "n": "eyelid",
+      "who": "snooze",
+      "s": 149.901,
+      "e": 150.677
+    },
+    {
+      "w": "Final",
+      "n": "final",
+      "who": "ellie",
+      "s": 157.106,
+      "e": 157.55
+    },
+    {
+      "w": "training",
+      "n": "training",
+      "who": "ellie",
+      "s": 157.564,
+      "e": 158.008
+    },
+    {
+      "w": "test",
+      "n": "test",
+      "who": "ellie",
+      "s": 158.022,
+      "e": 158.564
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "ellie",
+      "s": 158.758,
+      "e": 158.869
+    },
+    {
+      "w": "royal",
+      "n": "royal",
+      "who": "ellie",
+      "s": 158.883,
+      "e": 159.231
+    },
+    {
+      "w": "dandelion",
+      "n": "dandelion",
+      "who": "ellie",
+      "s": 159.244,
+      "e": 159.883
+    },
+    {
+      "w": "tea",
+      "n": "tea",
+      "who": "ellie",
+      "s": 159.897,
+      "e": 160.383
+    },
+    {
+      "w": "Cross",
+      "n": "cross",
+      "who": "ellie",
+      "s": 162.106,
+      "e": 162.425
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "ellie",
+      "s": 162.439,
+      "e": 162.536
+    },
+    {
+      "w": "balance",
+      "n": "balance",
+      "who": "ellie",
+      "s": 162.55,
+      "e": 162.994
+    },
+    {
+      "w": "log",
+      "n": "log",
+      "who": "ellie",
+      "s": 163.008,
+      "e": 163.356
+    },
+    {
+      "w": "without",
+      "n": "without",
+      "who": "ellie",
+      "s": 163.369,
+      "e": 163.758
+    },
+    {
+      "w": "spilling",
+      "n": "spilling",
+      "who": "ellie",
+      "s": 163.772,
+      "e": 164.175
+    },
+    {
+      "w": "a",
+      "n": "a",
+      "who": "ellie",
+      "s": 164.189,
+      "e": 164.244
+    },
+    {
+      "w": "single",
+      "n": "single",
+      "who": "ellie",
+      "s": 164.258,
+      "e": 164.633
+    },
+    {
+      "w": "drop",
+      "n": "drop",
+      "who": "ellie",
+      "s": 164.647,
+      "e": 165.161
+    },
+    {
+      "w": "One",
+      "n": "one",
+      "who": "zip",
+      "s": 167.592,
+      "e": 167.878
+    },
+    {
+      "w": "teacup",
+      "n": "teacup",
+      "who": "zip",
+      "s": 167.889,
+      "e": 168.366
+    },
+    {
+      "w": "One",
+      "n": "one",
+      "who": "zip",
+      "s": 169.089,
+      "e": 169.386
+    },
+    {
+      "w": "log",
+      "n": "log",
+      "who": "zip",
+      "s": 169.396,
+      "e": 169.746
+    },
+    {
+      "w": "Infinite",
+      "n": "infinite",
+      "who": "zip",
+      "s": 170.477,
+      "e": 171.006
+    },
+    {
+      "w": "discipline",
+      "n": "discipline",
+      "who": "zip",
+      "s": 171.017,
+      "e": 171.61
+    },
+    {
+      "w": "Halfway",
+      "n": "halfway",
+      "who": "turtel",
+      "s": 173.1,
+      "e": 173.512
+    },
+    {
+      "w": "there",
+      "n": "there",
+      "who": "turtel",
+      "s": 173.526,
+      "e": 173.805
+    },
+    {
+      "w": "Zip",
+      "n": "zip",
+      "who": "turtel",
+      "s": 174.257,
+      "e": 174.616
+    },
+    {
+      "w": "Keep",
+      "n": "keep",
+      "who": "turtel",
+      "s": 175.005,
+      "e": 175.257
+    },
+    {
+      "w": "that",
+      "n": "that",
+      "who": "turtel",
+      "s": 175.271,
+      "e": 175.417
+    },
+    {
+      "w": "focus",
+      "n": "focus",
+      "who": "turtel",
+      "s": 175.43,
+      "e": 176.082
+    },
+    {
+      "w": "Don't",
+      "n": "dont",
+      "who": "zip",
+      "s": 178.092,
+      "e": 178.357
+    },
+    {
+      "w": "wobble",
+      "n": "wobble",
+      "who": "zip",
+      "s": 178.368,
+      "e": 178.781
+    },
+    {
+      "w": "don't",
+      "n": "dont",
+      "who": "zip",
+      "s": 179.025,
+      "e": 179.258
+    },
+    {
+      "w": "sneeze",
+      "n": "sneeze",
+      "who": "zip",
+      "s": 179.268,
+      "e": 179.724
+    },
+    {
+      "w": "don't",
+      "n": "dont",
+      "who": "zip",
+      "s": 179.936,
+      "e": 180.169
+    },
+    {
+      "w": "think",
+      "n": "think",
+      "who": "zip",
+      "s": 180.179,
+      "e": 180.37
+    },
+    {
+      "w": "about",
+      "n": "about",
+      "who": "zip",
+      "s": 180.381,
+      "e": 180.677
+    },
+    {
+      "w": "carrots",
+      "n": "carrots",
+      "who": "zip",
+      "s": 180.688,
+      "e": 181.281
+    },
+    {
+      "w": "He",
+      "n": "he",
+      "who": "ellie",
+      "s": 183.606,
+      "e": 183.828
+    },
+    {
+      "w": "actually",
+      "n": "actually",
+      "who": "ellie",
+      "s": 183.842,
+      "e": 184.356
+    },
+    {
+      "w": "crossed",
+      "n": "crossed",
+      "who": "ellie",
+      "s": 184.369,
+      "e": 184.842
+    },
+    {
+      "w": "it",
+      "n": "it",
+      "who": "ellie",
+      "s": 184.856,
+      "e": 185.161
+    },
+    {
+      "w": "Not",
+      "n": "not",
+      "who": "ellie",
+      "s": 186.125,
+      "e": 186.403
+    },
+    {
+      "w": "a",
+      "n": "a",
+      "who": "ellie",
+      "s": 186.417,
+      "e": 186.472
+    },
+    {
+      "w": "single",
+      "n": "single",
+      "who": "ellie",
+      "s": 186.486,
+      "e": 186.889
+    },
+    {
+      "w": "spill",
+      "n": "spill",
+      "who": "ellie",
+      "s": 186.903,
+      "e": 187.458
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "zip",
+      "s": 188.592,
+      "e": 188.762
+    },
+    {
+      "w": "am",
+      "n": "am",
+      "who": "zip",
+      "s": 188.772,
+      "e": 188.921
+    },
+    {
+      "w": "a",
+      "n": "a",
+      "who": "zip",
+      "s": 188.931,
+      "e": 188.984
+    },
+    {
+      "w": "monk",
+      "n": "monk",
+      "who": "zip",
+      "s": 188.995,
+      "e": 189.419
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "zip",
+      "s": 190.142,
+      "e": 190.322
+    },
+    {
+      "w": "am",
+      "n": "am",
+      "who": "zip",
+      "s": 190.333,
+      "e": 190.492
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "zip",
+      "s": 190.502,
+      "e": 190.597
+    },
+    {
+      "w": "slowest",
+      "n": "slowest",
+      "who": "zip",
+      "s": 190.608,
+      "e": 191.106
+    },
+    {
+      "w": "rabbit",
+      "n": "rabbit",
+      "who": "zip",
+      "s": 191.117,
+      "e": 191.445
+    },
+    {
+      "w": "alive",
+      "n": "alive",
+      "who": "zip",
+      "s": 191.456,
+      "e": 191.964
+    },
+    {
+      "w": "Sunset",
+      "n": "sunset",
+      "who": "turtel",
+      "s": 197.1,
+      "e": 197.672
+    },
+    {
+      "w": "in",
+      "n": "in",
+      "who": "turtel",
+      "s": 197.685,
+      "e": 197.778
+    },
+    {
+      "w": "two",
+      "n": "two",
+      "who": "turtel",
+      "s": 197.792,
+      "e": 198.044
+    },
+    {
+      "w": "minutes",
+      "n": "minutes",
+      "who": "turtel",
+      "s": 198.057,
+      "e": 198.51
+    },
+    {
+      "w": "Zip",
+      "n": "zip",
+      "who": "turtel",
+      "s": 198.898,
+      "e": 199.231
+    },
+    {
+      "w": "might",
+      "n": "might",
+      "who": "turtel",
+      "s": 199.244,
+      "e": 199.47
+    },
+    {
+      "w": "actually",
+      "n": "actually",
+      "who": "turtel",
+      "s": 199.497,
+      "e": 199.962
+    },
+    {
+      "w": "pull",
+      "n": "pull",
+      "who": "turtel",
+      "s": 199.976,
+      "e": 200.215
+    },
+    {
+      "w": "this",
+      "n": "this",
+      "who": "turtel",
+      "s": 200.228,
+      "e": 200.401
+    },
+    {
+      "w": "off",
+      "n": "off",
+      "who": "turtel",
+      "s": 200.414,
+      "e": 200.773
+    },
+    {
+      "w": "Just",
+      "n": "just",
+      "who": "mango",
+      "s": 203.095,
+      "e": 203.334
+    },
+    {
+      "w": "let",
+      "n": "let",
+      "who": "mango",
+      "s": 203.345,
+      "e": 203.448
+    },
+    {
+      "w": "me",
+      "n": "me",
+      "who": "mango",
+      "s": 203.47,
+      "e": 203.573
+    },
+    {
+      "w": "park",
+      "n": "park",
+      "who": "mango",
+      "s": 203.595,
+      "e": 203.88
+    },
+    {
+      "w": "my",
+      "n": "my",
+      "who": "mango",
+      "s": 203.891,
+      "e": 204.027
+    },
+    {
+      "w": "giant",
+      "n": "giant",
+      "who": "mango",
+      "s": 204.05,
+      "e": 204.402
+    },
+    {
+      "w": "harvest",
+      "n": "harvest",
+      "who": "mango",
+      "s": 204.425,
+      "e": 204.811
+    },
+    {
+      "w": "cart",
+      "n": "cart",
+      "who": "mango",
+      "s": 204.823,
+      "e": 205.016
+    },
+    {
+      "w": "here",
+      "n": "here",
+      "who": "mango",
+      "s": 205.039,
+      "e": 205.323
+    },
+    {
+      "w": "Mango",
+      "n": "mango",
+      "who": "ellie",
+      "s": 208.606,
+      "e": 209.203
+    },
+    {
+      "w": "watch",
+      "n": "watch",
+      "who": "ellie",
+      "s": 209.369,
+      "e": 209.633
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "ellie",
+      "s": 209.647,
+      "e": 209.758
+    },
+    {
+      "w": "wooden",
+      "n": "wooden",
+      "who": "ellie",
+      "s": 209.772,
+      "e": 210.05
+    },
+    {
+      "w": "wheel",
+      "n": "wheel",
+      "who": "ellie",
+      "s": 210.064,
+      "e": 210.231
+    },
+    {
+      "w": "block",
+      "n": "block",
+      "who": "ellie",
+      "s": 210.244,
+      "e": 210.8
+    },
+    {
+      "w": "Uh",
+      "n": "uh",
+      "who": "mango",
+      "s": 213.095,
+      "e": 213.38
+    },
+    {
+      "w": "oh",
+      "n": "oh",
+      "who": "mango",
+      "s": 213.391,
+      "e": 213.72
+    },
+    {
+      "w": "The",
+      "n": "the",
+      "who": "mango",
+      "s": 214.511,
+      "e": 214.636
+    },
+    {
+      "w": "brakes",
+      "n": "brakes",
+      "who": "mango",
+      "s": 214.659,
+      "e": 214.943
+    },
+    {
+      "w": "just",
+      "n": "just",
+      "who": "mango",
+      "s": 214.966,
+      "e": 215.159
+    },
+    {
+      "w": "snapped",
+      "n": "snapped",
+      "who": "mango",
+      "s": 215.182,
+      "e": 215.659
+    },
+    {
+      "w": "Hundreds",
+      "n": "hundreds",
+      "who": "pip",
+      "s": 217.591,
+      "e": 218.001
+    },
+    {
+      "w": "of",
+      "n": "of",
+      "who": "pip",
+      "s": 218.011,
+      "e": 218.114
+    },
+    {
+      "w": "mangoes",
+      "n": "mangoes",
+      "who": "pip",
+      "s": 218.124,
+      "e": 218.544
+    },
+    {
+      "w": "rolling",
+      "n": "rolling",
+      "who": "pip",
+      "s": 218.554,
+      "e": 218.872
+    },
+    {
+      "w": "down",
+      "n": "down",
+      "who": "pip",
+      "s": 218.882,
+      "e": 219.087
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "pip",
+      "s": 219.097,
+      "e": 219.159
+    },
+    {
+      "w": "canyon",
+      "n": "canyon",
+      "who": "pip",
+      "s": 219.169,
+      "e": 219.681
+    },
+    {
+      "w": "My",
+      "n": "my",
+      "who": "mango",
+      "s": 222.595,
+      "e": 222.777
+    },
+    {
+      "w": "sweet",
+      "n": "sweet",
+      "who": "mango",
+      "s": 222.8,
+      "e": 223.084
+    },
+    {
+      "w": "papayas",
+      "n": "papayas",
+      "who": "mango",
+      "s": 223.107,
+      "e": 223.732
+    },
+    {
+      "w": "My",
+      "n": "my",
+      "who": "mango",
+      "s": 224.534,
+      "e": 224.716
+    },
+    {
+      "w": "golden",
+      "n": "golden",
+      "who": "mango",
+      "s": 224.727,
+      "e": 225.102
+    },
+    {
+      "w": "bananas",
+      "n": "bananas",
+      "who": "mango",
+      "s": 225.125,
+      "e": 225.716
+    },
+    {
+      "w": "Save",
+      "n": "save",
+      "who": "mango",
+      "s": 226.523,
+      "e": 226.932
+    },
+    {
+      "w": "them",
+      "n": "them",
+      "who": "mango",
+      "s": 226.943,
+      "e": 227.227
+    },
+    {
+      "w": "They're",
+      "n": "theyre",
+      "who": "ellie",
+      "s": 228.106,
+      "e": 228.342
+    },
+    {
+      "w": "rolling",
+      "n": "rolling",
+      "who": "ellie",
+      "s": 228.356,
+      "e": 228.717
+    },
+    {
+      "w": "too",
+      "n": "too",
+      "who": "ellie",
+      "s": 228.731,
+      "e": 228.939
+    },
+    {
+      "w": "fast",
+      "n": "fast",
+      "who": "ellie",
+      "s": 228.953,
+      "e": 229.619
+    },
+    {
+      "w": "We",
+      "n": "we",
+      "who": "ellie",
+      "s": 230.583,
+      "e": 230.75
+    },
+    {
+      "w": "can't",
+      "n": "cant",
+      "who": "ellie",
+      "s": 230.764,
+      "e": 231.042
+    },
+    {
+      "w": "reach",
+      "n": "reach",
+      "who": "ellie",
+      "s": 231.056,
+      "e": 231.319
+    },
+    {
+      "w": "them",
+      "n": "them",
+      "who": "ellie",
+      "s": 231.333,
+      "e": 231.486
+    },
+    {
+      "w": "in",
+      "n": "in",
+      "who": "ellie",
+      "s": 231.5,
+      "e": 231.625
+    },
+    {
+      "w": "time",
+      "n": "time",
+      "who": "ellie",
+      "s": 231.639,
+      "e": 232.194
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "zip",
+      "s": 234.092,
+      "e": 234.23
+    },
+    {
+      "w": "can't",
+      "n": "cant",
+      "who": "zip",
+      "s": 234.241,
+      "e": 234.537
+    },
+    {
+      "w": "move",
+      "n": "move",
+      "who": "zip",
+      "s": 234.548,
+      "e": 234.908
+    },
+    {
+      "w": "The",
+      "n": "the",
+      "who": "zip",
+      "s": 235.631,
+      "e": 235.79
+    },
+    {
+      "w": "bet",
+      "n": "bet",
+      "who": "zip",
+      "s": 235.801,
+      "e": 236.14
+    },
+    {
+      "w": "My",
+      "n": "my",
+      "who": "zip",
+      "s": 236.881,
+      "e": 237.083
+    },
+    {
+      "w": "golden",
+      "n": "golden",
+      "who": "zip",
+      "s": 237.093,
+      "e": 237.506
+    },
+    {
+      "w": "carrot",
+      "n": "carrot",
+      "who": "zip",
+      "s": 237.517,
+      "e": 237.972
+    },
+    {
+      "w": "Zip",
+      "n": "zip",
+      "who": "turtel",
+      "s": 239.1,
+      "e": 239.552
+    },
+    {
+      "w": "forget",
+      "n": "forget",
+      "who": "turtel",
+      "s": 239.672,
+      "e": 239.951
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "turtel",
+      "s": 239.964,
+      "e": 240.057
+    },
+    {
+      "w": "bet",
+      "n": "bet",
+      "who": "turtel",
+      "s": 240.071,
+      "e": 240.377
+    },
+    {
+      "w": "Unleash",
+      "n": "unleash",
+      "who": "turtel",
+      "s": 240.765,
+      "e": 241.244
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "turtel",
+      "s": 241.257,
+      "e": 241.351
+    },
+    {
+      "w": "speed",
+      "n": "speed",
+      "who": "turtel",
+      "s": 241.364,
+      "e": 241.803
+    },
+    {
+      "w": "THAT'S",
+      "n": "thats",
+      "who": "zip",
+      "s": 252.092,
+      "e": 252.378
+    },
+    {
+      "w": "WHAT",
+      "n": "what",
+      "who": "zip",
+      "s": 252.389,
+      "e": 252.527
+    },
+    {
+      "w": "I'VE",
+      "n": "ive",
+      "who": "zip",
+      "s": 252.537,
+      "e": 252.696
+    },
+    {
+      "w": "BEEN",
+      "n": "been",
+      "who": "zip",
+      "s": 252.707,
+      "e": 252.876
+    },
+    {
+      "w": "WAITING",
+      "n": "waiting",
+      "who": "zip",
+      "s": 252.887,
+      "e": 253.226
+    },
+    {
+      "w": "TO",
+      "n": "to",
+      "who": "zip",
+      "s": 253.236,
+      "e": 253.332
+    },
+    {
+      "w": "HEAR",
+      "n": "hear",
+      "who": "zip",
+      "s": 253.342,
+      "e": 253.703
+    },
+    {
+      "w": "He",
+      "n": "he",
+      "who": "mango",
+      "s": 268.095,
+      "e": 268.243
+    },
+    {
+      "w": "caught",
+      "n": "caught",
+      "who": "mango",
+      "s": 268.266,
+      "e": 268.493
+    },
+    {
+      "w": "every",
+      "n": "every",
+      "who": "mango",
+      "s": 268.505,
+      "e": 268.743
+    },
+    {
+      "w": "single",
+      "n": "single",
+      "who": "mango",
+      "s": 268.766,
+      "e": 269.107
+    },
+    {
+      "w": "fruit",
+      "n": "fruit",
+      "who": "mango",
+      "s": 269.118,
+      "e": 269.368
+    },
+    {
+      "w": "in",
+      "n": "in",
+      "who": "mango",
+      "s": 269.38,
+      "e": 269.482
+    },
+    {
+      "w": "midair",
+      "n": "midair",
+      "who": "mango",
+      "s": 269.505,
+      "e": 269.97
+    },
+    {
+      "w": "A",
+      "n": "a",
+      "who": "ellie",
+      "s": 273.106,
+      "e": 273.231
+    },
+    {
+      "w": "thirty-foot",
+      "n": "thirtyfoot",
+      "who": "ellie",
+      "s": 273.244,
+      "e": 273.842
+    },
+    {
+      "w": "fruit",
+      "n": "fruit",
+      "who": "ellie",
+      "s": 273.856,
+      "e": 274.133
+    },
+    {
+      "w": "pyramid",
+      "n": "pyramid",
+      "who": "ellie",
+      "s": 274.147,
+      "e": 274.786
+    },
+    {
+      "w": "Not",
+      "n": "not",
+      "who": "ellie",
+      "s": 275.75,
+      "e": 276.028
+    },
+    {
+      "w": "a",
+      "n": "a",
+      "who": "ellie",
+      "s": 276.042,
+      "e": 276.097
+    },
+    {
+      "w": "single",
+      "n": "single",
+      "who": "ellie",
+      "s": 276.111,
+      "e": 276.514
+    },
+    {
+      "w": "bruise",
+      "n": "bruise",
+      "who": "ellie",
+      "s": 276.528,
+      "e": 277.153
+    },
+    {
+      "w": "You",
+      "n": "you",
+      "who": "turtel",
+      "s": 279.1,
+      "e": 279.326
+    },
+    {
+      "w": "failed",
+      "n": "failed",
+      "who": "turtel",
+      "s": 279.339,
+      "e": 279.632
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "turtel",
+      "s": 279.645,
+      "e": 279.712
+    },
+    {
+      "w": "slow",
+      "n": "slow",
+      "who": "turtel",
+      "s": 279.725,
+      "e": 280.044
+    },
+    {
+      "w": "bet",
+      "n": "bet",
+      "who": "turtel",
+      "s": 280.057,
+      "e": 280.31
+    },
+    {
+      "w": "but",
+      "n": "but",
+      "who": "turtel",
+      "s": 280.696,
+      "e": 280.842
+    },
+    {
+      "w": "you",
+      "n": "you",
+      "who": "turtel",
+      "s": 280.855,
+      "e": 280.935
+    },
+    {
+      "w": "saved",
+      "n": "saved",
+      "who": "turtel",
+      "s": 280.948,
+      "e": 281.268
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "turtel",
+      "s": 281.281,
+      "e": 281.347
+    },
+    {
+      "w": "whole",
+      "n": "whole",
+      "who": "turtel",
+      "s": 281.361,
+      "e": 281.666
+    },
+    {
+      "w": "harvest",
+      "n": "harvest",
+      "who": "turtel",
+      "s": 281.68,
+      "e": 282.291
+    },
+    {
+      "w": "You",
+      "n": "you",
+      "who": "turtel",
+      "s": 284.6,
+      "e": 284.786
+    },
+    {
+      "w": "still",
+      "n": "still",
+      "who": "turtel",
+      "s": 284.799,
+      "e": 285.105
+    },
+    {
+      "w": "earned",
+      "n": "earned",
+      "who": "turtel",
+      "s": 285.119,
+      "e": 285.358
+    },
+    {
+      "w": "this",
+      "n": "this",
+      "who": "turtel",
+      "s": 285.371,
+      "e": 285.504
+    },
+    {
+      "w": "golden",
+      "n": "golden",
+      "who": "turtel",
+      "s": 285.518,
+      "e": 285.903
+    },
+    {
+      "w": "carrot",
+      "n": "carrot",
+      "who": "turtel",
+      "s": 285.916,
+      "e": 286.355
+    },
+    {
+      "w": "Gerald",
+      "n": "gerald",
+      "who": "turtel",
+      "s": 286.488,
+      "e": 286.927
+    },
+    {
+      "w": "Best",
+      "n": "best",
+      "who": "zip",
+      "s": 290.092,
+      "e": 290.431
+    },
+    {
+      "w": "slowest",
+      "n": "slowest",
+      "who": "zip",
+      "s": 290.442,
+      "e": 290.993
+    },
+    {
+      "w": "day",
+      "n": "day",
+      "who": "zip",
+      "s": 291.003,
+      "e": 291.215
+    },
+    {
+      "w": "of",
+      "n": "of",
+      "who": "zip",
+      "s": 291.226,
+      "e": 291.342
+    },
+    {
+      "w": "my",
+      "n": "my",
+      "who": "zip",
+      "s": 291.353,
+      "e": 291.533
+    },
+    {
+      "w": "entire",
+      "n": "entire",
+      "who": "zip",
+      "s": 291.544,
+      "e": 292.052
+    },
+    {
+      "w": "life",
+      "n": "life",
+      "who": "zip",
+      "s": 292.063,
+      "e": 292.455
+    },
+    {
+      "w": "Did",
+      "n": "did",
+      "who": "snooze",
+      "s": 295.136,
+      "e": 295.459
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "snooze",
+      "s": 295.503,
+      "e": 295.653
+    },
+    {
+      "w": "bet",
+      "n": "bet",
+      "who": "snooze",
+      "s": 295.697,
+      "e": 296.02
+    },
+    {
+      "w": "start",
+      "n": "start",
+      "who": "snooze",
+      "s": 296.063,
+      "e": 296.623
+    },
+    {
+      "w": "yet",
+      "n": "yet",
+      "who": "snooze",
+      "s": 296.666,
+      "e": 297.291
+    }
+  ]
+}

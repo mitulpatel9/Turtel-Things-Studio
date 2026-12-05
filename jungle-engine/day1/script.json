@@ -1,0 +1,236 @@
+{
+ "title": "The Bamboo Theory: Why Your Hard Work Isn't Showing Yet",
+ "voices": {
+  "turtel": [
+   "en-US-AndrewNeural",
+   {
+    "rate": "-6%",
+    "pitch": "-2Hz"
+   }
+  ],
+  "zip": [
+   "en-US-AnaNeural",
+   {
+    "rate": "+18%",
+    "pitch": "+6Hz"
+   }
+  ],
+  "mango": [
+   "en-US-GuyNeural",
+   {
+    "rate": "+10%",
+    "pitch": "+14Hz"
+   }
+  ],
+  "ellie": [
+   "en-US-JennyNeural",
+   {
+    "rate": "-14%",
+    "pitch": "-8Hz"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "lines": [
+    [
+     "turtel",
+     "Day one. I just planted this tiny bamboo shoot."
+    ],
+    [
+     "zip",
+     "That's it? You're watering a stick?"
+    ],
+    [
+     "turtel",
+     "For years, this plant looks like it's doing nothing. Then it shoots up faster than almost anything on Earth. This is the Bamboo Theory."
+    ]
+   ]
+  },
+  {
+   "id": "intro",
+   "lines": [
+    [
+     "turtel",
+     "Welcome to Turtel Things Studio. In the next five minutes, you'll learn why your hard work isn't showing yet, and why that might be the best sign of all."
+    ]
+   ]
+  },
+  {
+   "id": "story",
+   "lines": [
+    [
+     "turtel",
+     "So every morning, I watered my little bamboo. Rain or sun, every single day."
+    ],
+    [
+     "turtel",
+     "Some days I didn't feel like it. My shell was cold, and the stick looked exactly the same as yesterday. I watered it anyway."
+    ],
+    [
+     "turtel",
+     "Zip, on the other hand, planted a sunflower. Sunflowers are fast. Really fast."
+    ],
+    [
+     "turtel",
+     "Day thirty. Nothing. Day one hundred. Still nothing."
+    ],
+    [
+     "zip",
+     "Look at my sunflower! It grew taller than me in one week!"
+    ],
+    [
+     "mango",
+     "Hey Turtel! How's your stick doing? Ha ha ha!"
+    ],
+    [
+     "turtel",
+     "Honestly? It hurt a little. Everyone could see Zip's flower. Nobody could see my progress. But I kept watering."
+    ]
+   ]
+  },
+  {
+   "id": "rule1",
+   "lines": [
+    [
+     "turtel",
+     "Rule number one. Growth starts underground."
+    ],
+    [
+     "ellie",
+     "Turtel, dear. Look under the soil."
+    ],
+    [
+     "turtel",
+     "Under the ground, my bamboo was busy. Its roots were spreading wide and deep, getting ready for something big. Some bamboo spends its early years mostly building roots, just like this."
+    ],
+    [
+     "turtel",
+     "From above, it looks like nothing is happening. Below, everything is happening."
+    ],
+    [
+     "turtel",
+     "Those roots were collecting water, storing energy, and holding the soil tight. Every day I watered, the roots got a little stronger. I just couldn't see it."
+    ],
+    [
+     "ellie",
+     "The deeper the roots, the taller it can grow."
+    ]
+   ]
+  },
+  {
+   "id": "rule2",
+   "lines": [
+    [
+     "turtel",
+     "Rule number two. When the roots are ready, things move fast."
+    ],
+    [
+     "turtel",
+     "One morning, a new shoot pushed out of the ground. And then it grew. And grew. Some bamboo shoots can grow close to one metre in a single day."
+    ],
+    [
+     "turtel",
+     "That's taller than me, in twenty four hours."
+    ],
+    [
+     "zip",
+     "Wait... what?!"
+    ],
+    [
+     "turtel",
+     "That's the part everyone notices. But it only happened because of all those boring days of watering."
+    ]
+   ]
+  },
+  {
+   "id": "rule3",
+   "lines": [
+    [
+     "turtel",
+     "Rule number three. Deep roots survive storms."
+    ],
+    [
+     "turtel",
+     "Then a big storm came. Zip's sunflower grew fast, but its roots were shallow. It fell over in one night. My bamboo bent in the wind... but it didn't break."
+    ],
+    [
+     "mango",
+     "Uh... Turtel? Your stick is still standing."
+    ],
+    [
+     "ellie",
+     "Fast growth is exciting, dear. Deep growth lasts."
+    ],
+    [
+     "turtel",
+     "Here's the trap. Most people quit during their root years. They work for months, see nothing, and decide it's not working. But the roots were growing the whole time."
+    ]
+   ]
+  },
+  {
+   "id": "example",
+   "lines": [
+    [
+     "turtel",
+     "Even famous success stories have root years. J. K. Rowling's first Harry Potter book was rejected by twelve publishers, before one finally said yes."
+    ],
+    [
+     "turtel",
+     "Musicians practise the same song hundreds of times. Athletes train for years, for a race that lasts ten seconds. Those are their root years."
+    ],
+    [
+     "turtel",
+     "And think about your favourite singer, or your favourite YouTuber. You only met them when they got famous. You never saw the years of practice in an empty room."
+    ]
+   ]
+  },
+  {
+   "id": "steps",
+   "lines": [
+    [
+     "turtel",
+     "So how do you grow like bamboo? Three simple steps."
+    ],
+    [
+     "turtel",
+     "One. Pick one seed. Choose one goal, not ten."
+    ],
+    [
+     "turtel",
+     "If you plant ten seeds and water each one once, nothing grows."
+    ],
+    [
+     "turtel",
+     "Two. Water it every day. One small action, even when you see nothing."
+    ],
+    [
+     "turtel",
+     "Five minutes counts. One page counts. One push-up counts."
+    ],
+    [
+     "turtel",
+     "Three. Measure your roots, not your height. Count the days you showed up, not the results. Put a tick on a calendar every day you water your seed."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "lines": [
+    [
+     "turtel",
+     "If you feel like nothing is happening right now, remember the bamboo. Your roots are growing. Keep watering."
+    ],
+    [
+     "turtel",
+     "So here's your challenge. Pick one seed today, and water it for thirty days. Then come back, and tell me how your roots are doing."
+    ],
+    [
+     "turtel",
+     "If this helped you, subscribe to Turtel Things Studio, and comment a little plant if you're on day one of something new. See you tomorrow, jungle!"
+    ]
+   ]
+  }
+ ]
+}

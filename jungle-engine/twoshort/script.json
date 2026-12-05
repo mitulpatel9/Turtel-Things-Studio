@@ -1,0 +1,25 @@
+{
+ "title": "Slow Morning vs Fast Morning (Short)",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["zip", "Up! Dressed! Teeth!", 0.4],
+   ["turtel", "Mmm... morning.", 3.4],
+   ["zip", "Breakfast! Done!", 5.4],
+   ["turtel", "One... strawberry.", 7.6],
+   ["zip", "Bed made. Five times.", 10.8],
+   ["turtel", "Big stretch.", 13.8],
+   ["zip", "I'm SO bored.", 16.6],
+   ["turtel", "Now I brush my teeth.", 19.0],
+   ["pip", "Turtles don't have teeth!", 22.2],
+   ["turtel", "Oh. Then I'm done.", 25.0],
+   ["zip", "Finally! Let's GO!", 28.4],
+   ["turtel", "Nap first.", 31.6],
+   ["zip", "NOOO!", 34.0]
+  ]}
+ ]
+}

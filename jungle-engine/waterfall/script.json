@@ -1,0 +1,151 @@
+{
+  "title": "Turtel and the Lost Waterfall",
+  "voices": {
+    "turtel": [
+      "en-US-AndrewNeural",
+      {
+        "rate": "-4%",
+        "pitch": "-2Hz"
+      }
+    ],
+    "zip": [
+      "en-US-AnaNeural",
+      {
+        "rate": "+18%",
+        "pitch": "+6Hz"
+      }
+    ],
+    "snooze": [
+      "en-US-GuyNeural",
+      {
+        "rate": "-42%",
+        "pitch": "-14Hz"
+      }
+    ],
+    "mango": [
+      "en-US-GuyNeural",
+      {
+        "rate": "+10%",
+        "pitch": "+14Hz"
+      }
+    ],
+    "ellie": [
+      "en-US-JennyNeural",
+      {
+        "rate": "-10%",
+        "pitch": "-8Hz"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "intro_legend",
+      "dur": 25,
+      "lines": [
+        ["turtel", "For two hundred years, explorers searched for the Lost Waterfall. Behold, the ancient map!", 1.5],
+        ["zip", "DID SOMEONE SAY ADVENTURE?! Give me the map, I'll sprint there in three seconds flat!", 9.5],
+        ["turtel", "Patience, Zip! The map warns of three perils: the Slippery Rapids, the Echo Cave, and the Endless Fog.", 16.5]
+      ]
+    },
+    {
+      "id": "river_rapids",
+      "dur": 30,
+      "lines": [
+        ["turtel", "Peril number one: The Slippery Rapids. The riddle says: Step only on the carved spiral stones.", 1.5],
+        ["zip", "Parkour! Look at my incredible footwork—WHOA!", 10.5],
+        ["zip", "The mud is very refreshing today!", 18.0],
+        ["turtel", "I did say spiral stones, Zip. Not the mossy boulders.", 22.5]
+      ]
+    },
+    {
+      "id": "shortcut_peril",
+      "dur": 25,
+      "lines": [
+        ["zip", "Okay, so the river was a tie! But look! A shortcut! Saving time is my middle name!", 1.5],
+        ["turtel", "Zip, that sign has warning skull doodles painted on it.", 9.0],
+        ["zip", "Those are friendly skulls! See ya at the waterfall!", 14.5],
+        ["zip", "Change of plans! That caterpillar has deeply terrifying energy!", 19.5]
+      ]
+    },
+    {
+      "id": "echo_cave",
+      "dur": 30,
+      "lines": [
+        ["turtel", "Peril number two: The Echo Cave. The parchment says absolute silence is required.", 1.5],
+        ["zip", "ECHO CHECK! CAN ANYONE HEAR ME?! HELLOOOO!", 9.5],
+        ["snooze", "Zip... please... I was... dreaming... about... warm... toast...", 16.0],
+        ["zip", "Snooze?! What are you doing sleeping in the perilous Cave of Doom?!", 23.5]
+      ]
+    },
+    {
+      "id": "cave_tunnels",
+      "dur": 25,
+      "lines": [
+        ["snooze", "Great... acoustics... for... snoring...", 1.2],
+        ["zip", "Three tunnels! Tunnel C looks fast and intense!", 7.5],
+        ["turtel", "Tunnel C is full of giant sleeping crocodile footprints.", 12.5],
+        ["zip", "On second thought, let's take whichever tunnel Turtel likes best!", 17.5]
+      ]
+    },
+    {
+      "id": "foggy_toll",
+      "dur": 30,
+      "lines": [
+        ["turtel", "Peril number three: The Endless Fog of Mount Mist.", 1.5],
+        ["zip", "I can't see my own whiskers! Turtel, are you there?! Are we lost forever?!", 7.5],
+        ["mango", "Halt, brave explorers! Welcome to Mango's official mountain toll booth!", 15.0],
+        ["turtel", "Mango, you live behind our kitchen. Did you set up a cardboard toll on a cliff?!", 21.5]
+      ]
+    },
+    {
+      "id": "rapids_danger",
+      "dur": 30,
+      "lines": [
+        ["mango", "A monkey has to diversify his assets! The waterfall is straight ahead!", 1.5],
+        ["zip", "WE MADE IT! I CAN HEAR THE ROAR! FIRST ONE THERE GETS THE GLORY!", 8.0],
+        ["zip", "WAIT! THE LOG IS SNAPPING! THE CURRENT IS TOO STRONG!", 16.5],
+        ["zip", "TURTEL! HELP! MY SPEED HAS BETRAYED ME!", 22.5]
+      ]
+    },
+    {
+      "id": "turtle_rescue",
+      "dur": 35,
+      "lines": [
+        ["turtel", "Hold on to that center rock, Zip! Don't let go!", 1.5],
+        ["turtel", "The map riddle says: In the wildest torrent, the heavy stone turtles never move!", 7.5],
+        ["zip", "I'M SLIPPING! MY PAWS ARE SO WET!", 16.5],
+        ["turtel", "Grab my shell! Step by step, I've got you!", 22.0],
+        ["zip", "Phew! My heart is beating at twelve thousand beats per minute!", 28.5]
+      ]
+    },
+    {
+      "id": "grotto_reveal",
+      "dur": 30,
+      "lines": [
+        ["turtel", "Look through the mist curtain, Zip...", 1.5],
+        ["zip", "Whoa... Turtel... look at the crystal water! And the golden glowing fruit!", 6.5],
+        ["ellie", "Oh! Hello, boys! The water temperature in the grotto pool is simply divine today!", 14.5],
+        ["zip", "AUNT ELLIE?! HOW ARE YOU ALREADY HERE?!", 21.0],
+        ["ellie", "I took the public paved walking trail. It has lovely handrails.", 25.0]
+      ]
+    },
+    {
+      "id": "golden_harvest",
+      "dur": 25,
+      "lines": [
+        ["zip", "You know Turtel... if I had listened to the map, I wouldn't have slipped in the mud or almost plummeted over a cliff.", 1.5],
+        ["turtel", "Speed gets you there fast, Zip. But patience makes sure you actually arrive.", 11.5],
+        ["zip", "Yeah. Slow, calm, and steady. That's the brand new Zip from now on.", 18.5]
+      ]
+    },
+    {
+      "id": "outro_loop",
+      "dur": 15,
+      "lines": [
+        ["turtel", "Now let's take a calm, gentle stroll back home before sunset.", 1.2],
+        ["zip", "RACE YOU TO THE BOTTOM! LAST ONE HOME EATS SNOOZE'S TOAST!", 6.0],
+        ["turtel", "Some things in the jungle never change.", 11.0]
+      ]
+    }
+  ]
+}

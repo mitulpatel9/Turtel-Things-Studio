@@ -1,0 +1,17 @@
+{
+  "voices": {
+    "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+    "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}]
+  },
+  "start": 0.8,
+  "thefts": 5,
+  "theftEvery": 2.0,
+  "lines": [
+    {"id": "save", "who": "turtel", "text": "Six perfect strawberries. I'm saving them for later."},
+    {"id": "sworn", "who": "turtel", "text": "Hmm. I could have sworn there were six.", "gap": 11.4},
+    {"id": "mmhm", "who": "mango", "text": "Mm hmm?", "gap": 0.7},
+    {"id": "mango", "who": "turtel", "text": "MANGO!", "gap": 0.6},
+    {"id": "share", "who": "mango", "text": "Sharing is caring?", "gap": 0.4}
+  ],
+  "tail": 1.2
+}

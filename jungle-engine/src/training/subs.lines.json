@@ -1,0 +1,312 @@
+[
+ {
+  "id": "1",
+  "who": "mango",
+  "text": "Watch this! SUPERHERO LANDING!"
+ },
+ {
+  "id": "2",
+  "who": "zip",
+  "text": "Is he okay?"
+ },
+ {
+  "id": "3",
+  "who": "mango",
+  "text": "I meant to land like this."
+ },
+ {
+  "id": "4",
+  "who": "turtel",
+  "text": "Welcome, heroes, to Training Day!"
+ },
+ {
+  "id": "5",
+  "who": "pip",
+  "text": "Training? I thought we were already heroes."
+ },
+ {
+  "id": "6",
+  "who": "turtel",
+  "text": "Real heroes practice. Every day."
+ },
+ {
+  "id": "7",
+  "who": "zip",
+  "text": "Can we practice FAST?"
+ },
+ {
+  "id": "8",
+  "who": "turtel",
+  "text": "First station: landings!"
+ },
+ {
+  "id": "9",
+  "who": "mango",
+  "text": "My time to shine!"
+ },
+ {
+  "id": "10",
+  "who": "ellie",
+  "text": "Please be careful, Mango."
+ },
+ {
+  "id": "11",
+  "who": "mango",
+  "text": "Try number two!"
+ },
+ {
+  "id": "12",
+  "who": "pip",
+  "text": "You landed in a bush."
+ },
+ {
+  "id": "13",
+  "who": "mango",
+  "text": "Try number three!"
+ },
+ {
+  "id": "14",
+  "who": "zip",
+  "text": "Ow! Why me?!"
+ },
+ {
+  "id": "15",
+  "who": "mango",
+  "text": "Sorry! Try number four!"
+ },
+ {
+  "id": "16",
+  "who": "ellie",
+  "text": "He bounced off my back!"
+ },
+ {
+  "id": "17",
+  "who": "turtel",
+  "text": "Landings... need more practice."
+ },
+ {
+  "id": "18",
+  "who": "mango",
+  "text": "My knees need a hug."
+ },
+ {
+  "id": "19",
+  "who": "turtel",
+  "text": "Next. Blur, learn to stop."
+ },
+ {
+  "id": "20",
+  "who": "zip",
+  "text": "Stop. Easy. Watch!"
+ },
+ {
+  "id": "21",
+  "who": "pip",
+  "text": "You knocked over every cone."
+ },
+ {
+  "id": "22",
+  "who": "zip",
+  "text": "I stopped! At the tree."
+ },
+ {
+  "id": "23",
+  "who": "ellie",
+  "text": "I'll help! Pillow wall!"
+ },
+ {
+  "id": "24",
+  "who": "zip",
+  "text": "Here I go again!"
+ },
+ {
+  "id": "25",
+  "who": "turtel",
+  "text": "Better!"
+ },
+ {
+  "id": "26",
+  "who": "turtel",
+  "text": "Echo. Voice training."
+ },
+ {
+  "id": "27",
+  "who": "pip",
+  "text": "Copy any sound? Easy!"
+ },
+ {
+  "id": "28",
+  "who": "pip",
+  "text": "FWEEEET!"
+ },
+ {
+  "id": "29",
+  "who": "zip",
+  "text": "That's the whistle! Line up!"
+ },
+ {
+  "id": "30",
+  "who": "pip",
+  "text": "FWEEET! FWEEET!"
+ },
+ {
+  "id": "31",
+  "who": "mango",
+  "text": "Stop whistling! I'm dizzy!"
+ },
+ {
+  "id": "32",
+  "who": "turtel",
+  "text": "Pip! Only one whistle!"
+ },
+ {
+  "id": "33",
+  "who": "pip",
+  "text": "Sorry! FWEE..."
+ },
+ {
+  "id": "34",
+  "who": "turtel",
+  "text": "Trunk Tank. Strength test."
+ },
+ {
+  "id": "35",
+  "who": "ellie",
+  "text": "Lifting... a log!"
+ },
+ {
+  "id": "36",
+  "who": "zip",
+  "text": "Snooze is ON the log!"
+ },
+ {
+  "id": "37",
+  "who": "snooze",
+  "text": "Five... more... minutes."
+ },
+ {
+  "id": "38",
+  "who": "ellie",
+  "text": "He didn't even wake up!"
+ },
+ {
+  "id": "39",
+  "who": "turtel",
+  "text": "Snooze passes the sleep test."
+ },
+ {
+  "id": "40",
+  "who": "turtel",
+  "text": "Final test! The obstacle course!"
+ },
+ {
+  "id": "41",
+  "who": "turtel",
+  "text": "Ready, set... GO!"
+ },
+ {
+  "id": "42",
+  "who": "zip",
+  "text": "Too fast! I missed the bridge!"
+ },
+ {
+  "id": "43",
+  "who": "mango",
+  "text": "Superhero swing!"
+ },
+ {
+  "id": "44",
+  "who": "pip",
+  "text": "I'll fly over! Oof! A branch!"
+ },
+ {
+  "id": "45",
+  "who": "ellie",
+  "text": "The bridge is too small for me!"
+ },
+ {
+  "id": "46",
+  "who": "turtel",
+  "text": "Is everyone okay?"
+ },
+ {
+  "id": "47",
+  "who": "mango",
+  "text": "Nope."
+ },
+ {
+  "id": "48",
+  "who": "mango",
+  "text": "We're the worst heroes ever."
+ },
+ {
+  "id": "49",
+  "who": "pip",
+  "text": "We can't even finish the course."
+ },
+ {
+  "id": "50",
+  "who": "zip",
+  "text": "Maybe we're not heroes."
+ },
+ {
+  "id": "51",
+  "who": "turtel",
+  "text": "Wait. What do heroes do?"
+ },
+ {
+  "id": "52",
+  "who": "ellie",
+  "text": "They... help people?"
+ },
+ {
+  "id": "53",
+  "who": "turtel",
+  "text": "Then let's help each other!"
+ },
+ {
+  "id": "54",
+  "who": "ellie",
+  "text": "Climb on my back, everyone!"
+ },
+ {
+  "id": "55",
+  "who": "zip",
+  "text": "Mango! Catch me so I can stop!"
+ },
+ {
+  "id": "56",
+  "who": "mango",
+  "text": "Got you! Hero catch!"
+ },
+ {
+  "id": "57",
+  "who": "pip",
+  "text": "We all finished! Together!"
+ },
+ {
+  "id": "58",
+  "who": "turtel",
+  "text": "That's what makes a team of heroes."
+ },
+ {
+  "id": "59",
+  "who": "mango",
+  "text": "One more try. Superhero landing!"
+ },
+ {
+  "id": "60",
+  "who": "zip",
+  "text": "He did it!"
+ },
+ {
+  "id": "61",
+  "who": "mango",
+  "text": "YES!"
+ },
+ {
+  "id": "62",
+  "who": "mango",
+  "text": "...Ow."
+ }
+]

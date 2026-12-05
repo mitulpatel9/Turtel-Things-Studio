@@ -1,0 +1,306 @@
+{
+  "duration": 34,
+  "lines": [
+    {
+      "who": "turtel",
+      "text": "Mango... you are literally chewing right now.",
+      "t0": 2,
+      "t1": 4.819,
+      "file": "public/snacks/vo/9ecd6be13c/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "This is spiritual chewing! Why would I deceive you?!",
+      "t0": 6.8,
+      "t1": 10.277,
+      "file": "public/snacks/vo/8d7555e592/audio.mp3"
+    },
+    {
+      "who": "zip",
+      "text": "Bro, there is a whole banana sticking out of your elbow fur!",
+      "t0": 13.5,
+      "t1": 16.916,
+      "file": "public/snacks/vo/32d6459554/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "That is an emotional support banana! It keeps me grounded!",
+      "t0": 19.5,
+      "t1": 23.585,
+      "file": "public/snacks/vo/5f4b84362a/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "Guilty. Sentence: you share with everyone.",
+      "t0": 26.5,
+      "t1": 29.651,
+      "file": "public/snacks/vo/465cd2db0b/audio.mp3"
+    }
+  ],
+  "words": [
+    {
+      "w": "Mango",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "are",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "literally",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "chewing",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "right",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "now",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "This",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "is",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "spiritual",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "chewing",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Why",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "would",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "I",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "deceive",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Bro",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "there",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "is",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "a",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "whole",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "banana",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "sticking",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "out",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "of",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "your",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "elbow",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "fur",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "That",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "is",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "an",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "emotional",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "support",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "banana",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "It",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "keeps",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "me",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "grounded",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Guilty",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Sentence",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "share",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "with",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "everyone",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    }
+  ]
+}

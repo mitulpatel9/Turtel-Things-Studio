@@ -1,0 +1,42 @@
+[
+ {
+  "id": "1",
+  "who": "pip",
+  "text": "Jungle animals as phone notifications!"
+ },
+ {
+  "id": "2",
+  "who": "zip",
+  "text": "Hey! Hey! Hey!"
+ },
+ {
+  "id": "3",
+  "who": "snooze",
+  "text": "Reminder... from... last week."
+ },
+ {
+  "id": "4",
+  "who": "mango",
+  "text": "Your snack has arrived. I ate it."
+ },
+ {
+  "id": "5",
+  "who": "ellie",
+  "text": "Incoming call! Loud mode!"
+ },
+ {
+  "id": "6",
+  "who": "turtel",
+  "text": "Update installing. See you tomorrow."
+ },
+ {
+  "id": "7",
+  "who": "pip",
+  "text": "Ring ring! Ding! Buzz!"
+ },
+ {
+  "id": "8",
+  "who": "pip",
+  "text": "That one was me."
+ }
+]

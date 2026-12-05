@@ -1,0 +1,34 @@
+{
+  "title": "The Day the Jungle Wi-Fi Died",
+  "duration": 71,
+  "voices": {
+    "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+    "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+    "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+    "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+    "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+    "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+  },
+  "lines": [
+    ["pip", "Good morning, followers! Today we", 0.4],
+    ["pip", "NOOOO!", 3.4],
+    ["zip", "My game!", 4.95],
+    ["mango", "My videos!", 5.95],
+    ["ellie", "My... recipes.", 7.2],
+    ["turtel", "Okay. Nobody panic. We fix it together.", 8.9],
+    ["mango", "Easy! Turn it off and on again!", 12.6],
+    ["turtel", "Mango. That's a coconut.", 16.9],
+    ["zip", "Higher means more signal!", 21.3],
+    ["zip", "ONE BAR! I got ONE BAR!", 25.7],
+    ["pip", "Fine. I'll BE the Wi-Fi. Beep boop!", 31.7],
+    ["ellie", "Anything?", 37.4],
+    ["mango", "Nope.", 38.5],
+    ["turtel", "Wait. Let's follow the cable.", 42.7],
+    ["zip", "SNOOZE! You're lying on the cable!", 50.3],
+    ["snooze", "It's... comfy.", 53.3],
+    ["turtel", "You know what? Let's just play.", 56.9],
+    ["turtel", "Best day ever.", 62.9],
+    ["pip", "It's back!", 65.3],
+    ["snooze", "Perfect.", 68.1]
+  ]
+}

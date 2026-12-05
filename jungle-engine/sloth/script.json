@@ -1,0 +1,88 @@
+{
+  "title": "Sloths Can Hold Their Breath for 40 Minutes",
+  "duration": 33,
+  "voices": {
+    "turtel": [
+      "en-US-AndrewNeural",
+      {
+        "rate": "-6%",
+        "pitch": "-2Hz"
+      }
+    ],
+    "zip": [
+      "en-US-AnaNeural",
+      {
+        "rate": "+18%",
+        "pitch": "+6Hz"
+      }
+    ],
+    "mango": [
+      "en-US-GuyNeural",
+      {
+        "rate": "+10%",
+        "pitch": "+14Hz"
+      }
+    ],
+    "pip": [
+      "en-GB-MaisieNeural",
+      {
+        "rate": "+22%",
+        "pitch": "+12Hz"
+      }
+    ],
+    "snooze": [
+      "en-US-GuyNeural",
+      {
+        "rate": "-42%",
+        "pitch": "-14Hz"
+      }
+    ]
+  },
+  "lines": [
+    [
+      "pip",
+      "Breath-holding contest! Three, two, one... GO!",
+      0.7
+    ],
+    [
+      "zip",
+      "Eight seconds! New record!",
+      7.2
+    ],
+    [
+      "mango",
+      "Fifteen! Beat THAT!",
+      9.95
+    ],
+    [
+      "turtel",
+      "Uh... where's Snooze?",
+      12.3
+    ],
+    [
+      "pip",
+      "Should we... do something?!",
+      16.3
+    ],
+    [
+      "turtel",
+      "Relax. Sloths can hold their breath for up to forty minutes.",
+      18.2
+    ],
+    [
+      "turtel",
+      "They slow their heart way down.",
+      23
+    ],
+    [
+      "zip",
+      "Even SLOWER?!",
+      25.2
+    ],
+    [
+      "snooze",
+      "Did someone... say go?",
+      26.8
+    ]
+  ]
+}

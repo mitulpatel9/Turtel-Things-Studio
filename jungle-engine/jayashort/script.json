@@ -1,0 +1,21 @@
+{
+ "title": "Jaguars Love to Swim (Short)",
+ "voices": {
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "jaya": ["en-US-AriaNeural", {"rate": "+4%", "pitch": "-2Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["zip", "Cats HATE water. Everyone knows that.", 0.4],
+   ["mango", "Then who is THAT?", 4.6],
+   ["jaya", "Hi. Jaguar. I love water.", 8.6],
+   ["pip", "It's true! Unlike most big cats, jaguars are strong swimmers.", 12.8],
+   ["pip", "Some jaguars even eat lots of fish!", 19.6],
+   ["jaya", "Lunch is served.", 24.2],
+   ["zip", "Okay, but cats still hate baths.", 28.2],
+   ["jaya", "Actually... baths are gross.", 32.6]
+  ]}
+ ]
+}

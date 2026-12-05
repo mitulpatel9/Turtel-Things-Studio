@@ -1,0 +1,24 @@
+{
+ "title": "Captain Shell's Origin in 30 Seconds (Short)",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["pip", "Every hero has an origin story.", 0.4],
+   ["turtel", "I was just a normal turtle.", 3.8],
+   ["pip", "Then... a tap on the shell!", 7.4],
+   ["turtel", "Pip? How did I know that?", 11.0],
+   ["zip", "He can feel through his SHELL!", 14.6],
+   ["mango", "Real turtles can do that!", 18.4],
+   ["turtel", "Call me... Captain Shell!", 22.0],
+   ["zip", "What's your other power?", 26.4],
+   ["turtel", "Um... being slow?", 29.0],
+   ["pip", "Captain Shell will return!", 32.4],
+   ["turtel", "Eventually.", 35.4]
+  ]}
+ ]
+}

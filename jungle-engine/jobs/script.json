@@ -1,0 +1,107 @@
+{
+ "title": "Jungle Job Day",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}],
+  "coco": ["en-US-EricNeural", {"rate": "-8%", "pitch": "-6Hz"}]
+ },
+ "scenes": [
+  {"id": "cold", "dur": 10, "lines": [
+   ["zip", "Special delivery! Special delivery!", 0.4],
+   ["mango", "Zip, that's MY banana.", 3.8],
+   ["zip", "And now it's delivered!", 6.4]
+  ]},
+  {"id": "intro", "dur": 2.2, "lines": []},
+  {"id": "setup", "dur": 28, "lines": [
+   ["turtel", "Today is Jungle Job Day!", 0.8],
+   ["turtel", "Everyone tries a real job.", 4.2],
+   ["zip", "Mail carrier! I'm the fastest!", 8.0],
+   ["mango", "Chef! Obviously.", 11.6],
+   ["ellie", "Gardener! I love watering.", 14.2],
+   ["pip", "News reporter! I love talking!", 17.4],
+   ["coco", "I'll be... the dentist.", 21.0],
+   ["zip", "Uh oh.", 24.8]
+  ]},
+  {"id": "mail", "dur": 32, "lines": [
+   ["zip", "Letter for Ellie!", 0.8],
+   ["ellie", "This says Mango.", 4.0],
+   ["zip", "Letter for Mango!", 7.4],
+   ["mango", "This says Pip.", 10.4],
+   ["zip", "Letter for Pip!", 13.4],
+   ["pip", "This is a leaf.", 16.2],
+   ["turtel", "Zip, did you read the names?", 19.6],
+   ["zip", "Reading is slow!", 24.0],
+   ["turtel", "Reading is important.", 27.4]
+  ]},
+  {"id": "chef", "dur": 30, "lines": [
+   ["mango", "Welcome to Chef Mango's!", 0.8],
+   ["mango", "Today's special: banana soup!", 4.2],
+   ["ellie", "Where's the soup?", 9.0],
+   ["mango", "I ate the bananas.", 12.0],
+   ["zip", "Then what's in the pot?", 16.0],
+   ["mango", "Hot water. With love.", 19.6],
+   ["pip", "Two stars.", 25.0]
+  ]},
+  {"id": "garden", "dur": 30, "lines": [
+   ["ellie", "Time to water the flowers!", 0.8],
+   ["turtel", "Gently, Ellie.", 4.6],
+   ["ellie", "Gently!", 7.6],
+   ["zip", "My carrots! They're swimming!", 12.0],
+   ["mango", "The flowers are... flat.", 16.6],
+   ["ellie", "Oops. Too much love.", 21.0],
+   ["pip", "Ellie! You made a pond!", 25.0]
+  ]},
+  {"id": "reporter", "dur": 28, "lines": [
+   ["pip", "Breaking news! The garden is a pond!", 0.8],
+   ["pip", "And Chef Mango ate the soup!", 5.4],
+   ["mango", "Pip! That's private!", 9.4],
+   ["pip", "And Zip can't read!", 12.6],
+   ["zip", "I CAN read! I just didn't!", 15.8],
+   ["turtel", "Pip, news should be kind.", 20.4],
+   ["pip", "Kind news! Turtel is... slow!", 24.0]
+  ]},
+  {"id": "dentist", "dur": 32, "lines": [
+   ["coco", "Next patient, please.", 0.8],
+   ["zip", "Not me! My teeth are perfect!", 4.0],
+   ["coco", "Rabbit teeth never stop growing. Let me check.", 8.0],
+   ["zip", "Do you have to use YOUR teeth?", 13.6],
+   ["coco", "No. I use a little stick.", 17.6],
+   ["zip", "Oh. That actually felt nice.", 22.6],
+   ["coco", "Best patient ever!", 27.4]
+  ]},
+  {"id": "low", "dur": 24, "lines": [
+   ["turtel", "Hmm. Job Day is not going well.", 1.0],
+   ["mango", "I'm a terrible chef.", 5.0],
+   ["ellie", "I flooded the garden.", 8.2],
+   ["pip", "Everyone's mad at my news.", 11.6],
+   ["zip", "And nobody got the right letter.", 15.0],
+   ["snooze", "Nice... job day.", 19.4]
+  ]},
+  {"id": "solution", "dur": 32, "lines": [
+   ["turtel", "Wait. What if we work together?", 0.8],
+   ["turtel", "Zip runs fast. I read slow. Together?", 4.8],
+   ["zip", "Super fast, super correct mail!", 10.0],
+   ["ellie", "And I water a garden for Mango's kitchen!", 14.4],
+   ["mango", "Fresh bananas! Real soup!", 19.2],
+   ["pip", "And I report GOOD news!", 23.0],
+   ["coco", "Teamwork!", 27.4]
+  ]},
+  {"id": "payoff", "dur": 22, "lines": [
+   ["pip", "Breaking news! Job Day is a success!", 0.8],
+   ["mango", "Banana soup! With actual bananas!", 5.4],
+   ["zip", "Every letter delivered!", 10.0],
+   ["turtel", "Correctly.", 13.0],
+   ["ellie", "And the pond is a swimming pool now!", 15.2]
+  ]},
+  {"id": "button", "dur": 14.8, "lines": [
+   ["turtel", "And our night guard?", 0.8],
+   ["snooze", "Nothing... happened... all night.", 4.0],
+   ["pip", "Because you were asleep!", 10.0]
+  ]},
+  {"id": "end", "dur": 15, "lines": []}
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "title": "Mango Tries a Superhero Landing (Short)",
+ "voices": {
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["mango", "Superhero landing. Take one!", 0.4],
+   ["zip", "That was your face.", 5.0],
+   ["mango", "Take two!", 7.0],
+   ["pip", "That's a bush.", 11.0],
+   ["mango", "Take three!", 13.0],
+   ["zip", "Why is it ALWAYS me?!", 17.0],
+   ["mango", "Take four!", 20.4],
+   ["pip", "He did it! A perfect landing!", 25.0],
+   ["mango", "I am a SUPERHERO!", 28.4],
+   ["mango", "...Take five?", 32.8],
+   ["zip", "No.", 35.4]
+  ]}
+ ]
+}

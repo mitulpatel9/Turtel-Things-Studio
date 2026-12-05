@@ -1,0 +1,42 @@
+[
+ {
+  "id": "1",
+  "who": "zip",
+  "text": "Cats HATE water. Everyone knows that."
+ },
+ {
+  "id": "2",
+  "who": "mango",
+  "text": "Then who is THAT?"
+ },
+ {
+  "id": "3",
+  "who": "jaya",
+  "text": "Hi. Jaguar. I love water."
+ },
+ {
+  "id": "4",
+  "who": "pip",
+  "text": "It's true! Unlike most big cats, jaguars are strong swimmers."
+ },
+ {
+  "id": "5",
+  "who": "pip",
+  "text": "Some jaguars even eat lots of fish!"
+ },
+ {
+  "id": "6",
+  "who": "jaya",
+  "text": "Lunch is served."
+ },
+ {
+  "id": "7",
+  "who": "zip",
+  "text": "Okay, but cats still hate baths."
+ },
+ {
+  "id": "8",
+  "who": "jaya",
+  "text": "Actually... baths are gross."
+ }
+]

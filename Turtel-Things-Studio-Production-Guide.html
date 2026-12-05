@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Turtel Things Studio: Production Guide</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+  :root { --ink:#1E2A3A; --leaf:#5E9E6E; --mustard:#E9B44C; --brick:#C8553D; --charcoal:#2B2B2B; --cream:#F3E9D2; --muted:#6b6458; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: var(--charcoal); font-size: 10.2pt; line-height: 1.45; background: #fff; margin: 0; }
+  h1 { font-size: 19pt; color: var(--ink); border-bottom: 3px solid var(--mustard); padding-bottom: 4px; margin: 0 0 10px; page-break-before: always; }
+  h1.first { page-break-before: avoid; }
+  h2 { font-size: 13pt; color: var(--leaf); margin: 16px 0 6px; page-break-after: avoid; }
+  h3 { font-size: 11pt; margin: 12px 0 4px; page-break-after: avoid; }
+  p { margin: 4px 0 7px; }
+  ul, ol { margin: 4px 0 8px 18px; padding: 0; }
+  li { margin: 2px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 6px 0 10px; font-size: 9pt; page-break-inside: auto; }
+  tr { page-break-inside: avoid; }
+  th { background: var(--ink); color: #fff; text-align: left; padding: 4px 6px; font-weight: 600; }
+  td { border-bottom: 1px solid #e3dccd; padding: 4px 6px; vertical-align: top; }
+  tr:nth-child(even) td { background: #faf6ee; }
+  code { font-family: Consolas, "Courier New", monospace; font-size: 8.8pt; background: #f3eee3; padding: 0 3px; border-radius: 3px; }
+  pre { font-family: Consolas, "Courier New", monospace; font-size: 8.4pt; background: #1E2A3A; color: #F3E9D2; padding: 8px 10px; border-radius: 6px; white-space: pre-wrap; word-break: break-word; page-break-inside: avoid; margin: 6px 0 10px; }
+  .box { border-left: 5px solid var(--mustard); background: #fbf5e6; padding: 8px 12px; margin: 8px 0 12px; page-break-inside: avoid; }
+  .warn { border-left-color: var(--brick); background: #fbece8; }
+  .ok { border-left-color: var(--leaf); background: #eaf4ec; }
+  .cover { height: 250mm; display: flex; flex-direction: column; justify-content: center; }
+  .cover .tag { display: inline-block; background: var(--mustard); padding: 4px 12px; font-weight: 700; transform: rotate(-2deg); width: fit-content; }
+  .cover h1 { font-size: 34pt; border: none; page-break-before: avoid; margin: 18px 0 6px; }
+  .cover .sub { font-size: 14pt; color: var(--muted); }
+  .swatch { display: inline-block; width: 12px; height: 12px; border-radius: 2px; vertical-align: middle; margin-right: 5px; border: 1px solid #0002; }
+  .small { font-size: 8.6pt; color: var(--muted); }
+  .toc li { margin: 1px 0; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="tag">PRODUCTION GUIDE · HANDOFF FOR GOOGLE ANTIGRAVITY</div>
+  <h1 class="first">Turtel Things Studio</h1>
+  <div class="sub">Everything needed to keep making the channel's paper-cutout jungle videos: the plan, the style, the code, the exact commands, the problems already solved, and where every file lives.</div>
+  <p style="margin-top:22px">Written: 15 November 2026 · Engine version: Remotion 4.0.543 · Videos finished so far: Day 1 (main + Short), Day 2 (main + Short)</p>
+  <div class="box ok" style="margin-top:18px"><b>Project location:</b> everything lives in <code>C:TurtelThingsStudio</code> (outside OneDrive). The video engine is <code>C:TurtelThingsStudiojungle-engine</code>. Agent instructions: <code>C:TurtelThingsStudioAGENTS.md</code>.</div>
+  <h3>Contents</h3>
+  <ol class="toc">
+    <li>Quick start for Antigravity</li>
+    <li>The channel and the plan</li>
+    <li>The jungle cast</li>
+    <li>The 7 weekly formats and the 30-day calendar (60 posts)</li>
+    <li>Visual style (paper-cutout look) in exact numbers</li>
+    <li>Sound: voices, music, effects, mixing</li>
+    <li>Tech stack and folder structure</li>
+    <li>Step-by-step: making a new episode</li>
+    <li>Component reference (characters, props, helpers)</li>
+    <li>Rendering fast and safely</li>
+    <li>Problems already solved (do not repeat them)</li>
+    <li>Quality checklist</li>
+    <li>Uploading: rules, templates, policies</li>
+    <li>Where everything is saved and what you can delete</li>
+    <li>Ready-to-paste prompts for Antigravity</li>
+  </ol>
+</div>
+
+<h1>1. Quick start for Antigravity</h1>
+<p>If you are an AI agent continuing this project, this is the short version. The rest of the document explains every part in detail.</p>
+<ol>
+  <li><b>Open the folder</b> <code>jungle-engine</code> as the workspace. It is a Remotion (React video) project. Run commands from inside it.</li>
+  <li><b>Install</b> if <code>node_modules</code> is missing: <code>npm install</code>, then <code>npx remotion browser ensure</code>.</li>
+  <li><b>Browser</b>: Remotion uses its own headless browser in <code>node_modules/.remotion</code>. No extra setting is needed because the project path is short. If you ever see <code>spawn ... ENOENT</code>, read section 11, problem 1.</li>
+  <li><b>To make an episode</b> (for example Day 3): follow section 8 exactly. Copy the newest <code>dayN</code> folder pattern: <code>day3/script.json</code> → <code>day3/build.mjs</code> → <code>src/day3/Day3.tsx</code> → register in <code>src/Root.tsx</code> → check stills → render with <code>./render-video.sh</code>.</li>
+  <li><b>Never change the look</b>: reuse <code>paper.tsx</code>, <code>characters.tsx</code>, <code>props*.tsx</code>, <code>jungle.tsx</code>, <code>Captions.tsx</code>, <code>ui.tsx</code>. Section 5 has the exact style numbers.</li>
+  <li><b>Always check still frames before the full render</b> (section 8, step 6). Fix overlaps, and fix text covering faces or captions.</li>
+  <li><b>Render one job at a time</b>, with the PC kept awake (section 10).</li>
+  <li><b>Deliver</b>: the MP4 (main, 1920×1080), the MP4 (Short, 1080×1920), a thumbnail JPG (1280×720), and <code>DayN-upload-details.md</code> (title, description with chapters, tags, pinned comment, audience setting).</li>
+</ol>
+<div class="box ok"><b>Shell note (Windows):</b> the project was run with Git Bash for <code>.sh</code> scripts and Node for <code>.mjs</code> scripts. Python is <b>not</b> installed. ffmpeg comes from the npm package <code>ffmpeg-static</code> at <code>node_modules/ffmpeg-static/ffmpeg.exe</code>, not a system install.</div>
+
+<h1>2. The channel and the plan</h1>
+<ul>
+  <li><b>Channel name:</b> Turtel Things Studio (spelled "Turtel", on purpose).</li>
+  <li><b>Concept:</b> a handmade-looking paper-cutout jungle world. Turtel the turtle hosts everything. Formats: life theories (self-improvement), vlogs, nature news, animal growth stories, adventures, jungle tours, weekly kids' songs, and daily funny Shorts.</li>
+  <li><b>Rhythm:</b> one main video + one Short every day, giving 60 unique posts in 30 days. <b>No topic, joke or story may repeat.</b> Shorts are new standalone ideas, never clips cut from main videos.</li>
+  <li><b>Why the paper style:</b> research showed video 1 (flat shapes, even timing, robotic voice) looked AI-made. The 2026 trend is visible handmade imperfection: paper texture, torn edges, grain, stop-motion timing, depth layers, characters that act.</li>
+  <li><b>Planning document</b> (living doc, editable): "Turtel Things Studio: 30-Day Video Plan & Style Guide" on claude.ai: <code>https://claude.ai/artifact/PkLga11X5zqYmyAZebHS6R</code>. It holds the calendar, formats, research sources and policies. This PDF repeats everything important.</li>
+  <li><b>First video (old style):</b> "The Turtle Theory" (<code>The-Turtle-Theory.mp4</code>), made with the older canvas engine in the <code>build</code> folder. That engine is <b>retired</b>; don't use it for new videos.</li>
+</ul>
+<h2>Status</h2>
+<table>
+<tr><th>Item</th><th>File</th><th>Status</th></tr>
+<tr><td>Channel trailer (22 s test scene)</td><td>Jungle-Test-Scene.mp4</td><td>Done (use as channel trailer, "not made for kids")</td></tr>
+<tr><td>Day 1 main: The Bamboo Theory (4:36)</td><td>Day1-The-Bamboo-Theory.mp4 + Day1-thumbnail.jpg</td><td>Done</td></tr>
+<tr><td>Day 1 Short: POV slowest animal (27 s)</td><td>Day1-Short-Slowest-Animal.mp4</td><td>Done</td></tr>
+<tr><td>Day 2 main: A Day in My Life (2:36)</td><td>Day2-A-Day-In-My-Life.mp4 + Day2-thumbnail.jpg</td><td>Done</td></tr>
+<tr><td>Day 2 Short: Monkey finds your snacks (23 s)</td><td>Day2-Short-Monkey-Snacks.mp4</td><td>Done</td></tr>
+<tr><td>Upload texts</td><td>Day1-upload-details.md, Day2-upload-details.md</td><td>Done</td></tr>
+<tr><td>Day 3 to Day 30</td><td>(not made yet)</td><td>Next: Day 3 = Jungle News with Pip #1 + Short "Guess the Jungle Animal by Its Shadow"</td></tr>
+</table>
+
+<h1>3. The jungle cast</h1>
+<p>All characters are original, drawn in code as layered paper pieces. Never copy famous cartoon characters.</p>
+<table>
+<tr><th>Character</th><th>Animal</th><th>Personality</th><th>Job</th><th>Voice (Microsoft Edge neural)</th><th>Caption strip colour</th><th>Code</th></tr>
+<tr><td><b>Turtel</b></td><td>Turtle</td><td>Calm, kind, slow, never quits; sunglasses when he wins</td><td>Host, hero</td><td>en-US-AndrewNeural, rate -6% (vlog -4%), pitch -2Hz</td><td>#FBF7EE</td><td><code>Turtel</code> in characters.tsx</td></tr>
+<tr><td><b>Zip</b></td><td>Rabbit</td><td>Fast, loud, quits halfway</td><td>Best friend and rival, comedy</td><td>en-US-AnaNeural, rate +18%, pitch +6Hz</td><td>#F6D9D3</td><td><code>Zip</code> in characters.tsx</td></tr>
+<tr><td><b>Mango</b></td><td>Monkey</td><td>Prankster, steals snacks, means well</td><td>Comedy, heists</td><td>en-US-GuyNeural, rate +10%, pitch +14Hz</td><td>#F3E0C8</td><td><code>Mango</code> in props.tsx</td></tr>
+<tr><td><b>Pip</b></td><td>Parrot (red, blue, yellow)</td><td>Chatty, repeats things</td><td>Jungle News reporter, tours</td><td>en-GB-MaisieNeural, rate +20%, pitch +12Hz</td><td>default</td><td><code>Pip</code> in props2.tsx</td></tr>
+<tr><td><b>Ellie</b></td><td>Elephant (lilac grey, round glasses)</td><td>Wise grandma</td><td>Gives the lesson</td><td>en-US-JennyNeural, rate -14%, pitch -8Hz</td><td>#E4DDF0</td><td><code>Ellie</code> in props.tsx</td></tr>
+<tr><td><b>Snooze</b></td><td>Sloth</td><td>Slowest animal, very relaxed</td><td>Slow-motion comedy</td><td>en-US-GuyNeural, rate -42%, pitch -14Hz</td><td>#E3EAD8</td><td><code>Snooze</code> exported from short1/Short1.tsx</td></tr>
+<tr><td><b>Leo</b></td><td>Lion</td><td>Looks brave, scared of tiny things</td><td>Comedy</td><td>not created yet (suggest en-US-ChristopherNeural, rate -5%, pitch -6Hz)</td><td>-</td><td>not drawn yet</td></tr>
+<tr><td><b>The Ribbits</b></td><td>3 frogs</td><td>A band</td><td>Sing the weekly songs</td><td>song vocals: AI music tool or a human singer</td><td>-</td><td>not drawn yet</td></tr>
+<tr><td>Snail (extra)</td><td>Snail with tiny sunglasses</td><td>Cool, fast</td><td>Short 1 gag</td><td>-</td><td>-</td><td>inside Short1.tsx (not exported)</td></tr>
+</table>
+<p class="small">To list available voices: <code>node -e "const {MsEdgeTTS}=require('msedge-tts');new MsEdgeTTS().getVoices().then(v=>console.log(v.map(x=>x.ShortName).join(' ')))"</code></p>
+
+<h1>4. Formats and the 30-day calendar</h1>
+<h2>The 7 weekly formats (Day 1 is a Monday)</h2>
+<table>
+<tr><th>Day</th><th>Format</th><th>Length</th><th>Audience setting</th><th>Recipe</th></tr>
+<tr><td>Mon</td><td>Life Theory</td><td>~5 min</td><td>Not made for kids</td><td>9 parts: Hook (0:00-0:20) · Intro · Story · Rule 1 · Rule 2 (a surprising number/counter) · Rule 3 (why people quit) · Real example · 3 steps checklist · Outro with subscribe + 30-day style challenge. Each Rule shows a "RULE #n" badge.</td></tr>
+<tr><td>Tue</td><td>Turtle Vlog</td><td>2.5-4 min</td><td>Not made for kids</td><td>Handheld camera shake, REC dot + clock label per scene ("7:10 AM"), jump-cut punch-ins (alternate 1.0/1.08 zoom per line), one thing goes wrong, ends "See you tomorrow, jungle!"</td></tr>
+<tr><td>Wed</td><td>Jungle News with Pip</td><td>2-3 min</td><td>Not made for kids</td><td>Studio desk, paper ticker, ONE real story from this week: headline → what happened → why it matters → surprising fact → Pip's opinion. Retell in own words; sources in description.</td></tr>
+<tr><td>Thu</td><td>Growth Story</td><td>3-4 min</td><td>Not made for kids</td><td>A real animal life cycle stage by stage, with a stage counter; real facts first, then Ellie's lesson.</td></tr>
+<tr><td>Fri</td><td>Adventure</td><td>4-6 min</td><td>Not made for kids</td><td>Short film: goal → goes wrong 2-3 times → wins in a NEW way. New place and ending every time.</td></tr>
+<tr><td>Sat</td><td>Jungle Tour / The Whole Jungle</td><td>3-5 min</td><td>Not made for kids</td><td>Countdowns, flights, events with the whole cast; biggest wide shots and most parallax; one real fact per place.</td></tr>
+<tr><td>Sun</td><td>Song</td><td>3-4 min</td><td><b>Made for kids</b></td><td>Lyrics by Claude/agent: simple words, chorus ×3-4, real facts, 100-120 BPM, a dance move. Vocals from Suno Pro/Premier or a human. Karaoke-style lyric animation with The Ribbits.</td></tr>
+<tr><td>Daily</td><td>Short</td><td>15-45 s, vertical</td><td>Not made for kids</td><td>Hook in the first second, one joke/fact, punchline in the last 2 s, loop ending if possible.</td></tr>
+</table>
+<h2>Calendar: 60 unique posts</h2>
+<table>
+<tr><th>Day</th><th>Main video</th><th>What we see</th><th>Short</th></tr>
+<tr><td>1 Mon ✓</td><td>Life Theory: The Bamboo Theory</td><td>Turtel waters bamboo daily; roots underground; it shoots up</td><td>✓ POV: You're the Slowest Animal in the Jungle (snail wins)</td></tr>
+<tr><td>2 Tue ✓</td><td>Vlog: A Day in My Life as a Jungle Turtle</td><td>Sunbathe, breakfast, river swim (drops camera), Ellie + Pip, nap, sunset</td><td>✓ When the Monkey Finds Your Snacks</td></tr>
+<tr><td>3 Wed</td><td>Jungle News with Pip #1</td><td>One real nature story of this week</td><td>Guess the Jungle Animal by Its Shadow (3 shadows, countdown, reveal)</td></tr>
+<tr><td>4 Thu</td><td>Growth: From Egg to Ocean, a Baby Sea Turtle's First Journey</td><td>Eggs in warm sand, night hatching, dash to the sea</td><td>Snooze Tries to Answer the Phone (it's night when he reaches it)</td></tr>
+<tr><td>5 Fri</td><td>Adventure: Turtel and the Lost Waterfall</td><td>Old map; Zip rushes and gets lost; careful path finds both</td><td>Leo vs. the Butterfly</td></tr>
+<tr><td>6 Sat</td><td>Tour: Top 5 Most Beautiful Places in Our Jungle</td><td>Firefly cave, flower valley, moon lagoon, giant tree, rainbow waterfall</td><td>Rate the Jungle Beds (shell 10/10)</td></tr>
+<tr><td>7 Sun</td><td>Song: Hello, Jungle!</td><td>The Ribbits introduce each animal + sound + dance move</td><td>Things in the Jungle That Just Make Sense</td></tr>
+<tr><td>8 Mon</td><td>Life Theory: The Let Them Theory</td><td>Not invited to the pond party; pulls strings, lets go, floats free</td><td>Sloths Can Hold Their Breath for 40 Minutes (real fact)</td></tr>
+<tr><td>9 Tue</td><td>Vlog: I Spent 24 Hours With the Monkeys</td><td>Tree swinging, banana breakfast, a prank</td><td>A Frog's Morning Routine in 20 Seconds</td></tr>
+<tr><td>10 Wed</td><td>Jungle News with Pip #2</td><td>New real story</td><td>Ellie Tries to Hide Behind a Tree</td></tr>
+<tr><td>11 Thu</td><td>Growth: How a Tadpole Becomes a Frog</td><td>Eggs → tadpole → legs → tail shrinks → first jump</td><td>The Jungle Wi-Fi Is Down</td></tr>
+<tr><td>12 Fri</td><td>Adventure: The Great Mango Heist</td><td>Every plan fails funnier; ends sharing</td><td>When You Tell Zip to "Take It Slow"</td></tr>
+<tr><td>13 Sat</td><td>Tour: Pip's Canopy Flight</td><td>First-person flight through the rainforest layers</td><td>Leafcutter Ants Are Farmers (real fact)</td></tr>
+<tr><td>14 Sun</td><td>Song: Pitter-Patter, Jungle Rain</td><td>Animals react to rain; why rainforests get so much rain</td><td>The Jungle's Worst Hide-and-Seek Player (pink flamingo)</td></tr>
+<tr><td>15 Mon</td><td>Life Theory: The Elephant Theory</td><td>Ellie teaches one numbered step a day up an elephant mountain</td><td>Turtel Tries a Dance Trend (original dance)</td></tr>
+<tr><td>16 Tue</td><td>Vlog: Shell Tour: Welcome to My Home</td><td>Cosy "rooms" inside the shell</td><td>Mango's Prank Goes Wrong</td></tr>
+<tr><td>17 Wed</td><td>Jungle News with Pip #3</td><td>New real story</td><td>The Chameleon Can't Pick a Colour</td></tr>
+<tr><td>18 Thu</td><td>Growth: How a Caterpillar Becomes a Butterfly</td><td>Egg → caterpillar → chrysalis → wings</td><td>If Jungle Animals Had Jobs</td></tr>
+<tr><td>19 Fri</td><td>Adventure: The Storm Night</td><td>Whole jungle saves the nests; Turtel leads calmly</td><td>Jaguars Love to Swim (real fact)</td></tr>
+<tr><td>20 Sat</td><td>The Whole Jungle: The Jungle Olympics</td><td>Each animal's best event</td><td>Pip Learns a New Word</td></tr>
+<tr><td>21 Sun</td><td>Song: Colours of the Jungle</td><td>Verse per colour: macaw, morpho butterfly, tree frog, toucan</td><td>Who Ate the Last Mango? (Leo sleepwalking)</td></tr>
+<tr><td>22 Mon</td><td>Life Theory: The Spotlight Effect</td><td>Trips on stage; audience is busy with their own things</td><td>Toucans Use Their Beaks to Cool Down (real fact)</td></tr>
+<tr><td>23 Tue</td><td>Vlog: Turtel Visits the River Market</td><td>Trading berries, bargain with Mango</td><td>Jungle Animals as Phone Notifications</td></tr>
+<tr><td>24 Wed</td><td>Jungle News with Pip #4</td><td>New real story</td><td>The Loudest Animal in the Jungle (howler monkey)</td></tr>
+<tr><td>25 Thu</td><td>Growth: A Baby Orangutan's 8-Year School</td><td>Years with mother learning food, climbing, nests</td><td>An Elephant's Trunk Can Do Everything</td></tr>
+<tr><td>26 Fri</td><td>Adventure: Zip and Turtel: The Team-Up Race</td><td>Carry a message together; speed + patience win</td><td>Mango Tries to Be Quiet in the Library</td></tr>
+<tr><td>27 Sat</td><td>The Whole Jungle: Night Safari</td><td>Fireflies, owls, bats, glowing mushrooms, frog chorus</td><td>Turtel's 3 Rules for a Calm Life</td></tr>
+<tr><td>28 Sun</td><td>Song: Let's Keep the Jungle Clean</td><td>Counting clean-up song; recycle, save water</td><td>The Jungle's Slowest Delivery Service</td></tr>
+<tr><td>29 Mon</td><td>Life Theory: The Crab Theory</td><td>Crabs pull each other back; Turtel helps one climb out</td><td>The Capybara: Everyone's Favourite Friend</td></tr>
+<tr><td>30 Tue</td><td>Vlog: 30 Days in the Jungle, Turtel Answers Your Comments</td><td>Real viewer comments + real channel numbers</td><td>Snooze's Speedrun (3 hours)</td></tr>
+</table>
+<p><b>News days:</b> choose the story 1-2 days before posting from that week's real news, confirmed by two trusted sources (major outlet, university, WWF/IUCN). If nothing fits: a newly described species, a migration happening this month, or a conservation success. Never present old news, old footage or invented images as new or real.</p>
+
+<h1>5. Visual style in exact numbers</h1>
+<h2>Canvas and timing</h2>
+<ul>
+  <li>Main videos <b>1920×1080</b>, Shorts <b>1080×1920</b>, both <b>30 fps</b>, H.264 <b>CRF 18</b>, JPEG frames quality 92.</li>
+  <li><b>Characters animate "on twos"</b> (15 fps, stop-motion feel): <code>pf = Math.floor(frame/2)*2; tc = pf/fps</code>. Pass <code>tc</code> to characters and <code>t</code> (full 30 fps) to camera and props.</li>
+  <li><b>Line boil</b>: torn-paper edges change shape every 4 frames using 3 filter variants: <code>useBoil() = floor(frame/4) % 3</code>, filters <code>#paper0..2</code> (small pieces) and <code>#paperBig0..2</code> (big shapes).</li>
+</ul>
+<h2>Colours (from <code>src/paper.tsx</code>, constant <code>C</code>)</h2>
+<table>
+<tr><th>Name</th><th>Hex</th><th>Use</th></tr>
+<tr><td><span class="swatch" style="background:#F3E9D2"></span>cream</td><td>#F3E9D2</td><td>paper background, labels</td></tr>
+<tr><td><span class="swatch" style="background:#FBF7EE"></span>light paper</td><td>#FBF7EE</td><td>caption strips, light labels</td></tr>
+<tr><td><span class="swatch" style="background:#1E2A3A"></span>ink</td><td>#1E2A3A</td><td>night/title cards</td></tr>
+<tr><td><span class="swatch" style="background:#5E9E6E"></span>leaf</td><td>#5E9E6E</td><td>good things, "STUDIO" word</td></tr>
+<tr><td><span class="swatch" style="background:#E9B44C"></span>mustard</td><td>#E9B44C</td><td>highlight labels, tape, marker underline</td></tr>
+<tr><td><span class="swatch" style="background:#C8553D"></span>brick</td><td>#C8553D</td><td>bad things, stamps, subscribe button</td></tr>
+<tr><td><span class="swatch" style="background:#2B2B2B"></span>charcoal</td><td>#2B2B2B</td><td>text, eyes</td></tr>
+<tr><td><span class="swatch" style="background:#9ACD8E"></span>skin / skinDark</td><td>#9ACD8E / #7DB474</td><td>Turtel skin (near/far legs)</td></tr>
+<tr><td><span class="swatch" style="background:#4F8F5F"></span>shell / plate / rim</td><td>#4F8F5F / #6DAA74 / #E2B45A</td><td>Turtel shell</td></tr>
+<tr><td>sky gradient</td><td>#F7E3BE → #F3E9D2 → #EADFC4</td><td>morning sky</td></tr>
+<tr><td>ground</td><td>#7FB069, #6A9D5A</td><td>grass bands</td></tr>
+<tr><td>soil layers</td><td>#8B6B4A, #7A5C3E, #6B4F35</td><td>underground cutaways</td></tr>
+<tr><td>water</td><td>#6FB0D0 → #3D7FA8 → #2C5F80</td><td>underwater</td></tr>
+</table>
+<h2>Paper finish (always on top of every scene, in this order)</h2>
+<ol>
+  <li><b>Paper pieces</b>: every shape group uses the SVG filter: <code>feTurbulence fractalNoise baseFrequency 0.045, 2 octaves</code> → <code>feDisplacementMap scale 5</code> (torn edge) → <code>feDropShadow dx 3 dy 5 blur 2.5 colour #2b1d0e opacity 0.30</code>. Big shapes: baseFrequency 0.02, 3 octaves, scale 14, shadow dy 6 blur 5 opacity 0.22.</li>
+  <li><b>Paper texture</b>: <code>public/paper.png</code> (baked from Remotion <code>paper()</code> effect: colorFront #d9c9a8, colorBack #ffffff, roughness 0.45, fiber 0.35, crumples 0.35, folds 0, drops 0.15, scale 0.7, seed 23) drawn full frame with <code>mix-blend-mode: multiply</code>, opacity <b>0.34-0.38</b> (0.30 on dark title cards).</li>
+  <li><b>Film grain</b>: <code>public/grain.png</code> (2200×1300 noise) with <code>mix-blend-mode: overlay</code>, opacity 0.07-0.08, shifted every frame by (frame·137 mod 200, frame·71 mod 160).</li>
+  <li><b>Vignette</b>: radial gradient, transparent at 55%, rgba(40,20,5,0.38) at edges.</li>
+  <li><b>Scene cut</b>: zoom 1.06→1.00 over 0.45 s with bezier(0.16,1,0.3,1), plus a warm light-leak flash (radial gradient rgba(255,200,110,0.9) → transparent, screen blend, 0.5→0 over 0.35 s).</li>
+</ol>
+<h2>Motion rules</h2>
+<ul>
+  <li>Never linear: entries use <code>Easing.bezier(0.16,1,0.3,1)</code>; pops use <code>Easing.spring({damping: 11})</code> over 0.45 s.</li>
+  <li>Items in a list arrive 0.12 s apart (staggered), never all at once.</li>
+  <li>Camera always drifts slowly (camX moves 50-150 px across a scene) with a gentle push-in (1.00→1.07).</li>
+  <li>Parallax depth factors: sky 0.05, hills 0.2 (blur 1.5px), trees 0.45 (blur 0.6px), ferns 0.75, ground 1.0, vines 1.25 (blur 1.2px), foreground leaves 1.7 (blur 3.5px).</li>
+  <li>Something changes every 2-3 seconds; a bigger change (new place/angle) every 30-60 s.</li>
+  <li>Animations land on the exact spoken word ("cues", section 8).</li>
+  <li>Characters: blink every ~3.3 s (<code>tc % 3.3 &lt; 0.1</code>), mouth opens while their words are spoken, squash on landings, surprised brows, sad brows + frown, sunglasses when winning.</li>
+</ul>
+<h2>Text</h2>
+<ul>
+  <li>Font: <b>Bricolage Grotesque</b> (Google Fonts via <code>@remotion/google-fonts</code>), weights 700/800.</li>
+  <li>Labels: paper rectangles with torn-edge filter, slight rotation (-4° to +4°), optional mustard tape strips.</li>
+  <li><b>Captions</b> (<code>Captions.tsx</code>): torn paper strip, max 4 words, break on punctuation or speaker change or pause &gt; 0.3 s, charcoal text 62 px (58 px on Shorts), the spoken word gets a hand-drawn mustard marker underline drawn in 0.2 s. Strip colour depends on speaker. Position top = 905 (main) or 1560 (Shorts).</li>
+  <li>Small watermark "TURTEL THINGS STUDIO" (22 px, 45% charcoal) bottom-left on main videos.</li>
+</ul>
+<h2>Shorts layout (1080×1920)</h2>
+<ul>
+  <li>Hook label top 170 px (68-70 px font), counter/timer label top 470, jungle band (the 1080×1080 baked layers) placed at top 330-360, solid ground #6A9D5A below 1360-1380, characters on ground around y 1180-1440, captions top 1560.</li>
+  <li>Keep important things between y 250 and 1500. YouTube's buttons cover the right edge and the bottom ~380 px.</li>
+</ul>
+
+<h1>6. Sound</h1>
+<ul>
+  <li><b>Voices</b>: Microsoft Edge neural voices through the npm package <code>msedge-tts</code> (free, online). Output format <code>AUDIO_24KHZ_96KBITRATE_MONO_MP3</code> with <code>wordBoundaryEnabled: true</code>, which returns <code>metadata.json</code> with each word's offset and duration (units of 100 ns). Each line is cached in a folder named by an MD5 hash of [voice, options, text], so changing one line only regenerates that line.</li>
+  <li><b>The service sometimes fails</b> ("Stream closed before the synthesis completed"). The build retries 5 times; if it still fails, just run the build again (cached lines are skipped).</li>
+  <li><b>Timing</b>: 0.7-0.75 s gap between lines, 1.8 s between scenes, a scene starts 1.0 s before its first line. A line can override the gap: <code>["zip","text",{"gap":6}]</code> (used for time-lapses and "camera falls" pauses). Trailing silence is trimmed to 0.1 s.</li>
+  <li><b>Music</b>: original and generated in code (no copyright issues): soft piano arpeggio + warm pad + plucked bass. Day 1 is C-Am-F-G at 80 BPM, with the storm section switching to a low minor drone. Day 2 is C-G-Am-F at 96 BPM with a bright pattern and goes quiet during the nap. Short 1 uses bouncy plucks at 112 BPM in F, quiet during the slow part. Short 2 uses sneaky plucks at 100 BPM in D minor.</li>
+  <li><b>Sound effects</b>: all synthesised in the build script: paper swish (filtered noise), rustle, pop, ding, thump/stamp, check, riser, drip, thunder, rain bed, bell, camera click, REC beep, splash, bubbles, crunch, mud squelch, snore, whistle, zoom, tick, boing. Each is placed on a cue time.</li>
+  <li><b>Mix</b>: voice peak normalised to 0.80; SFX ×0.55; music normalised then ×0.22-0.24, <b>ducked</b> under the voice (envelope attack 30 ms, release 300-400 ms, up to -50%); fade in 1.5 s, fade out 2.5 s; written as <code>public/&lt;episode&gt;/mix.wav</code> (48 kHz stereo 16-bit).</li>
+  <li><b>Final loudness</b>: when joining video chunks, ffmpeg applies <code>loudnorm=I=-14:TP=-1.5</code>, AAC 192 kbps, 48 kHz (YouTube standard).</li>
+  <li><b>Upgrade path</b>: the biggest quality jump is the owner's own recorded voice, or a voice clone of it (Chatterbox, free). Replace the TTS step with recorded files but keep word timings (Whisper transcription via <code>@remotion/captions</code>/whisper.cpp can create them).</li>
+</ul>
+
+<h1>7. Tech stack and folder structure</h1>
+<table>
+<tr><th>Tool</th><th>Version</th><th>Purpose</th></tr>
+<tr><td>Node.js</td><td>24.14.0</td><td>runs build scripts and Remotion</td></tr>
+<tr><td>Remotion (+ @remotion/cli, effects, transitions, google-fonts, media)</td><td>4.0.543 (all the same version!)</td><td>React-based video engine. Free license for teams of up to 3 people.</td></tr>
+<tr><td>React / react-dom</td><td>19</td><td>scene components</td></tr>
+<tr><td>msedge-tts</td><td>2.1.1</td><td>neural voices + word timings</td></tr>
+<tr><td>ffmpeg-static</td><td>5.3.0</td><td>decode audio, join chunks, loudness</td></tr>
+<tr><td>Chrome Headless Shell</td><td>from <code>npx remotion browser ensure</code></td><td>renders frames (see section 11)</td></tr>
+<tr><td>Git Bash</td><td>(Git for Windows 2.47)</td><td>runs <code>render-video.sh</code></td></tr>
+</table>
+<h2>jungle-engine folder</h2>
+<table>
+<tr><th>Path</th><th>What it is</th></tr>
+<tr><td><code>package.json</code>, <code>tsconfig.json</code></td><td>dependencies, TypeScript settings (jsx react-jsx, resolveJsonModule)</td></tr>
+<tr><td><code>remotion.config.ts</code></td><td>OpenGL "angle", JPEG frames q92, <b>browser executable path</b></td></tr>
+<tr><td><code>render-video.sh</code></td><td><b>the render script</b> (bundle once, resumable chunks, join + audio + loudness)</td></tr>
+<tr><td><code>src/index.ts</code>, <code>src/Root.tsx</code></td><td>registers every composition: TestScene, Day1, Day1Thumb, Short1, Day2, Day2Thumb, Short2, Bake-* layers, PaperBake, GrainBake</td></tr>
+<tr><td><code>src/paper.tsx</code></td><td>colours <code>C</code>, <code>useBoil</code>, <code>PaperDefs</code> (SVG filters, must be rendered once per composition), <code>PaperTexture</code>, <code>Finish</code> (grain+vignette), PaperBake/GrainBake</td></tr>
+<tr><td><code>src/characters.tsx</code></td><td><code>Turtel</code>, <code>Zip</code></td></tr>
+<tr><td><code>src/props.tsx</code></td><td><code>Bamboo</code>, <code>Roots</code>, <code>Sunflower</code>, <code>WateringCan</code>, <code>Ellie</code>, <code>Mango</code></td></tr>
+<tr><td><code>src/props2.tsx</code></td><td><code>Pip</code>, <code>Beetle</code>, <code>Rock</code>, <code>Breakfast</code> (leaf plate with N strawberries), <code>Fish</code>, <code>Seaweed</code></td></tr>
+<tr><td><code>src/jungle.tsx</code></td><td><code>JungleMorning</code> (sky + parallax layers), <code>Foreground</code> (vines + front leaves), baking system (<code>BAKED</code>, <code>BakeLayer</code>)</td></tr>
+<tr><td><code>src/Captions.tsx</code></td><td>caption strips with marker underline</td></tr>
+<tr><td><code>src/ui.tsx</code></td><td>shared helpers: <code>F</code> (font), <code>iv</code>, <code>pop</code>, <code>outE</code>, <code>springE</code>, <code>makeTalk</code>, <code>Label</code>, <code>At</code>, <code>Center</code>, <code>Tint</code>, <code>Bubbles</code> (use these for new episodes)</td></tr>
+<tr><td><code>src/day1/Day1.tsx</code> + <code>tl.json</code></td><td>Day 1 scenes (has its own Label/RuleBadge/Weather helpers) + thumbnail <code>Day1Thumb</code></td></tr>
+<tr><td><code>src/day2/Day2.tsx</code> + <code>tl.json</code></td><td>Day 2 vlog scenes (<code>shake</code>, <code>RecOverlay</code>, jump cuts) + <code>Day2Thumb</code>. <b>Best template for new episodes.</b></td></tr>
+<tr><td><code>src/short1/Short1.tsx</code>, <code>src/short2/Short2.tsx</code></td><td>Shorts (vertical). Short1 exports <code>Snooze</code>.</td></tr>
+<tr><td><code>src/TestScene.tsx</code>, <code>timeline.ts</code>, <code>vo.json</code></td><td>the 22 s channel trailer</td></tr>
+<tr><td><code>day1/</code>, <code>day2/</code>, <code>short1/</code>, <code>short2/</code></td><td><code>script.json</code> (the words) + <code>build.mjs</code> (voices, timeline, cues, SFX, music, mix)</td></tr>
+<tr><td><code>public/layers/*.png</code></td><td>baked jungle layers (sun, hills, trees, ferns, ground, vines, fg), each 2400×1080 transparent</td></tr>
+<tr><td><code>public/paper.png</code>, <code>public/grain.png</code></td><td>baked textures</td></tr>
+<tr><td><code>public/&lt;episode&gt;/vo/</code>, <code>mix.wav</code></td><td>voice cache + final audio per episode</td></tr>
+<tr><td><code>bundle/</code></td><td>packed project used for fast rendering (rebuilt automatically when src/public change)</td></tr>
+<tr><td><code>chunks/&lt;Comp&gt;/</code></td><td>rendered video pieces + logs (safe to delete after the final MP4 exists)</td></tr>
+<tr><td><code>out/</code>, <code>bench/</code></td><td>check stills and speed tests (safe to delete)</td></tr>
+<tr><td>old files: <code>mix.mjs</code>, <code>tts-test.mjs</code>, <code>render-chunks.sh</code>, <code>render.log</code></td><td>trailer-era helpers, not needed for new episodes</td></tr>
+</table>
+
+<h1>8. Step-by-step: making a new episode</h1>
+<p>Example: <b>Day 3</b>. Use Day 2 as the template (it uses the shared <code>ui.tsx</code>).</p>
+<h2>Step 1: script <code>day3/script.json</code></h2>
+<pre>{
+  "title": "Jungle News with Pip #1",
+  "voices": {
+    "turtel": ["en-US-AndrewNeural", {"rate": "-4%", "pitch": "-2Hz"}],
+    "pip":    ["en-GB-MaisieNeural", {"rate": "+20%", "pitch": "+12Hz"}]
+  },
+  "scenes": [
+    {"id": "open", "clock": "optional label", "lines": [
+      ["pip", "Good evening, jungle! This is Jungle News with Pip!"],
+      ["turtel", "Line text...", {"gap": 1.5}]
+    ]}
+  ]
+}</pre>
+<ul>
+  <li>Scene <code>id</code>s are used in code. Each line is <code>[speaker, text, optional {gap}]</code>.</li>
+  <li>Word count guide: ~150 spoken words per minute (5-minute theory ≈ 650-740 words).</li>
+  <li>Write numbers as words when they must be spoken a certain way ("twenty four hours").</li>
+  <li>Facts must be true; keep the sources for the description.</li>
+</ul>
+<h2>Step 2: build audio <code>day3/build.mjs</code></h2>
+<ul>
+  <li>Copy <code>day2/build.mjs</code>, replace <code>day2</code> → <code>day3</code> (script path, <code>OUT='public/day3'</code>, <code>src/day3/tl.json</code>).</li>
+  <li>Edit <code>cueSpec</code>: for each scene, name moments: <code>'word'</code> = first word starting with that text, <code>'=word'</code> = exact word, <code>'@speaker'</code> = start of that speaker's first line in the scene, <code>'&gt;cueName:word'</code> = first such word after another cue.</li>
+  <li>Edit the SFX block (what sound at which cue) and the music block (chords, BPM, quiet zones).</li>
+  <li>Run: <code>node day3/build.mjs</code>. Output: <code>public/day3/vo/*</code>, <code>public/day3/mix.wav</code>, <code>src/day3/tl.json</code>. It prints the duration; "CUE MISS" means a cue word wasn't found, so fix the spelling.</li>
+</ul>
+<p><code>tl.json</code> format: <code>{duration, scenes:[{id,start,end,clock}], lines:[{scene,who,text,s,e}], words:[{w,n,s,e,who,punct}], cues:{sceneId:{start, cueName: seconds}}}</code>.</p>
+<h2>Step 3: scenes <code>src/day3/Day3.tsx</code></h2>
+<ul>
+  <li>Structure: one React component per scene id, receiving <code>{t, tc, pf}</code>; a map <code>SCENES</code>; the main component picks the current scene by time, applies the cut zoom/flash, captions, paper texture, finish, fade in/out, and <code>&lt;Audio src={staticFile('day3/mix.wav')}/&gt;</code>.</li>
+  <li>Always render <code>&lt;PaperDefs/&gt;</code> once at the top (the paper filters live there).</li>
+  <li>Use cues: <code>const c = tl.cues.sceneId</code>; e.g. a label pops at <code>pop(t, c.someWord)</code>; a character enters with <code>iv(t,[c.x-0.6,c.x-0.1],[2200,1500],outE)</code>.</li>
+  <li>Mouth sync: <code>const {talking, mouthOf} = makeTalk(words)</code>; <code>mouth={mouthOf('pip', t, pf)}</code>.</li>
+  <li>Backgrounds: <code>&lt;JungleMorning camX={...} t={t}/&gt;</code> + <code>&lt;Foreground camX t/&gt;</code>. Use <code>&lt;Tint color="rgba(255,150,90,0.5)"/&gt;</code> for time of day. New locations (a news studio, a cave, a beach) are drawn as new SVG layers using the paper filters.</li>
+  <li>Also add a <code>Day3Thumb</code> component (1920×1080, rendered at scale 0.6667 → 1280×720): high contrast, max 3 big words with thick outline (multi-direction text-shadow, NOT -webkit-text-stroke, which shows artefacts), the turtle with a strong expression.</li>
+</ul>
+<h2>Step 4: register in <code>src/Root.tsx</code></h2>
+<pre>import {Day3, Day3Thumb} from './day3/Day3';
+import day3 from './day3/tl.json';
+// inside the fragment:
+&lt;Composition id="Day3" component={Day3} durationInFrames={Math.ceil(day3.duration * FPS)} fps={FPS} width={1920} height={1080} /&gt;
+&lt;Still id="Day3Thumb" component={Day3Thumb} width={1920} height={1080} /&gt;
+// Shorts use width={1080} height={1920}</pre>
+<h2>Step 5: bundle once</h2>
+<pre>npx remotion bundle src/index.ts --out-dir=bundle</pre>
+<h2>Step 6: check stills (required)</h2>
+<pre>npx remotion still bundle Day3 out/d3/1234.png --frame=1234 --scale=0.34
+# pick 8-12 frames: one after each important cue (frame = seconds * 30)
+# combine into one contact sheet to look at quickly:
+node_modules/ffmpeg-static/ffmpeg.exe -y -i a.png -i b.png -i c.png -filter_complex "[0][1][2]hstack=3" sheet.png</pre>
+<p>Look for: text covering faces, labels overlapping captions, characters off-screen, props in wrong places (the watering can once sat on Turtel's head), labels hiding counters. Fix, re-bundle, re-check.</p>
+<h2>Step 7: render</h2>
+<pre>N=$(node -e "console.log(Math.ceil(require('./src/day3/tl.json').duration*30))")
+./render-video.sh Day3 $N public/day3/mix.wav "../Day3-Jungle-News-1.mp4" 1800 2</pre>
+<h2>Step 8: thumbnail + upload text</h2>
+<pre>npx remotion still bundle Day3Thumb ../Day3-thumbnail.jpg --image-format=jpeg --scale=0.6667</pre>
+<p>Write <code>../Day3-upload-details.md</code> like the Day 1/2 files: video file, thumbnail, audience, playlist, category, post time, title (&lt;60 chars + 🐢), description (hook, what you'll learn/see, CHAPTERS from scene start times, comment question, next-video teaser, real facts with sources, "Animation, story and music: original…", 3 hashtags), tags, pinned comment. Same for the Short (title ends with #Shorts, related video = that day's main video).</p>
+<h2>Making a Short</h2>
+<p>Copy <code>short2/</code> (script + build) and <code>src/short2/Short2.tsx</code>. Short scripts use a flat <code>lines</code> list with optional <code>gap</code>; cues are computed in the build (e.g. theft times). Register with width 1080, height 1920. Render the same way.</p>
+
+<h1>9. Component reference</h1>
+<p>Coordinates are in pixels of the 1920×1080 frame. For characters, <code>(x, y)</code> is the <b>ground point</b> under the body; the ground line in the jungle background is about <b>y = 845-860</b>. <code>scale</code> 1 = normal size. <code>t</code> = time in seconds.</p>
+<table>
+<tr><th>Component</th><th>Props</th><th>Notes</th></tr>
+<tr><td><code>Turtel</code></td><td>x, y, scale, stepFrame, walking, mouth (0-1), blink, surprised (0-1), sad (0-1), wave (0-1), squash (-1..1), glasses, t</td><td>Faces right. To face left wrap in a div with <code>transformOrigin:`${x}px ${y}px`</code> and <code>scaleX(-1)</code> (see Short2). Head is at about (x+188·s, y-128·s).</td></tr>
+<tr><td><code>Zip</code></td><td>x, y, scale, flip, running, t, mouth, ghost (opacity)</td><td>Motion blur = draw 3-4 extra copies behind with ghost 0.1-0.3.</td></tr>
+<tr><td><code>Ellie</code></td><td>x, y, scale, flip, talking, t</td><td>Trunk wiggles when talking.</td></tr>
+<tr><td><code>Mango</code></td><td>x, y, scale, flip, mouth, laugh, t</td><td>laugh adds bounce + "HA!".</td></tr>
+<tr><td><code>Pip</code></td><td>x, y, scale, flip, mouth, t, flap (0-1)</td><td>Lower beak opens with mouth.</td></tr>
+<tr><td><code>Snooze</code></td><td>x, y, scale, reach, mouth, t</td><td>Lying/crawling sloth; import from <code>../short1/Short1</code>.</td></tr>
+<tr><td><code>Bamboo</code></td><td>x, y, height, bend, scale, t, thick</td><td>Segments every 70 px with leaves.</td></tr>
+<tr><td><code>Roots</code></td><td>x, y, progress (0-1), scale</td><td>Roots draw in progressively.</td></tr>
+<tr><td><code>Sunflower</code></td><td>x, y, height, fall (0-1), t, scale</td><td>fall rotates it 84°.</td></tr>
+<tr><td><code>WateringCan</code></td><td>x, y, tilt, pouring, t, scale</td><td>Keep it beside Turtel, not on his head (scale ~0.62).</td></tr>
+<tr><td><code>Beetle</code>, <code>Rock</code>, <code>Fish</code>, <code>Seaweed</code></td><td>x, y, scale (+ t, color, flip, h)</td><td></td></tr>
+<tr><td><code>Breakfast</code></td><td>x, y, left (0-6 strawberries), scale</td><td></td></tr>
+<tr><td><code>JungleMorning</code></td><td>camX, t</td><td>Uses baked layer images. Clouds and birds are live.</td></tr>
+<tr><td><code>Foreground</code></td><td>camX, t</td><td>Vines (rotate sway) + blurred front leaves.</td></tr>
+<tr><td><code>Captions</code></td><td>t, font, words, top, size</td><td>Pass the episode's <code>tl.words</code>.</td></tr>
+<tr><td><code>Label</code> (ui.tsx)</td><td>text, s (scale/pop), size, rot, bg, color, tape</td><td>Paper label.</td></tr>
+<tr><td><code>iv(t,[t0,t1],[a,b],easing)</code></td><td></td><td>Clamped interpolate.</td></tr>
+<tr><td><code>pop(t,t0,dur)</code></td><td></td><td>Spring 0→1 (overshoot).</td></tr>
+</table>
+<h2>Re-baking background layers</h2>
+<p>The static jungle layers are drawn once to PNG (fast rendering). Only re-bake if you change the static art in <code>jungle.tsx</code>:</p>
+<pre>for n in sun hills trees ferns ground vines fg; do npx remotion still src/index.ts Bake-$n public/layers/$n.png --image-format=png; done
+npx remotion still src/index.ts PaperBake public/paper.png      # paper texture (needs WebGL)
+npx remotion still src/index.ts GrainBake public/grain.png</pre>
+<p>To add a new baked layer: give the <code>&lt;Layer&gt;</code> a <code>name</code>, add the name to <code>BAKED</code>, bake it.</p>
+
+<h1>10. Rendering fast and safely</h1>
+<ul>
+  <li><b>Use</b> <code>./render-video.sh &lt;Comp&gt; &lt;frames&gt; &lt;audio&gt; &lt;out.mp4&gt; [chunk=1800] [concurrency=3]</code>. It bundles once (only re-bundles if <code>src</code>/<code>public</code> changed), renders muted video chunks from the bundle, skips chunks that already exist (resume after a crash or sleep), retries a failed chunk 3 times, then joins the chunks with ffmpeg, adds the audio and applies loudness.</li>
+  <li><b>Keep the PC awake</b> and plugged in, lid open. Sleep stops rendering. (Windows: Settings › System › Power › sleep "Never" while rendering.)</li>
+  <li><b>Run one heavy job at a time.</b> Stills + render together slowed both a lot.</li>
+  <li><b>Measured speed</b> on this PC (4 threads, 7.4 GB RAM, Intel HD 520 + AMD R5 M430): about <b>3-4.6 frames per second</b>. 120 frames took 45 s at concurrency 1, 2, 3 and 4 alike, so more workers don't help. <code>--gl=vulkan</code> was about the same as the default "angle"; "angle-egl" was slower (75 s); "swangle" was extremely slow. A 22 s Short takes about 3 min, and a 5-min video about 25-30 min.</li>
+  <li><b>What makes it slow:</b> the SVG paper filters (turbulence + displacement) on every character piece. Faster only by changing the look, so it was deliberately not changed. On a faster PC, everything scales up automatically.</li>
+  <li>If a chunk "hangs" (no progress for 5+ min): stop the render processes (only <code>node</code> processes with "remotion" in the command and <code>chrome-headless-shell</code>), then run the same command again. Finished chunks are kept.</li>
+</ul>
+
+<h1>11. Problems already solved (do not repeat)</h1>
+<table>
+<tr><th>#</th><th>Problem</th><th>Fix</th></tr>
+<tr><td>1</td><td>Remotion's browser failed with <code>spawn ... chrome-headless-shell.exe ENOENT</code> although the file existed: the project path was longer than Windows' 260-character limit.</td><td>Copied <code>node_modules/.remotion/chrome-headless-shell/win64/chrome-headless-shell-win64</code> to a short path and set <code>Config.setBrowserExecutable("&lt;short path&gt;/chrome-headless-shell.exe")</code>. <b>Now solved for good: the project was moved to the short path C:TurtelThingsStudio, so Remotion's own browser works and the config line was removed. Keep the project on a short path.</b></td></tr>
+<tr><td>2</td><td>Using the normal installed Chrome instead froze mid-render ("Timed out setting up the headless browser", stuck at a frame).</td><td>Use the headless shell (problem 1), not desktop Chrome.</td></tr>
+<tr><td>3</td><td>WebGL effects (<code>paper()</code>, <code>lightLeak()</code> from @remotion/effects) made rendering ~1 frame/min on this PC.</td><td>Paper texture and grain baked once to PNG; the light leak is a CSS radial gradient with screen blend. The look is the same.</td></tr>
+<tr><td>4</td><td>All jungle layers redrawn with heavy filters every frame.</td><td>Static layers baked to PNG (section 9) and only moved per frame.</td></tr>
+<tr><td>5</td><td>PC went to sleep during a render.</td><td>Resumable chunks + keep awake.</td></tr>
+<tr><td>6</td><td>Re-bundling for every chunk wasted ~1 min each.</td><td>Bundle once into <code>bundle/</code>.</td></tr>
+<tr><td>7</td><td><code>git clone</code> failed with "Filename too long".</td><td><code>git -c core.longpaths=true clone ...</code></td></tr>
+<tr><td>8</td><td>TTS "Stream closed before the synthesis completed".</td><td>Retry (built in); re-run the build (cached).</td></tr>
+<tr><td>9</td><td>Bash heredocs containing apostrophes in long multi-file commands broke.</td><td>Write files with an editor/file tool instead of heredocs.</td></tr>
+<tr><td>10</td><td>Thumbnail text outline looked broken with <code>-webkit-text-stroke</code> on the variable font.</td><td>Use 8-direction text-shadow outline.</td></tr>
+<tr><td>11</td><td>The paper texture showed a visible "fold" line.</td><td>folds 0, foldCount 0, seed 23.</td></tr>
+<tr><td>12</td><td>Videos came out too short (Day 1 first draft was 3:27).</td><td>Add real content lines and slightly longer gaps; check the printed duration before animating.</td></tr>
+<tr><td>13</td><td>ffmpeg concat failed (paths in list.txt are relative to the list file).</td><td>Already fixed in <code>render-video.sh</code>.</td></tr>
+<tr><td>14</td><td>Rendering audio inside chunks would cut it.</td><td>Chunks are rendered <code>--muted</code>; audio is added once at the join.</td></tr>
+</table>
+
+<h1>12. Quality checklist</h1>
+<h3>Before rendering</h3>
+<ul>
+  <li>Duration matches the format (theory ~5 min, vlog 2.5-4, Short 15-45 s); no "CUE MISS".</li>
+  <li>Stills checked after every important cue: no text over faces, labels clear of captions (main: keep labels above y≈860), nothing important cut off at the edges, props in the right place.</li>
+  <li>Every scene has movement: camera drift, character idle (blink/bob), something new every 2-3 s.</li>
+  <li>Facts true, wording careful (e.g. "close to one metre a day", not myths).</li>
+  <li>No copyrighted characters, songs, logos, or real people's likeness (Day 1 only names J.K. Rowling in text, with no drawing of her).</li>
+</ul>
+<h3>After rendering</h3>
+<ul>
+  <li><code>ffmpeg -i video.mp4</code> shows the right duration, 1920×1080 (or 1080×1920), 30 fps, AAC 48 kHz.</li>
+  <li>Extract 2-3 frames to confirm, then the owner watches it once fully before uploading.</li>
+</ul>
+
+<h1>13. Uploading: rules, templates, policies</h1>
+<ul>
+  <li><b>Audience</b>: channel setting "Review each video". Songs = <b>Made for kids</b> (this turns off comments, end screens, cards, bell notifications, Miniplayer, Save to playlist and personalised ads). Everything else = Not made for kids.</li>
+  <li><b>Shorts</b> are recognised automatically: vertical/square and ≤ 3 minutes. Upload from studio.youtube.com › Create › Upload videos. Set "Related video" to the day's main video.</li>
+  <li><b>Post times</b>: Short in the morning, main video in the evening, same times daily. After 2 weeks check Analytics › Audience › "When your viewers are on YouTube".</li>
+  <li><b>Playlists</b>: Life Theories, Turtle Vlogs, Jungle News, Growth Stories, Adventures, Jungle Tours, Jungle Songs.</li>
+  <li><b>Base tags (every video)</b>: turtel things studio, life theories, self improvement, motivation, motivational video, personal growth, success mindset, habits, consistency, life lessons, plus 8-10 topic tags.</li>
+  <li><b>Inauthentic-content rule (since 15 July 2025)</b>: mass-produced, templated videos or "same situation, same outcome" are not monetised, judged at channel level. Stay safe: original script each time, a new place + problem for Turtel each episode, varied layouts, a human checks each video.</li>
+  <li><b>Reused content</b>: never re-upload or copy others' videos; follow trend formats only with our own animation.</li>
+  <li><b>News</b>: retell in your own words (reading articles out is not monetised); never present old/edited footage as new; sources in description.</li>
+  <li><b>AI disclosure</b>: fully animated, clearly unrealistic content doesn't need the label, and neither does a clone of your own voice. With a generic AI voice, ticking the box is the safe choice.</li>
+  <li><b>AI music</b>: Suno <b>free</b>-plan songs can never be monetised; Pro/Premier songs downloaded within the monthly limit can. Udio downloads are currently disabled. AI songs usually can't be registered in Content ID.</li>
+  <li><b>Remotion license</b>: free for individuals and teams of up to 3 people.</li>
+  <li><b>Weekly numbers</b>: CTR 4-10%, average viewed ≥ 40% for long videos, retention at 0:30 ≥ 70%, Shorts "viewed vs swiped" ≥ 70%.</li>
+</ul>
+
+<h1>14. Where everything is saved, and what you can delete</h1>
+<div class="box ok"><b>Project folder (permanent):</b> <code>C:TurtelThingsStudio</code> (outside OneDrive, so big files don't sync).</div>
+<table>
+<tr><th>Item</th><th>Keep or delete?</th></tr>
+<tr><td>Day1-*.mp4, Day2-*.mp4, Jungle-Test-Scene.mp4, thumbnails, *-upload-details.md</td><td><b>Keep</b> (after uploading + backing up, the MP4s can be deleted if you need space)</td></tr>
+<tr><td>Turtel-Things-Studio-Production-Guide.pdf / .html, AGENTS.md</td><td><b>Keep</b></td></tr>
+<tr><td>The-Turtle-Theory.mp4, thumbnail.png, turtle-theory-script.md, video-script.md</td><td>Old style video 1 and its scripts: optional</td></tr>
+<tr><td><code>jungle-enginesrc</code>, <code>day*</code>, <code>short*</code>, <code>public</code>, config files, <code>render-video.sh</code></td><td><b>Keep: this is the engine</b></td></tr>
+<tr><td><code>jungle-engine
+ode_modules</code> (~1.1 GB incl. render browser)</td><td>Can delete; <code>npm install</code> + <code>npx remotion browser ensure</code> recreate it</td></tr>
+<tr><td><code>jungle-enginechunks</code>, <code>bundle</code>, <code>out</code>, <code>bench</code></td><td>Created while rendering/checking. <b>Safe to delete</b> after the final MP4 exists.</td></tr>
+<tr><td><code>%TEMP%emotion-*</code> folders</td><td>Remotion temp files. <b>Safe to delete</b> when no render is running.</td></tr>
+<tr><td>Claude planning doc (online)</td><td><code>https://claude.ai/artifact/PkLga11X5zqYmyAZebHS6R</code></td></tr>
+</table>
+
+<h1>15. Ready-to-paste prompts for Antigravity</h1>
+<h3>Setup prompt (first time)</h3>
+<pre>This is a Remotion 4.0.543 video project for the YouTube channel "Turtel Things Studio".
+Read Turtel-Things-Studio-Production-Guide.pdf fully before changing anything.
+1) Run npm install, then npx remotion browser ensure.
+2) (no browser setting needed; the project is at the short path C:TurtelThingsStudio)
+3) Run: npx remotion bundle src/index.ts --out-dir=bundle
+4) Render one check still: npx remotion still bundle Day2 out/test.png --frame=600 --scale=0.5 and show it to me.
+Do not change the visual style, colours, fonts or components.</pre>
+<h3>Make the next day</h3>
+<pre>Make Day 3 of the 30-day calendar (Jungle News with Pip #1, 2-3 min, and the Short
+"Guess the Jungle Animal by Its Shadow"), following section 8 of the guide exactly:
+- Pick ONE real nature/animal news story from the last 7 days, confirmed by two trusted sources; tell me the story and sources first and wait for my OK.
+- Write day3/script.json (Pip anchors from a paper news studio; Turtel reacts), then day3/build.mjs copied from day2 (new cues, SFX, music), run it.
+- Build src/day3/Day3.tsx with the shared ui.tsx helpers, paper style, captions, cue-timed animations; add Day3Thumb; register in Root.tsx.
+- Bundle, render 8-12 check stills, make a contact sheet, fix any overlap, then render with ./render-video.sh.
+- Do the Short the same way (copy short2), 1080x1920.
+- Write Day3-upload-details.md (same format as Day2-upload-details.md).
+One heavy job at a time. Never repeat a topic or joke from earlier days.</pre>
+<h3>New character</h3>
+<pre>Draw Leo the lion in the same paper-cutout style as Turtel/Zip in props2.tsx:
+side view facing right, (x,y) = ground point, props x,y,scale,flip,mouth,t, separate paper pieces
+with the url(#paperN) filter from useBoil(), mane in mustard/brick, idle bob, blink, mouth open with mouth prop.
+Show me a still before using it in an episode.</pre>
+<p class="small">End of guide. Keep this PDF next to the jungle-engine folder.</p>
+</body>
+</html>

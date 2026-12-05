@@ -1,0 +1,105 @@
+{
+ "title": "Two Versions of the Same Day: Turtel vs Zip",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+ },
+ "scenes": [
+  {"id": "cold", "dur": 10, "lines": [
+   ["zip", "Morning! Done! What's next?!", 1.8],
+   ["turtel", "Mmm. Five more minutes.", 5.3],
+   ["zip", "TURTEL! It's party day!", 7.6]
+  ]},
+  {"id": "intro", "dur": 2.2, "lines": []},
+  {"id": "setup", "dur": 22, "lines": [
+   ["pip", "Ellie's birthday party! Noon, at Party Hill!", 0.6],
+   ["pip", "Bring a present. Don't be late!", 4.8],
+   ["zip", "Noon? I'll be there by nine!", 8.6],
+   ["turtel", "Noon. I should leave... now.", 12.0],
+   ["pip", "Wait. How am I in both rooms?", 16.2]
+  ]},
+  {"id": "morning", "dur": 34, "lines": [
+   ["turtel", "First, a big stretch.", 1.0],
+   ["zip", "Brushed! Bed made! Hair done!", 3.6],
+   ["zip", "Now what? Now what?!", 7.4],
+   ["turtel", "Now I brush... every... tooth.", 11.0],
+   ["zip", "I made my bed four times.", 15.6],
+   ["turtel", "Oh wait. Turtles don't have teeth.", 19.4],
+   ["turtel", "So that was quick.", 23.4],
+   ["zip", "I'm SO bored. Breakfast time!", 26.6],
+   ["turtel", "Okay. Now, a little nap.", 30.4]
+  ]},
+  {"id": "breakfast", "dur": 28, "lines": [
+   ["zip", "Carrot! Carrot! Carrot!", 0.8],
+   ["mango", "Zip! That was MY breakfast!", 4.0],
+   ["turtel", "Mmm. One strawberry. Very nice.", 7.6],
+   ["zip", "Sorry Mango! Gotta go!", 11.6],
+   ["mango", "It's eight o'clock! The party is at noon!", 14.4],
+   ["snooze", "Slow... down... Turtel.", 18.6],
+   ["turtel", "Snooze thinks I'm fast.", 23.6]
+  ]},
+  {"id": "gift", "dur": 30, "lines": [
+   ["turtel", "A gift for Ellie. I'll make one.", 0.8],
+   ["zip", "Gift! Wrapped! Done!", 4.6],
+   ["pip", "Zip, what did you wrap?", 7.7],
+   ["zip", "No idea. It was very fast.", 10.2],
+   ["turtel", "One flower. In a pot. With love.", 14.2],
+   ["zip", "I'm leaving! See you at noon!", 18.6],
+   ["zip", "Wait. Where IS Party Hill?", 22.4],
+   ["turtel", "Done. Now I'll leave too.", 26.4]
+  ]},
+  {"id": "journey", "dur": 38, "lines": [
+   ["turtel", "Left at the big log. Easy.", 1.0],
+   ["zip", "Left! No, right! No, LEFT!", 4.4],
+   ["zip", "Hi Turtel! Bye Turtel!", 9.2],
+   ["turtel", "Hi, Zip.", 12.6],
+   ["zip", "Hi Turtel again!", 15.8],
+   ["turtel", "Zip. You're running in circles.", 19.4],
+   ["zip", "FAST circles!", 23.2],
+   ["turtel", "Slow and steady. Steady and slow.", 27.0],
+   ["zip", "Wait. I've seen this mushroom before.", 31.6]
+  ]},
+  {"id": "river", "dur": 28, "lines": [
+   ["zip", "A river?! I can't swim!", 1.0],
+   ["zip", "I'll jump the stones. Easy!", 4.4],
+   ["zip", "Not easy! Not easy!", 9.8],
+   ["turtel", "Hop on. I'm a good swimmer.", 13.6],
+   ["zip", "Whoa! You're fast in the water!", 18.0],
+   ["turtel", "Shh. Don't tell anyone.", 22.6]
+  ]},
+  {"id": "low", "dur": 22, "lines": [
+   ["zip", "Wait. Where's my present?", 1.2],
+   ["zip", "I left it at home. Across the river.", 4.6],
+   ["zip", "Now I'll be late AND giftless.", 9.0],
+   ["turtel", "It's ten to twelve. Ten minutes left.", 13.4],
+   ["zip", "Even I can't do that.", 17.8]
+  ]},
+  {"id": "solution", "dur": 28, "lines": [
+   ["turtel", "Zip. Ten minutes is forever for you.", 0.6],
+   ["zip", "You're right!", 4.6],
+   ["zip", "Home! Gift! Bridge! Back!", 7.4],
+   ["turtel", "And I'll take the slow way up the hill.", 12.0],
+   ["zip", "Almost there! Almost!", 17.6],
+   ["turtel", "Almost.", 21.6]
+  ]},
+  {"id": "payoff", "dur": 28, "lines": [
+   ["ellie", "You both made it! Right at noon!", 2.0],
+   ["pip", "Same time! How?!", 6.0],
+   ["turtel", "Slow and steady.", 8.8],
+   ["zip", "Fast and... also steady-ish.", 11.2],
+   ["ellie", "A flower! I love it.", 15.2],
+   ["ellie", "And Zip's is... an alarm clock?", 18.8],
+   ["zip", "So you're never late!", 22.8]
+  ]},
+  {"id": "button", "dur": 14.8, "lines": [
+   ["snooze", "Am I... early?", 1.0],
+   ["pip", "Snooze. That was yesterday.", 4.6],
+   ["snooze", "Then I'm... early... for next year.", 8.0]
+  ]},
+  {"id": "end", "dur": 15, "lines": []}
+ ]
+}

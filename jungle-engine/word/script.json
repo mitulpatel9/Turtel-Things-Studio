@@ -1,0 +1,109 @@
+{
+ "title": "Pip Learns a New Word",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+ },
+ "scenes": [
+  {"id": "cold", "dur": 12, "lines": [
+   ["mango", "I'm the best climber in the jungle!", 0.6],
+   ["pip", "ACTUALLY...", 3.6],
+   ["zip", "Oh no.", 5.0],
+   ["pip", "Actually, Snooze climbs every single day.", 6.2],
+   ["mango", "Snooze climbs ONE tree.", 9.8]
+  ]},
+  {"id": "intro", "dur": 2.2, "lines": []},
+  {"id": "setup", "dur": 30, "lines": [
+   ["turtel", "Look, Pip. A new word in my book.", 0.8],
+   ["turtel", "Actually. It means... in truth.", 4.4],
+   ["pip", "Actually. Actually! ACTUALLY!", 8.4],
+   ["turtel", "Use it wisely.", 12.4],
+   ["pip", "Actually, I will use it a LOT.", 15.0],
+   ["ellie", "Oh dear.", 19.0],
+   ["zip", "Why does that sound like a threat?", 21.0],
+   ["pip", "Actually, it IS a threat.", 25.0]
+  ]},
+  {"id": "breakfast", "dur": 36, "lines": [
+   ["zip", "Mmm, carrots! Good for my teeth!", 0.8],
+   ["pip", "Actually, rabbit teeth never stop growing!", 4.4],
+   ["zip", "Wait, what? Forever?!", 8.4],
+   ["pip", "That's why you chew so much.", 11.4],
+   ["zip", "I'm going to need more carrots.", 15.0],
+   ["turtel", "Pip, that's a great fact.", 18.8],
+   ["pip", "Actually, Turtel, you can't take off your shell.", 22.0],
+   ["turtel", "I know. It's part of my skeleton.", 26.6],
+   ["pip", "Actually... that is correct.", 30.8]
+  ]},
+  {"id": "snooze", "dur": 30, "lines": [
+   ["ellie", "Shh. Snooze is coming down the tree.", 0.8],
+   ["mango", "He never comes down!", 4.2],
+   ["pip", "Actually, sloths come down about once a week. To poop.", 7.0],
+   ["snooze", "Pip... that's... private.", 13.0],
+   ["zip", "Ha! Once a week!", 19.6],
+   ["snooze", "I'm... going back... up.", 22.4]
+  ]},
+  {"id": "tag", "dur": 32, "lines": [
+   ["zip", "Let's play tag! Pip is it!", 0.8],
+   ["pip", "Actually, I'm not it. Nobody touched me.", 4.4],
+   ["zip", "I touched you!", 9.2],
+   ["pip", "Actually, that was a feather.", 11.4],
+   ["mango", "Okay! Hide and seek!", 15.2],
+   ["pip", "Actually, I can see all of you.", 18.6],
+   ["ellie", "I'm a bush.", 22.6],
+   ["pip", "Actually, you're an elephant.", 24.6],
+   ["ellie", "Actually... yes.", 28.2]
+  ]},
+  {"id": "spread", "dur": 34, "lines": [
+   ["mango", "Actually, I'm hungry.", 1.0],
+   ["zip", "Actually, me too!", 3.8],
+   ["ellie", "Actually, it's a nice day.", 6.4],
+   ["turtel", "Actually, it is.", 9.8],
+   ["pip", "Hey! That's MY word!", 12.8],
+   ["mango", "Actually, it's everyone's word.", 16.4],
+   ["zip", "Actually, actually, actually!", 20.0],
+   ["pip", "Stop it! It's so annoying!", 24.6],
+   ["turtel", "Actually, yes. It is.", 28.8]
+  ]},
+  {"id": "low", "dur": 26, "lines": [
+   ["pip", "Oh. Is that how I sounded?", 1.0],
+   ["pip", "All day long?", 5.2],
+   ["ellie", "Only a little bit.", 8.4],
+   ["zip", "A LOT a bit.", 11.2],
+   ["pip", "I just wanted to share cool things.", 14.4],
+   ["mango", "Facts are cool, Pip.", 19.6]
+  ]},
+  {"id": "solution", "dur": 34, "lines": [
+   ["turtel", "Facts are great. But not when nobody asked.", 0.8],
+   ["turtel", "What if you had a special time for them?", 5.6],
+   ["pip", "Like a... show?", 10.0],
+   ["zip", "PIP'S FACT SHOW!", 12.6],
+   ["ellie", "I'd watch that.", 15.6],
+   ["mango", "Will there be snacks?", 18.4],
+   ["pip", "Actually, yes!", 21.6],
+   ["pip", "Oops. I mean... yes!", 24.8],
+   ["turtel", "That one was okay.", 29.0]
+  ]},
+  {"id": "payoff", "dur": 34, "lines": [
+   ["pip", "Welcome to Pip's Fact Show!", 1.0],
+   ["pip", "Fact one: rabbit teeth never stop growing!", 4.8],
+   ["zip", "That's me! I'm famous!", 9.6],
+   ["pip", "Fact two: a turtle's shell is part of its skeleton!", 13.0],
+   ["turtel", "Also me!", 18.6],
+   ["snooze", "Do... not... say... fact three.", 21.2],
+   ["pip", "Okay, Snooze. No fact three.", 27.4],
+   ["ellie", "Best show ever!", 31.0]
+  ]},
+  {"id": "button", "dur": 14.8, "lines": [
+   ["pip", "Turtel, what's this new word?", 0.8],
+   ["turtel", "Technically.", 4.2],
+   ["zip", "NO!", 6.2],
+   ["mango", "NOT AGAIN!", 7.0],
+   ["pip", "Technically...", 9.6]
+  ]},
+  {"id": "end", "dur": 15, "lines": []}
+ ]
+}

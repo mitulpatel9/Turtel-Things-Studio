@@ -1,0 +1,22 @@
+{
+ "title": "If Jungle Animals Had Jobs (Short)",
+ "voices": {
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}],
+  "coco": ["en-US-EricNeural", {"rate": "-8%", "pitch": "-6Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["pip", "If jungle animals had jobs!", 0.3],
+   ["zip", "Mail carrier. Fast. Wrong house.", 3.2],
+   ["mango", "Chef. I ate the ingredients.", 8.2],
+   ["ellie", "Gardener. I made a pond.", 13.0],
+   ["coco", "Dentist. Everyone runs away.", 18.0],
+   ["snooze", "Night guard... asleep... by seven.", 22.8],
+   ["pip", "And me? Reporter! LOUD news!", 30.6]
+  ]}
+ ]
+}

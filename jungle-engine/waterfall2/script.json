@@ -1,0 +1,84 @@
+{
+ "title": "Turtel and the Lost Waterfall (v2)",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-4%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+ },
+ "scenes": [
+  {"id": "cold", "dur": 14, "lines": [
+   ["zip", "TURTEL! HELP!", 0.8],
+   ["zip", "Okay. You're probably wondering how I got here.", 3.4]
+  ]},
+  {"id": "map", "dur": 26, "lines": [
+   ["turtel", "An old map... to the Lost Waterfall.", 2.0],
+   ["zip", "Race you there!", 5.4],
+   ["zip", "Which way is there?", 7.4],
+   ["turtel", "The map says three dangers.", 10.0],
+   ["zip", "Danger is my middle name!", 13.6],
+   ["turtel", "Your middle name is Gerald.", 16.2],
+   ["zip", "We don't talk about Gerald.", 18.6]
+  ]},
+  {"id": "rapids", "dur": 30, "lines": [
+   ["turtel", "Spiral stones only.", 1.0],
+   ["zip", "Pfft. Rocks are rocks.", 3.6],
+   ["zip", "This rock has eyes.", 8.0],
+   ["zip", "I meant to do that.", 15.5],
+   ["turtel", "Mud suits you.", 24.0]
+  ]},
+  {"id": "shortcut", "dur": 25, "lines": [
+   ["zip", "A shortcut!", 1.0],
+   ["turtel", "It has skulls on it.", 3.2],
+   ["zip", "Friendly skulls!", 5.4],
+   ["zip", "AAAAAH!", 9.5],
+   ["zip", "It looked at me.", 15.0]
+  ]},
+  {"id": "cave", "dur": 35, "lines": [
+   ["turtel", "Shh. Silence in the cave.", 1.0],
+   ["zip", "ECHO!", 6.0, {"echo": true}],
+   ["snooze", "I... was... sleeping.", 12.0],
+   ["zip", "Snooze?! How are you here before us?", 17.0],
+   ["snooze", "I... left... last... Tuesday.", 20.5]
+  ]},
+  {"id": "tunnels", "dur": 20, "lines": [
+   ["zip", "Tunnel three looks fast!", 1.0],
+   ["zip", "Tunnel one is lovely.", 8.0],
+   ["turtel", "Good choice.", 11.5]
+  ]},
+  {"id": "fog", "dur": 30, "lines": [
+   ["zip", "Turtel? Is that you?", 3.0],
+   ["mango", "Toll booth! Two bananas each!", 5.8],
+   ["turtel", "Mango. That's a box.", 9.4],
+   ["mango", "One banana.", 11.8],
+   ["zip", "We have zero bananas.", 13.6],
+   ["mango", "Waterfall's that way. Have a nice day!", 15.8],
+   ["zip", "I hear it! Race you!", 21.5]
+  ]},
+  {"id": "log", "dur": 25, "lines": [
+   ["zip", "And THAT'S how I got here.", 4.0],
+   ["zip", "TURTEL! HELP!", 8.0]
+  ]},
+  {"id": "rescue", "dur": 40, "lines": [
+   ["turtel", "Hold on, Zip!", 1.0],
+   ["zip", "Faster would be GREAT right now!", 12.0],
+   ["turtel", "Slow... and steady.", 16.0],
+   ["zip", "You saved me.", 25.0],
+   ["turtel", "Step by step.", 28.5]
+  ]},
+  {"id": "grotto", "dur": 30, "lines": [
+   ["zip", "Whoa...", 4.0],
+   ["ellie", "Took you long enough!", 7.0],
+   ["zip", "ELLIE?! How?!", 10.0],
+   ["ellie", "There's a path. With handrails.", 12.5],
+   ["zip", "I almost fell off a waterfall.", 21.0]
+  ]},
+  {"id": "button", "dur": 25, "lines": [
+   ["turtel", "Walk home together?", 5.0],
+   ["zip", "Slow and steady!", 7.0],
+   ["zip", "RACE YOU!", 11.0],
+   ["snooze", "Still... faster... than... Tuesday.", 13.2]
+  ]}
+ ]
+}

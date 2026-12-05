@@ -1,0 +1,101 @@
+{
+ "title": "The Storm Night",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}],
+  "coco": ["en-US-EricNeural", {"rate": "-8%", "pitch": "-6Hz"}]
+ },
+ "scenes": [
+  {"id": "cold", "dur": 10, "lines": [
+   ["pip", "MY NEST!", 1.2],
+   ["zip", "Hold on, Pip!", 3.4],
+   ["turtel", "Everyone! Big storm tonight!", 6.2]
+  ]},
+  {"id": "intro", "dur": 2.2, "lines": []},
+  {"id": "setup", "dur": 30, "lines": [
+   ["turtel", "The storm is coming fast.", 0.6],
+   ["pip", "My whole family's nest is up there!", 3.4],
+   ["ellie", "And the eggs! The little eggs!", 7.4],
+   ["mango", "We have to save every nest.", 11.2],
+   ["zip", "I'll check on Snooze!", 15.0],
+   ["zip", "He's asleep. Of course he's asleep.", 18.8],
+   ["turtel", "Let him sleep. Let's go!", 23.4]
+  ]},
+  {"id": "umbrella", "dur": 34, "lines": [
+   ["ellie", "I'll be the umbrella!", 0.8],
+   ["pip", "Ellie, you're a hero!", 5.0],
+   ["mango", "Uh oh. Big wind!", 10.4],
+   ["ellie", "Whoa! Whoa! WHOA!", 13.6],
+   ["zip", "Ellie's flying!", 17.4],
+   ["ellie", "I'm not flying. I'm... hovering.", 20.4],
+   ["turtel", "New plan. Bring the nests down!", 26.0],
+   ["pip", "Carefully! Carefully!", 30.0]
+  ]},
+  {"id": "flood", "dur": 32, "lines": [
+   ["mango", "The river is rising!", 0.8],
+   ["pip", "NO! The eggs are floating away!", 5.6],
+   ["zip", "I'll grab them! I'm fast!", 9.8],
+   ["zip", "Fast on land. Not in water!", 14.6],
+   ["turtel", "I'll swim!", 18.6],
+   ["ellie", "Turtel... what are those eyes?", 22.0],
+   ["mango", "CROCODILE!!", 27.2]
+  ]},
+  {"id": "coco", "dur": 30, "lines": [
+   ["coco", "Um... hi. Is this... yours?", 1.6],
+   ["pip", "My eggs!", 6.6],
+   ["coco", "I didn't eat them. Promise.", 9.0],
+   ["zip", "You have a LOT of teeth.", 13.4],
+   ["coco", "I know. Sorry about the teeth.", 16.8],
+   ["ellie", "He's... polite?", 21.4],
+   ["turtel", "Thank you, friend!", 24.6]
+  ]},
+  {"id": "low", "dur": 28, "lines": [
+   ["coco", "Everyone always runs away from me.", 1.0],
+   ["coco", "I'll go now.", 6.2],
+   ["pip", "Wait! The big tree is falling!", 10.6],
+   ["turtel", "There are six more nests up there.", 15.0],
+   ["zip", "And the river is between us!", 19.4],
+   ["mango", "We'll never carry them all in time.", 23.2]
+  ]},
+  {"id": "plan", "dur": 30, "lines": [
+   ["pip", "COCO! Come back!", 0.6],
+   ["coco", "Me?", 3.8],
+   ["pip", "You carried my eggs so gently.", 6.0],
+   ["coco", "Crocodile moms carry their babies in their mouths. Very gently.", 10.0],
+   ["turtel", "Then you're the one who can do this.", 16.8],
+   ["coco", "I'll try!", 21.0],
+   ["zip", "Let's GO, team!", 24.0]
+  ]},
+  {"id": "rescue", "dur": 40, "lines": [
+   ["mango", "Nest one!", 1.0],
+   ["ellie", "Got it! To Coco!", 4.0],
+   ["coco", "Mm-hmm!", 7.4],
+   ["zip", "Nest two, three, four!", 11.6],
+   ["pip", "Left, Coco! Now right!", 16.0],
+   ["turtel", "Last nest! Hurry!", 22.0],
+   ["mango", "Jump, nest! I mean... catch!", 25.6],
+   ["coco", "Got it!", 30.4],
+   ["ellie", "Everyone is safe!", 34.4]
+  ]},
+  {"id": "payoff", "dur": 34, "lines": [
+   ["pip", "The storm is over! And every egg is safe!", 1.0],
+   ["zip", "Coco, you're a hero!", 5.8],
+   ["coco", "Really? Me?", 9.0],
+   ["ellie", "Will you be our friend?", 12.4],
+   ["coco", "I'd love that!", 16.0],
+   ["mango", "We'll get used to the smile.", 20.6],
+   ["turtel", "Welcome to the crew, Coco.", 25.0],
+   ["pip", "They're hatching!", 29.8]
+  ]},
+  {"id": "button", "dur": 14.8, "lines": [
+   ["snooze", "Morning... did it... rain?", 1.0],
+   ["zip", "You slept through the WHOLE storm!", 7.0],
+   ["snooze", "Nice... night.", 11.0]
+  ]},
+  {"id": "end", "dur": 15, "lines": []}
+ ]
+}

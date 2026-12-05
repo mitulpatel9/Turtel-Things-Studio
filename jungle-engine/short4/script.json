@@ -1,0 +1,25 @@
+{
+  "title": "POV: Turtel Is the Glue of the Friend Group",
+  "duration": 28.5,
+  "voices": {
+    "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+    "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+    "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+    "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}]
+  },
+  "lines": [
+    ["zip", "It's MINE!", 3.6],
+    ["mango", "I saw it first!", 4.5],
+    ["turtel", "Half each.", 6.0],
+    ["pip", "Nobody ever listens to meee!", 7.5],
+    ["turtel", "Here. Your stage.", 9.6],
+    ["pip", "La la LAAA!", 11.4],
+    ["turtel", "Group photo!", 15.2],
+    ["turtel", "Be right back.", 19.4],
+    ["pip", "AAAAAH!", 21.6],
+    ["turtel", "What happened?", 24.5],
+    ["zip", "Nothing!", 25.9],
+    ["mango", "Nothing!", 26.05],
+    ["pip", "Nothing!", 26.2]
+  ]
+}

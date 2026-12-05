@@ -1,0 +1,22 @@
+{
+ "title": "Snooze's Gold-Medal Event (Short)",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}],
+  "jaya": ["en-US-AriaNeural", {"rate": "+4%", "pitch": "-2Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["pip", "Snooze's gold medal event. Swimming!", 0.4],
+   ["zip", "Snooze? He's asleep!", 4.0],
+   ["pip", "He fell in!", 7.0],
+   ["jaya", "Whoa! Look at him go!", 11.8],
+   ["pip", "Sloths swim about three times faster than they move on land!", 15.8],
+   ["zip", "He's beating Jaya!", 22.6],
+   ["turtel", "Gold for Snooze!", 26.8],
+   ["snooze", "Huh... did I... miss... something?", 29.6]
+  ]}
+ ]
+}

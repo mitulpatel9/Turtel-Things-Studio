@@ -1,0 +1,67 @@
+{
+  "dur": 300,
+  "shortDur": 34,
+  "mainLines": [
+    {"who": "ellie", "s": 2.5, "text": "MY SNACKS! The entire jungle picnic basket is completely empty!"},
+    {"who": "zip", "s": 8.5, "text": "SOUND THE ALARM! We have a code red snack emergency!"},
+    {"who": "turtel", "s": 13.5, "text": "Remain calm, everyone. Detective Turtel is on the case."},
+    {"who": "mango", "s": 18.5, "text": "Yes, absolutely remain calm! Whoever took them is probably very far away by now!"},
+    {"who": "turtel", "s": 24.5, "text": "Mango... why are you sweating, and why is there orange powder on your whiskers?"},
+    {"who": "mango", "s": 30.0, "text": "This is facial moisturizer! It revitalizes my tropical glow!"},
+
+    {"who": "turtel", "s": 38.0, "text": "Let us examine the primary suspect: Mango the Monkey."},
+    {"who": "mango", "s": 43.5, "text": "Suspect?! Me?! I am an innocent fruit enthusiast!"},
+    {"who": "zip", "s": 49.0, "text": "Aha! Look at his paws! Sticky with fresh mango nectar!"},
+    {"who": "mango", "s": 54.5, "text": "Why would I deceive you, Zip? We are like brothers!"},
+    {"who": "zip", "s": 59.0, "text": "Brothers who don't steal my crunchy sunflower seeds!"},
+    {"who": "turtel", "s": 64.0, "text": "Mango, where were you between the hours of midnight and sunrise?"},
+    {"who": "mango", "s": 69.5, "text": "I was performing advanced spiritual meditation on the highest canopy."},
+    {"who": "pip", "s": 74.5, "text": "LIES! Objections! Slander! I have eyewitness testimony!"},
+
+    {"who": "pip", "s": 84.0, "text": "At precisely two fifteen AM, I observed a shadowy primate tip-toeing toward the pantry!"},
+    {"who": "mango", "s": 91.5, "text": "It was a windy night! You saw a swaying palm branch!"},
+    {"who": "pip", "s": 97.0, "text": "Since when do palm branches open airtight tupperware containers?!"},
+    {"who": "ellie", "s": 103.0, "text": "My famous berry muffins had triple-locked security lids!"},
+    {"who": "turtel", "s": 108.5, "text": "Exhibit A: A trail of crumbs leading in a suspicious circular pattern."},
+    {"who": "zip", "s": 115.0, "text": "The footprints match a size four opposable monkey thumb!"},
+    {"who": "mango", "s": 120.5, "text": "Many jungle creatures have hands! Have you interrogated the raccoons?!"},
+
+    {"who": "leo", "s": 130.0, "text": "Step aside, amateurs. The King's personal jerky reserves were also raided."},
+    {"who": "zip", "s": 137.0, "text": "Even the King's meat was taken?! This criminal has no fear!"},
+    {"who": "leo", "s": 142.5, "text": "I demand justice! Or at least a replacement platter of smoked salmon!"},
+    {"who": "turtel", "s": 149.0, "text": "Wait. Monkeys are herbivores. Mango would never eat smoked salmon."},
+    {"who": "mango", "s": 155.0, "text": "SEE! The brilliant detective proves my innocence! Release me from custody!"},
+    {"who": "pip", "s": 161.5, "text": "Not so fast! What about the fifty missing watermelons?!"},
+    {"who": "mango", "s": 167.0, "text": "How could I carry fifty watermelons?! My arms are literally noodles!"},
+
+    {"who": "turtel", "s": 178.0, "text": "The math does not add up. A single monkey cannot transport forty kilograms of fruit."},
+    {"who": "mango", "s": 185.0, "text": "LOOK! A LEOPARD IN THE BUSHES!"},
+    {"who": "zip", "s": 189.5, "text": "WHERE?! RUN FOR YOUR LIVES!"},
+    {"who": "turtel", "s": 194.5, "text": "Zip, stop running in circles. There is no leopard."},
+    {"who": "mango", "s": 200.0, "text": "Ouch! My tactical escape route has been blocked by Ellie's leg!"},
+    {"who": "turtel", "s": 206.0, "text": "Did you know that monkeys use tactical deception alarm calls to distract others and steal food?"},
+    {"who": "ellie", "s": 213.5, "text": "Mango, were you weaponizing science against us?!"},
+    {"who": "mango", "s": 218.5, "text": "Okay fine! I took ONE banana! Just one single potassium snack!"},
+
+    {"who": "zip", "s": 228.0, "text": "If you only took one banana... then WHO TOOK THE REST OF THE PICNIC?!"},
+    {"who": "turtel", "s": 234.5, "text": "Listen... does anyone hear that rhythmic rumbling behind the willow tree?"},
+    {"who": "pip", "s": 241.0, "text": "It sounds like a snoring lawnmower!"},
+    {"who": "ellie", "s": 245.5, "text": "Wait... look inside the big rolling watermelon wagon!"},
+    {"who": "turtel", "s": 251.0, "text": "Behold the true mastermind: Snooze the Sloth!"},
+    {"who": "snooze", "s": 257.0, "text": "Mmff... the melon makes a very comfy mattress..."},
+    {"who": "zip", "s": 265.5, "text": "HE DIDN'T EAT THEM! HE WAS USING THE PICNIC AS BEDDING!"},
+
+    {"who": "ellie", "s": 272.0, "text": "Oh, thank goodness! All fifty watermelons are completely safe!"},
+    {"who": "mango", "s": 278.0, "text": "I told you I was innocent! Except for the banana, which was delicious."},
+    {"who": "turtel", "s": 283.5, "text": "Case closed by Detective Turtel. Now let us eat together!"},
+    {"who": "zip", "s": 288.5, "text": "PICNIC TIME! Dibs on the biggest melon slice!"},
+    {"who": "snooze", "s": 293.5, "text": "Save me a pillow..."}
+  ],
+  "shortLines": [
+    {"who": "turtel", "s": 2.0, "text": "Mango... you are literally chewing right now."},
+    {"who": "mango", "s": 6.8, "text": "This is spiritual chewing! Why would I deceive you?!"},
+    {"who": "zip", "s": 13.5, "text": "Bro, there is a whole banana sticking out of your elbow fur!"},
+    {"who": "mango", "s": 19.5, "text": "That is an emotional support banana! It keeps me grounded!"},
+    {"who": "turtel", "s": 26.5, "text": "Guilty. Sentence: you share with everyone."}
+  ]
+}

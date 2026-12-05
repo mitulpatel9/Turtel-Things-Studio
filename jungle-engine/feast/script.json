@@ -1,0 +1,158 @@
+{
+  "title": "Mango Ate the Whole Jungle Feast",
+  "voices": {
+    "turtel": [
+      "en-US-AndrewNeural",
+      {
+        "rate": "-4%",
+        "pitch": "-2Hz"
+      }
+    ],
+    "zip": [
+      "en-US-AnaNeural",
+      {
+        "rate": "+18%",
+        "pitch": "+6Hz"
+      }
+    ],
+    "mango": [
+      "en-US-GuyNeural",
+      {
+        "rate": "+10%",
+        "pitch": "+14Hz"
+      }
+    ],
+    "pip": [
+      "en-GB-MaisieNeural",
+      {
+        "rate": "+22%",
+        "pitch": "+12Hz"
+      }
+    ],
+    "ellie": [
+      "en-US-JennyNeural",
+      {
+        "rate": "-10%",
+        "pitch": "-8Hz"
+      }
+    ],
+    "snooze": [
+      "en-US-GuyNeural",
+      {
+        "rate": "-42%",
+        "pitch": "-14Hz"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "kitchen",
+      "dur": 20,
+      "lines": [
+        ["turtel", "Seventy-two hours of nonstop cooking! Our Grand Harvest Feast is ready!", 1.5],
+        ["ellie", "My forty-eight-hour berry pie is absolute perfection!", 8.5],
+        ["zip", "And I sliced three thousand carrots in five seconds!", 14.0]
+      ]
+    },
+    {
+      "id": "banquet_intro",
+      "dur": 25,
+      "lines": [
+        ["turtel", "Behold, the golden banquet table! Everything under leaf covers!", 1.5],
+        ["zip", "The smell is incredible! I'm going to eat the table legs!", 8.0],
+        ["snooze", "I... walked... since... Tuesday... to... be... here...", 14.5]
+      ]
+    },
+    {
+      "id": "wash_break",
+      "dur": 15,
+      "lines": [
+        ["turtel", "Table manners first, everyone! Wash your paws in the river. We eat in sixty seconds!", 1.2],
+        ["zip", "Last one to the river is a rotten coconut!", 8.5]
+      ]
+    },
+    {
+      "id": "crime_scene",
+      "dur": 20,
+      "lines": [
+        ["turtel", "Clean paws, happy hearts! Time to eat!", 2.0],
+        ["turtel", "Wait... where... WHERE IS THE FEAST?!", 8.5],
+        ["zip", "THE PIE IS EXTINCT! WHO ATE THE TABLE?!", 14.0]
+      ]
+    },
+    {
+      "id": "investigation",
+      "dur": 25,
+      "lines": [
+        ["ellie", "Look at the ground! A trail of banana peels and whipped cream!", 1.5],
+        ["turtel", "It leads directly under the banquet log...", 9.0],
+        ["snooze", "I... hear... a... suspiciously... loud... snore...", 15.5]
+      ]
+    },
+    {
+      "id": "unmask_mango",
+      "dur": 35,
+      "lines": [
+        ["turtel", "Mango! You ate forty pounds of harvest food?!", 2.0],
+        ["mango", "Technically, I was taste-testing. Making sure nobody got poisoned. You're welcome!", 8.5],
+        ["zip", "Taste-testing?! You're round as a basketball! You can't even stand up!", 18.5],
+        ["mango", "I have heavy bones. And delicious bones.", 27.5]
+      ]
+    },
+    {
+      "id": "zip_forage",
+      "dur": 30,
+      "lines": [
+        ["zip", "Don't panic! I will speed-forage a replacement feast at eighty miles an hour!", 1.5],
+        ["zip", "Dinner is served! Fresh from the deep jungle!", 14.0],
+        ["turtel", "Zip, you brought three pinecones, an old boot, and a live cactus.", 20.0]
+      ]
+    },
+    {
+      "id": "snooze_berry",
+      "dur": 35,
+      "lines": [
+        ["snooze", "Fret... not... In... 2024... I... hid... one... royal... golden... fig...", 1.5],
+        ["snooze", "Behold... my... treasure...", 17.5],
+        ["turtel", "Mango's tail just yoinked it straight into his mouth!", 24.0],
+        ["snooze", "...I... shall... resume... napping.", 29.5]
+      ]
+    },
+    {
+      "id": "ellie_tree",
+      "dur": 35,
+      "lines": [
+        ["ellie", "Step aside, amateurs. At the top of the canopy hangs the King Melon!", 1.5],
+        ["ellie", "Hold your plates! Tree shake in three, two, one!", 11.0],
+        ["zip", "LOOK OUT BELOW! IT'S FALLING RIGHT AT US!", 21.5],
+        ["mango", "My food insulation is about to be tested!", 28.0]
+      ]
+    },
+    {
+      "id": "melon_bounce",
+      "dur": 25,
+      "lines": [
+        ["turtel", "It hit Mango's stomach! It's bouncing like a trampoline!", 3.0],
+        ["zip", "It's exploding into golden fireworks in the sky!", 10.5],
+        ["ellie", "Look! Every single plate is catching fresh slices!", 17.0]
+      ]
+    },
+    {
+      "id": "feast_celebrate",
+      "dur": 25,
+      "lines": [
+        ["turtel", "A true feast isn't about forty fancy pies. It's about having all of you together.", 2.0],
+        ["zip", "Happy Harvest Feast, everyone!", 12.0],
+        ["ellie", "Happy Harvest Feast!", 16.5]
+      ]
+    },
+    {
+      "id": "outro_button",
+      "dur": 10,
+      "lines": [
+        ["turtel", "Now, for my one personal golden slice...", 1.0],
+        ["mango", "Still inspecting!", 5.5]
+      ]
+    }
+  ]
+}

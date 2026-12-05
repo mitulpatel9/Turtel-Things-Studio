@@ -1,0 +1,411 @@
+{
+  "title": "New Friend: Fifi the Flamingo",
+  "shortTitle": "The Jungle's Worst Hide-and-Seek Player",
+  "characters": {
+    "turtel": "en-US-AndrewNeural",
+    "zip": "en-US-GuyNeural",
+    "mango": "en-US-ChristopherNeural",
+    "ellie": "en-US-JennyNeural",
+    "snooze": "en-US-EricNeural",
+    "fifi": "en-GB-SoniaNeural"
+  },
+  "main": [
+    {
+      "who": "zip",
+      "text": "Jungle creatures! The Annual Hide-and-Seek Championship starts NOW!",
+      "s": 0.5
+    },
+    {
+      "who": "mango",
+      "text": "Hehe! Good luck finding me, Zip! I am INVISIBLE!",
+      "s": 4.831
+    },
+    {
+      "who": "turtel",
+      "text": "Remember, friends. Fair play, and slow and steady wins the game.",
+      "s": 9.798
+    },
+    {
+      "who": "fifi",
+      "text": "Pardon me, darlings! Did someone say elite hide-and-seek?!",
+      "s": 15.017
+    },
+    {
+      "who": "zip",
+      "text": "WHOA! My eyes! What is THAT?! A giant glowing pink traffic cone?!",
+      "s": 19.412
+    },
+    {
+      "who": "fifi",
+      "text": "I am Fifi! A flamingo of supreme grace and elegance!",
+      "s": 25.592
+    },
+    {
+      "who": "mango",
+      "text": "Wait, why are you on ONE leg?! Did the other fall off?!",
+      "s": 29.969
+    },
+    {
+      "who": "fifi",
+      "text": "Standing on one leg saves precious body heat, darling!",
+      "s": 33.897
+    },
+    {
+      "who": "ellie",
+      "text": "She is so pretty! Welcome to our jungle, Fifi!",
+      "s": 37.849
+    },
+    {
+      "who": "fifi",
+      "text": "Thank you, darling! Now, permit me to dominate your contest!",
+      "s": 42.418
+    },
+    {
+      "who": "zip",
+      "text": "Ten seconds to hide! Ten! Nine! Eight! SCATTER!",
+      "s": 47.257
+    },
+    {
+      "who": "mango",
+      "text": "I'm heading for the secret banana canopy! Nobody look!",
+      "s": 53.84
+    },
+    {
+      "who": "fifi",
+      "text": "Concealment mode ACTIVATED! Where is a spotless hiding spot?!",
+      "s": 57.843
+    },
+    {
+      "who": "zip",
+      "text": "Three! Two! One! READY OR NOT, HERE I COME!",
+      "s": 62.541
+    },
+    {
+      "who": "zip",
+      "text": "Okay, who will be the easiest target today...",
+      "s": 68.148
+    },
+    {
+      "who": "zip",
+      "text": "Wait a second. What is that giant pink tower behind that twig?!",
+      "s": 70.692
+    },
+    {
+      "who": "fifi",
+      "text": "Shh! Do not look this way! I am blending in with nature!",
+      "s": 74.853
+    },
+    {
+      "who": "zip",
+      "text": "FIFI! You're behind skinny bamboo! You are FIVE TIMES wider than it!",
+      "s": 79.157
+    },
+    {
+      "who": "fifi",
+      "text": "Nonsense! This is avant-garde artistic camouflage!",
+      "s": 84.583
+    },
+    {
+      "who": "zip",
+      "text": "You are literally GLOWING pink! FOUND YOU! That's one!",
+      "s": 88.628
+    },
+    {
+      "who": "fifi",
+      "text": "Outrageous! The lighting here is terribly unflattering! Rematch!",
+      "s": 93.369
+    },
+    {
+      "who": "turtel",
+      "text": "Round two, everyone! Go find better hiding spots!",
+      "s": 98.525
+    },
+    {
+      "who": "mango",
+      "text": "Zip will NEVER find me this time! I am the king of leaves!",
+      "s": 102.352
+    },
+    {
+      "who": "fifi",
+      "text": "Aha! In the pink orchid bed, I shall vanish completely!",
+      "s": 106.721
+    },
+    {
+      "who": "zip",
+      "text": "Searching bushes... searching rocks... wait, where is Ellie?!",
+      "s": 110.894
+    },
+    {
+      "who": "ellie",
+      "text": "I am a boulder! Just a friendly, breathing, five-ton boulder!",
+      "s": 114.051
+    },
+    {
+      "who": "zip",
+      "text": "Boulders don't wear hats, Ellie! FOUND YOU! Now where is Fifi...",
+      "s": 119.485
+    },
+    {
+      "who": "zip",
+      "text": "Wait... why does that flower bed have a periscope FOUR FEET in the air?!",
+      "s": 124.802
+    },
+    {
+      "who": "fifi",
+      "text": "I am an exotic, oversized tropical bloom! Bloom-bloom! Ignore me!",
+      "s": 128.295
+    },
+    {
+      "who": "zip",
+      "text": "FIFI! Your neck is longer than Turtel's house! FOUND YOU AGAIN!",
+      "s": 133.701
+    },
+    {
+      "who": "fifi",
+      "text": "Absurd! Nature has conspired against my tactical brilliance!",
+      "s": 138.971
+    },
+    {
+      "who": "mango",
+      "text": "Hahaha! Even Snooze is hiding better than you, Fifi!",
+      "s": 143.591
+    },
+    {
+      "who": "zip",
+      "text": "Mango! Your tail is hanging out of that palm tree! FOUND YOU TOO!",
+      "s": 147.736
+    },
+    {
+      "who": "mango",
+      "text": "What?! My tail betrayed me?! Not my fault! The tree was small!",
+      "s": 152.989
+    },
+    {
+      "who": "fifi",
+      "text": "One more round! I demand a third chance! The ultimate disguise!",
+      "s": 159.192
+    },
+    {
+      "who": "turtel",
+      "text": "Alright, friends. Round three! Give it your best shot!",
+      "s": 164.244
+    },
+    {
+      "who": "fifi",
+      "text": "Water! Flamingos belong in water! I shall pose as a sculpture!",
+      "s": 168.373
+    },
+    {
+      "who": "zip",
+      "text": "Five, four, three, two, one! SEEKING TIME!",
+      "s": 173.556
+    },
+    {
+      "who": "zip",
+      "text": "Hmm... river looks quiet. Just lily pads... and...",
+      "s": 177.895
+    },
+    {
+      "who": "zip",
+      "text": "A neon pink bird on one foot, making ripples everywhere!",
+      "s": 182.645
+    },
+    {
+      "who": "fifi",
+      "text": "Behold, the silent marble fountain of Lake Serenity!",
+      "s": 185.907
+    },
+    {
+      "who": "zip",
+      "text": "Marble fountains don't blink, Fifi! That's three out of three!",
+      "s": 189.793
+    },
+    {
+      "who": "fifi",
+      "text": "Oh, the sheer DRAMA! I am cursed with too much magnificence!",
+      "s": 193.98
+    },
+    {
+      "who": "mango",
+      "text": "You are the worst hide-and-seek player in the world, Fifi!",
+      "s": 198.682
+    },
+    {
+      "who": "fifi",
+      "text": "Why must I be so radiantly, unmistakably PINK?! It is a tactical disaster!",
+      "s": 202.076
+    },
+    {
+      "who": "ellie",
+      "text": "Don't be sad, Fifi! Your pink feathers are the prettiest in the jungle!",
+      "s": 207.912
+    },
+    {
+      "who": "fifi",
+      "text": "Beauty is a burden when everyone spots you from five miles away!",
+      "s": 213.525
+    },
+    {
+      "who": "turtel",
+      "text": "Do you know WHY you are pink, Fifi?",
+      "s": 217.622
+    },
+    {
+      "who": "fifi",
+      "text": "Because the universe recognized my flair for fashion?",
+      "s": 219.896
+    },
+    {
+      "who": "turtel",
+      "text": "Flamingos are born gray! Your food makes you pink!",
+      "s": 223.409
+    },
+    {
+      "who": "mango",
+      "text": "Wait, WHAT?! Food makes you turn pink?!",
+      "s": 226.865
+    },
+    {
+      "who": "turtel",
+      "text": "Yes! The algae and tiny shrimp you eat contain natural red pigments!",
+      "s": 230.269
+    },
+    {
+      "who": "mango",
+      "text": "If I eat green apples, will I turn green?!",
+      "s": 235.388
+    },
+    {
+      "who": "zip",
+      "text": "You'll just get a stomachache, Mango!",
+      "s": 238.041
+    },
+    {
+      "who": "turtel",
+      "text": "Fifi, your long legs and tall neck are not a weakness. They are your SUPERPOWER!",
+      "s": 240.298
+    },
+    {
+      "who": "fifi",
+      "text": "A superpower?! My darling Turtel, elaborate immediately!",
+      "s": 245.405
+    },
+    {
+      "who": "turtel",
+      "text": "With that tall neck and sharp eyes, you are the PERFECT SEEKER!",
+      "s": 250.004
+    },
+    {
+      "who": "fifi",
+      "text": "The Seeker?! The hunter of hidden friends?! That sounds... regal!",
+      "s": 253.597
+    },
+    {
+      "who": "zip",
+      "text": "A challenge?! Okay, Fifi! We will hide, and YOU count to twenty!",
+      "s": 258.68
+    },
+    {
+      "who": "fifi",
+      "text": "Closing my glamorous eyes! ONE! TWO! THREE!",
+      "s": 264.147
+    },
+    {
+      "who": "mango",
+      "text": "Quick! Into the darkest bush! She'll never spot us!",
+      "s": 268.55
+    },
+    {
+      "who": "fifi",
+      "text": "NINETEEN... TWENTY! Queen Fifi is looking!",
+      "s": 273.473
+    },
+    {
+      "who": "fifi",
+      "text": "Periscope neck EXTEND! Let us survey the landscape!",
+      "s": 277.473
+    },
+    {
+      "who": "fifi",
+      "text": "Spotted! Zip's bunny ears poking out of the hollow log!",
+      "s": 281.628
+    },
+    {
+      "who": "zip",
+      "text": "WHAT?! How did you see that through five bushes?!",
+      "s": 285.819
+    },
+    {
+      "who": "fifi",
+      "text": "And Mango! Hanging upside down behind the tree eating a snack!",
+      "s": 289.129
+    },
+    {
+      "who": "mango",
+      "text": "HEY! I was in the middle of a mango! Not fair!",
+      "s": 293.512
+    },
+    {
+      "who": "fifi",
+      "text": "And Snooze has been sleeping inside that hollow stump all along!",
+      "s": 298.026
+    },
+    {
+      "who": "snooze",
+      "text": "Mmm... is it breakfast already? Five more minutes...",
+      "s": 302.12
+    },
+    {
+      "who": "turtel",
+      "text": "See, Fifi? When you stand tall and proud, everyone finds their place.",
+      "s": 310.052
+    }
+  ],
+  "short": [
+    {
+      "who": "zip",
+      "text": "Fifi says she's the GREATEST hide-and-seek player ever!",
+      "s": 0.5
+    },
+    {
+      "who": "fifi",
+      "text": "Indeed! My concealment tactics are flawless!",
+      "s": 3.8
+    },
+    {
+      "who": "zip",
+      "text": "Ten seconds to hide! GO!",
+      "s": 7.364
+    },
+    {
+      "who": "fifi",
+      "text": "Watch and learn! I shall become one with this single leaf!",
+      "s": 10.103
+    },
+    {
+      "who": "zip",
+      "text": "Three, two, one... ready or not...",
+      "s": 14.06
+    },
+    {
+      "who": "zip",
+      "text": "FIFI! You're a SIX-FOOT NEON PINK FLAMINGO behind ONE dandelion!",
+      "s": 16.607
+    },
+    {
+      "who": "fifi",
+      "text": "Shh! If you pretend you do not see me, my camouflage works!",
+      "s": 21.242
+    },
+    {
+      "who": "mango",
+      "text": "Fifi, you are glowing! We can see you from space!",
+      "s": 25.578
+    },
+    {
+      "who": "turtel",
+      "text": "Standing out is great, Fifi. You bring color to our jungle!",
+      "s": 29.671
+    }
+  ]
+}

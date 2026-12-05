@@ -1,0 +1,372 @@
+[
+ {
+  "id": "1",
+  "who": "mango",
+  "text": "I'm the best climber in the jungle!"
+ },
+ {
+  "id": "2",
+  "who": "pip",
+  "text": "ACTUALLY..."
+ },
+ {
+  "id": "3",
+  "who": "zip",
+  "text": "Oh no."
+ },
+ {
+  "id": "4",
+  "who": "pip",
+  "text": "Actually, Snooze climbs every single day."
+ },
+ {
+  "id": "5",
+  "who": "mango",
+  "text": "Snooze climbs ONE tree."
+ },
+ {
+  "id": "6",
+  "who": "turtel",
+  "text": "Look, Pip. A new word in my book."
+ },
+ {
+  "id": "7",
+  "who": "turtel",
+  "text": "Actually. It means... in truth."
+ },
+ {
+  "id": "8",
+  "who": "pip",
+  "text": "Actually. Actually! ACTUALLY!"
+ },
+ {
+  "id": "9",
+  "who": "turtel",
+  "text": "Use it wisely."
+ },
+ {
+  "id": "10",
+  "who": "pip",
+  "text": "Actually, I will use it a LOT."
+ },
+ {
+  "id": "11",
+  "who": "ellie",
+  "text": "Oh dear."
+ },
+ {
+  "id": "12",
+  "who": "zip",
+  "text": "Why does that sound like a threat?"
+ },
+ {
+  "id": "13",
+  "who": "pip",
+  "text": "Actually, it IS a threat."
+ },
+ {
+  "id": "14",
+  "who": "zip",
+  "text": "Mmm, carrots! Good for my teeth!"
+ },
+ {
+  "id": "15",
+  "who": "pip",
+  "text": "Actually, rabbit teeth never stop growing!"
+ },
+ {
+  "id": "16",
+  "who": "zip",
+  "text": "Wait, what? Forever?!"
+ },
+ {
+  "id": "17",
+  "who": "pip",
+  "text": "That's why you chew so much."
+ },
+ {
+  "id": "18",
+  "who": "zip",
+  "text": "I'm going to need more carrots."
+ },
+ {
+  "id": "19",
+  "who": "turtel",
+  "text": "Pip, that's a great fact."
+ },
+ {
+  "id": "20",
+  "who": "pip",
+  "text": "Actually, Turtel, you can't take off your shell."
+ },
+ {
+  "id": "21",
+  "who": "turtel",
+  "text": "I know. It's part of my skeleton."
+ },
+ {
+  "id": "22",
+  "who": "pip",
+  "text": "Actually... that is correct."
+ },
+ {
+  "id": "23",
+  "who": "ellie",
+  "text": "Shh. Snooze is coming down the tree."
+ },
+ {
+  "id": "24",
+  "who": "mango",
+  "text": "He never comes down!"
+ },
+ {
+  "id": "25",
+  "who": "pip",
+  "text": "Actually, sloths come down about once a week. To poop."
+ },
+ {
+  "id": "26",
+  "who": "snooze",
+  "text": "Pip... that's... private."
+ },
+ {
+  "id": "27",
+  "who": "zip",
+  "text": "Ha! Once a week!"
+ },
+ {
+  "id": "28",
+  "who": "snooze",
+  "text": "I'm... going back... up."
+ },
+ {
+  "id": "29",
+  "who": "zip",
+  "text": "Let's play tag! Pip is it!"
+ },
+ {
+  "id": "30",
+  "who": "pip",
+  "text": "Actually, I'm not it. Nobody touched me."
+ },
+ {
+  "id": "31",
+  "who": "zip",
+  "text": "I touched you!"
+ },
+ {
+  "id": "32",
+  "who": "pip",
+  "text": "Actually, that was a feather."
+ },
+ {
+  "id": "33",
+  "who": "mango",
+  "text": "Okay! Hide and seek!"
+ },
+ {
+  "id": "34",
+  "who": "pip",
+  "text": "Actually, I can see all of you."
+ },
+ {
+  "id": "35",
+  "who": "ellie",
+  "text": "I'm a bush."
+ },
+ {
+  "id": "36",
+  "who": "pip",
+  "text": "Actually, you're an elephant."
+ },
+ {
+  "id": "37",
+  "who": "ellie",
+  "text": "Actually... yes."
+ },
+ {
+  "id": "38",
+  "who": "mango",
+  "text": "Actually, I'm hungry."
+ },
+ {
+  "id": "39",
+  "who": "zip",
+  "text": "Actually, me too!"
+ },
+ {
+  "id": "40",
+  "who": "ellie",
+  "text": "Actually, it's a nice day."
+ },
+ {
+  "id": "41",
+  "who": "turtel",
+  "text": "Actually, it is."
+ },
+ {
+  "id": "42",
+  "who": "pip",
+  "text": "Hey! That's MY word!"
+ },
+ {
+  "id": "43",
+  "who": "mango",
+  "text": "Actually, it's everyone's word."
+ },
+ {
+  "id": "44",
+  "who": "zip",
+  "text": "Actually, actually, actually!"
+ },
+ {
+  "id": "45",
+  "who": "pip",
+  "text": "Stop it! It's so annoying!"
+ },
+ {
+  "id": "46",
+  "who": "turtel",
+  "text": "Actually, yes. It is."
+ },
+ {
+  "id": "47",
+  "who": "pip",
+  "text": "Oh. Is that how I sounded?"
+ },
+ {
+  "id": "48",
+  "who": "pip",
+  "text": "All day long?"
+ },
+ {
+  "id": "49",
+  "who": "ellie",
+  "text": "Only a little bit."
+ },
+ {
+  "id": "50",
+  "who": "zip",
+  "text": "A LOT a bit."
+ },
+ {
+  "id": "51",
+  "who": "pip",
+  "text": "I just wanted to share cool things."
+ },
+ {
+  "id": "52",
+  "who": "mango",
+  "text": "Facts are cool, Pip."
+ },
+ {
+  "id": "53",
+  "who": "turtel",
+  "text": "Facts are great. But not when nobody asked."
+ },
+ {
+  "id": "54",
+  "who": "turtel",
+  "text": "What if you had a special time for them?"
+ },
+ {
+  "id": "55",
+  "who": "pip",
+  "text": "Like a... show?"
+ },
+ {
+  "id": "56",
+  "who": "zip",
+  "text": "PIP'S FACT SHOW!"
+ },
+ {
+  "id": "57",
+  "who": "ellie",
+  "text": "I'd watch that."
+ },
+ {
+  "id": "58",
+  "who": "mango",
+  "text": "Will there be snacks?"
+ },
+ {
+  "id": "59",
+  "who": "pip",
+  "text": "Actually, yes!"
+ },
+ {
+  "id": "60",
+  "who": "pip",
+  "text": "Oops. I mean... yes!"
+ },
+ {
+  "id": "61",
+  "who": "turtel",
+  "text": "That one was okay."
+ },
+ {
+  "id": "62",
+  "who": "pip",
+  "text": "Welcome to Pip's Fact Show!"
+ },
+ {
+  "id": "63",
+  "who": "pip",
+  "text": "Fact one: rabbit teeth never stop growing!"
+ },
+ {
+  "id": "64",
+  "who": "zip",
+  "text": "That's me! I'm famous!"
+ },
+ {
+  "id": "65",
+  "who": "pip",
+  "text": "Fact two: a turtle's shell is part of its skeleton!"
+ },
+ {
+  "id": "66",
+  "who": "turtel",
+  "text": "Also me!"
+ },
+ {
+  "id": "67",
+  "who": "snooze",
+  "text": "Do... not... say... fact three."
+ },
+ {
+  "id": "68",
+  "who": "pip",
+  "text": "Okay, Snooze. No fact three."
+ },
+ {
+  "id": "69",
+  "who": "ellie",
+  "text": "Best show ever!"
+ },
+ {
+  "id": "70",
+  "who": "pip",
+  "text": "Turtel, what's this new word?"
+ },
+ {
+  "id": "71",
+  "who": "turtel",
+  "text": "Technically."
+ },
+ {
+  "id": "72",
+  "who": "zip",
+  "text": "NO!"
+ },
+ {
+  "id": "73",
+  "who": "mango",
+  "text": "NOT AGAIN!"
+ },
+ {
+  "id": "74",
+  "who": "pip",
+  "text": "Technically..."
+ }
+]

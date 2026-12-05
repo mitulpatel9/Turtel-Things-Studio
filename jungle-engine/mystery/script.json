@@ -1,0 +1,102 @@
+{
+ "title": "Who Ate the Last Mango?",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}],
+  "coco": ["en-US-EricNeural", {"rate": "-8%", "pitch": "-6Hz"}],
+  "jaya": ["en-US-AriaNeural", {"rate": "+4%", "pitch": "-2Hz"}],
+  "leo": ["en-US-ChristopherNeural", {"rate": "-4%", "pitch": "-2Hz"}]
+ },
+ "scenes": [
+  {"id": "cold", "dur": 10, "lines": [
+   ["mango", "My GOLDEN MANGO! It's GONE!", 0.6],
+   ["pip", "The last mango in the jungle?!", 4.0],
+   ["turtel", "This is a job for... a detective.", 6.6]
+  ]},
+  {"id": "intro", "dur": 2.2, "lines": []},
+  {"id": "setup", "dur": 30, "lines": [
+   ["turtel", "Detective Turtel, at your service.", 0.8],
+   ["mango", "I saved it all week. It was on this table.", 4.4],
+   ["mango", "Last night it was here. This morning, gone!", 9.0],
+   ["zip", "Who would do this?", 14.2],
+   ["turtel", "Everyone is a suspect.", 17.0],
+   ["ellie", "Even me?!", 20.6],
+   ["turtel", "Even you, Ellie.", 23.0],
+   ["ellie", "Oh, this is exciting.", 26.0]
+  ]},
+  {"id": "clues", "dur": 36, "lines": [
+   ["turtel", "Clue one. Big paw prints.", 1.0],
+   ["pip", "Big paws! Not a bird!", 5.0],
+   ["turtel", "Clue two. Sticky mango juice.", 9.0],
+   ["zip", "It goes all the way to the hill!", 13.0],
+   ["turtel", "Clue three. A golden hair.", 18.0],
+   ["mango", "Golden? Like... spots?", 22.0],
+   ["jaya", "Hey! Why is everyone looking at me?", 26.2],
+   ["turtel", "Let's ask some questions.", 31.4]
+  ]},
+  {"id": "suspects1", "dur": 36, "lines": [
+   ["turtel", "Zip. Where were you last night?", 0.8],
+   ["zip", "Running laps! Four hundred laps!", 4.8],
+   ["turtel", "Can anyone confirm that?", 9.0],
+   ["pip", "I counted. It was four hundred and two.", 12.0],
+   ["turtel", "Ellie. Your feet are big.", 17.0],
+   ["ellie", "My feet are round! No claws!", 21.0],
+   ["turtel", "True. Round feet. No claws.", 25.6],
+   ["mango", "So it wasn't Ellie either.", 30.0]
+  ]},
+  {"id": "suspects2", "dur": 36, "lines": [
+   ["turtel", "Coco. You have big teeth.", 0.8],
+   ["coco", "I was in the pond. All night. Hiding from bugs.", 4.6],
+   ["zip", "He's scared of bugs?", 10.4],
+   ["coco", "They tickle.", 13.6],
+   ["turtel", "Jaya. Golden fur. Spots. Big paws.", 17.0],
+   ["jaya", "I was fishing! And I don't even LIKE mangoes!", 22.0],
+   ["mango", "Who doesn't like mangoes?!", 28.0],
+   ["turtel", "Hmm. Everyone has an alibi.", 31.6]
+  ]},
+  {"id": "accuse", "dur": 28, "lines": [
+   ["mango", "Somebody is lying!", 1.0],
+   ["zip", "Maybe it was Pip!", 4.0],
+   ["pip", "Maybe it was YOU!", 6.4],
+   ["ellie", "Stop! We're friends!", 9.6],
+   ["mango", "I just wanted my mango.", 13.6],
+   ["snooze", "Ask... the... lion.", 18.4],
+   ["turtel", "Snooze? What lion?", 23.6]
+  ]},
+  {"id": "camera", "dur": 30, "lines": [
+   ["pip", "Wait! My phone! I left it filming last night!", 0.8],
+   ["turtel", "Let's watch the video.", 5.6],
+   ["zip", "It's dark. I can't see anything.", 9.0],
+   ["pip", "There! Something big is coming!", 13.4],
+   ["ellie", "It's walking with its eyes closed.", 18.0],
+   ["turtel", "That's LEO! He's sleepwalking!", 23.0]
+  ]},
+  {"id": "twist", "dur": 38, "lines": [
+   ["leo", "Mangoes... so... golden.", 1.0],
+   ["zip", "He's still asleep!", 6.0],
+   ["mango", "And there's mango on his mane!", 9.0],
+   ["leo", "Huh?! What? Why is my mane sticky?", 13.6],
+   ["turtel", "Leo, you ate the golden mango. In your sleep.", 18.4],
+   ["pip", "Lions can rest up to twenty hours a day!", 23.8],
+   ["leo", "I'm so sorry, Mango. I didn't know!", 29.0],
+   ["mango", "You were ASLEEP. It's okay.", 33.4]
+  ]},
+  {"id": "payoff", "dur": 24, "lines": [
+   ["leo", "Let me make it up to you. Follow me!", 0.8],
+   ["mango", "A whole TREE of golden mangoes?!", 6.0],
+   ["leo", "I guard it. When I'm awake.", 11.0],
+   ["mango", "Best. Day. EVER!", 16.0],
+   ["turtel", "Case closed.", 20.0]
+  ]},
+  {"id": "button", "dur": 14.8, "lines": [
+   ["turtel", "That night...", 0.8],
+   ["zip", "Mango! You're sleepwalking!", 5.0],
+   ["mango", "Case... closed...", 9.4]
+  ]},
+  {"id": "end", "dur": 15, "lines": []}
+ ]
+}

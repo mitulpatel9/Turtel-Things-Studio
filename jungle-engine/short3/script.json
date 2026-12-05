@@ -1,0 +1,18 @@
+{
+  "title": "POV: Turtel Is Aura Farming",
+  "duration": 28.5,
+  "voices": {
+    "turtel": ["en-US-AndrewNeural", {"rate": "-12%", "pitch": "-4Hz"}],
+    "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+    "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+    "pip": ["en-GB-MaisieNeural", {"rate": "+25%", "pitch": "+12Hz"}]
+  },
+  "lines": [
+    ["zip", "Whoa, whoa, WHOA!", 4.9],
+    ["mango", "He didn't even flinch!", 10.4],
+    ["pip", "AURA! AURA! AURA!", 13.4],
+    ["zip", "How is he so calm?!", 18.6],
+    ["turtel", "Slow... is a lifestyle.", 20.6],
+    ["turtel", "Oop.", 25.2]
+  ]
+}

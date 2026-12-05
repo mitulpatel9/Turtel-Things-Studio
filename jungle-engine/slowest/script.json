@@ -1,0 +1,62 @@
+{
+  "dur": 300,
+  "lines": [
+    {"who": "turtel", "s": 2.5, "text": "Zip, stop! You're creating a tornado!"},
+    {"who": "zip", "s": 6.2, "text": "Can't stop! Got three thousand places to be!"},
+    {"who": "turtel", "s": 10.2, "text": "I bet you one golden carrot you can't go slow for one full day."},
+    {"who": "zip", "s": 14.5, "text": "Slow?! I invented slow! You're on, Turtel!"},
+    {"who": "mango", "s": 19.5, "text": "Zip being slow? I'll sell tickets to this!"},
+    {"who": "pip", "s": 23.5, "text": "Bet starts right now! Clock is ticking!"},
+    {"who": "zip", "s": 27.0, "text": "Watch this. Pure zen master energy."},
+
+    {"who": "turtel", "s": 38.0, "text": "Step one: match my walking pace."},
+    {"who": "zip", "s": 41.5, "text": "Easy. Just one tiny gentle step..."},
+    {"who": "zip", "s": 46.0, "text": "Why is my left foot vibrating at Mach four?!"},
+    {"who": "turtel", "s": 51.0, "text": "Breathe, Gerald. Even the snail just passed you."},
+    {"who": "zip", "s": 56.0, "text": "The snail gave me a smug look!"},
+    {"who": "turtel", "s": 60.0, "text": "He's just pacing himself."},
+    {"who": "zip", "s": 64.0, "text": "I am pacing! Very intensely pacing!"},
+
+    {"who": "mango", "s": 77.0, "text": "Challenge two: slow fruit stacking!"},
+    {"who": "mango", "s": 81.0, "text": "Stack three ripe papayas without squishing them."},
+    {"who": "zip", "s": 86.0, "text": "Gentle paws... soft touch... no zooming..."},
+    {"who": "mango", "s": 91.0, "text": "Careful, Zip, you're trembling like an earthquake!"},
+    {"who": "zip", "s": 96.0, "text": "I got it! Papaya number one is—whoops!"},
+    {"who": "mango", "s": 101.0, "text": "And it launched into orbit. Delicious catch, though!"},
+    {"who": "turtel", "s": 106.0, "text": "Still counting. Ten seconds without sprinting."},
+
+    {"who": "snooze", "s": 117.0, "text": "Welcome to sloth class."},
+    {"who": "zip", "s": 122.0, "text": "Snooze! Teach me the ways of ultimate stillness!"},
+    {"who": "snooze", "s": 127.0, "text": "Breathe in for twenty minutes."},
+    {"who": "zip", "s": 132.0, "text": "Twenty minutes?! My brain will melt!"},
+    {"who": "pip", "s": 136.5, "text": "Look at his ears! They're smoking!"},
+    {"who": "zip", "s": 140.5, "text": "I'm calm! I'm completely zen! Do not look at me!"},
+    {"who": "snooze", "s": 146.0, "text": "Good. Now close one eyelid."},
+
+    {"who": "ellie", "s": 157.0, "text": "Final training test: the royal dandelion tea."},
+    {"who": "ellie", "s": 162.0, "text": "Cross the balance log without spilling a single drop."},
+    {"who": "zip", "s": 167.5, "text": "One teacup. One log. Infinite discipline."},
+    {"who": "turtel", "s": 173.0, "text": "Halfway there, Zip. Keep that focus."},
+    {"who": "zip", "s": 178.0, "text": "Don't wobble... don't sneeze... don't think about carrots..."},
+    {"who": "ellie", "s": 183.5, "text": "He actually crossed it! Not a single spill!"},
+    {"who": "zip", "s": 188.5, "text": "I am a monk! I am the slowest rabbit alive!"},
+
+    {"who": "turtel", "s": 197.0, "text": "Sunset in two minutes. Zip might actually pull this off."},
+    {"who": "mango", "s": 203.0, "text": "Just let me park my giant harvest cart here..."},
+    {"who": "ellie", "s": 208.5, "text": "Mango, watch the wooden wheel block!"},
+    {"who": "mango", "s": 213.0, "text": "Uh oh. The brakes just snapped!"},
+    {"who": "pip", "s": 217.5, "text": "Hundreds of mangoes rolling down the canyon!"},
+    {"who": "mango", "s": 222.5, "text": "My sweet papayas! My golden bananas! Save them!"},
+    {"who": "ellie", "s": 228.0, "text": "They're rolling too fast! We can't reach them in time!"},
+    {"who": "zip", "s": 234.0, "text": "I can't move! The bet! My golden carrot!"},
+    {"who": "turtel", "s": 239.0, "text": "Zip, forget the bet! Unleash the speed!"},
+
+    {"who": "zip", "s": 252.0, "text": "THAT'S WHAT I'VE BEEN WAITING TO HEAR!"},
+    {"who": "mango", "s": 268.0, "text": "He caught every single fruit in midair?!"},
+    {"who": "ellie", "s": 273.0, "text": "A thirty-foot fruit pyramid! Not a single bruise!"},
+    {"who": "turtel", "s": 279.0, "text": "You failed the slow bet... but you saved the whole harvest."},
+    {"who": "turtel", "s": 284.5, "text": "You still earned this golden carrot, Gerald."},
+    {"who": "zip", "s": 290.0, "text": "Best slowest day of my entire life!"},
+    {"who": "snooze", "s": 295.0, "text": "Did the bet start yet?"}
+  ]
+}

@@ -1,0 +1,347 @@
+[
+ {
+  "id": "1",
+  "who": "turtel",
+  "text": "Welcome to... the JUNGLE OLYMPICS!"
+ },
+ {
+  "id": "2",
+  "who": "zip",
+  "text": "Gold medal! Gold medal!"
+ },
+ {
+  "id": "3",
+  "who": "snooze",
+  "text": "Wake me... for the medals."
+ },
+ {
+  "id": "4",
+  "who": "turtel",
+  "text": "Five events. One gold medal each."
+ },
+ {
+  "id": "5",
+  "who": "pip",
+  "text": "And I'm the official cheerleader!"
+ },
+ {
+  "id": "6",
+  "who": "mango",
+  "text": "I'm winning vine swinging. Obviously."
+ },
+ {
+  "id": "7",
+  "who": "ellie",
+  "text": "I'm doing weightlifting!"
+ },
+ {
+  "id": "8",
+  "who": "jaya",
+  "text": "Swimming. Easy."
+ },
+ {
+  "id": "9",
+  "who": "coco",
+  "text": "I'm just... happy to be here."
+ },
+ {
+  "id": "10",
+  "who": "zip",
+  "text": "And I'm winning EVERYTHING else!"
+ },
+ {
+  "id": "11",
+  "who": "turtel",
+  "text": "Event one! The hundred-meter dash!"
+ },
+ {
+  "id": "12",
+  "who": "turtel",
+  "text": "Ready... set... GO!"
+ },
+ {
+  "id": "13",
+  "who": "pip",
+  "text": "Zip wins! In one second!"
+ },
+ {
+  "id": "14",
+  "who": "zip",
+  "text": "Gold medal number one!"
+ },
+ {
+  "id": "15",
+  "who": "mango",
+  "text": "Where's Turtel?"
+ },
+ {
+  "id": "16",
+  "who": "ellie",
+  "text": "Still at the start."
+ },
+ {
+  "id": "17",
+  "who": "turtel",
+  "text": "I'm pacing myself."
+ },
+ {
+  "id": "18",
+  "who": "pip",
+  "text": "Turtel will finish... tomorrow!"
+ },
+ {
+  "id": "19",
+  "who": "turtel",
+  "text": "Event two! Weightlifting!"
+ },
+ {
+  "id": "20",
+  "who": "ellie",
+  "text": "Watch this!"
+ },
+ {
+  "id": "21",
+  "who": "mango",
+  "text": "That's just a log."
+ },
+ {
+  "id": "22",
+  "who": "ellie",
+  "text": "Okay. Watch THIS."
+ },
+ {
+  "id": "23",
+  "who": "zip",
+  "text": "Whoa! Whoa!"
+ },
+ {
+  "id": "24",
+  "who": "coco",
+  "text": "Can I try?"
+ },
+ {
+  "id": "25",
+  "who": "coco",
+  "text": "...Silver?"
+ },
+ {
+  "id": "26",
+  "who": "pip",
+  "text": "Gold for Ellie!"
+ },
+ {
+  "id": "27",
+  "who": "turtel",
+  "text": "Event three! Vine gymnastics!"
+ },
+ {
+  "id": "28",
+  "who": "mango",
+  "text": "Swing, flip, and... TA-DA!"
+ },
+ {
+  "id": "29",
+  "who": "pip",
+  "text": "Ten! Ten! Ten!"
+ },
+ {
+  "id": "30",
+  "who": "zip",
+  "text": "My turn! I'm fast at swinging too!"
+ },
+ {
+  "id": "31",
+  "who": "mango",
+  "text": "That was fast, yes."
+ },
+ {
+  "id": "32",
+  "who": "zip",
+  "text": "I'm okay!"
+ },
+ {
+  "id": "33",
+  "who": "turtel",
+  "text": "Gold for Mango!"
+ },
+ {
+  "id": "34",
+  "who": "turtel",
+  "text": "Event four! Swimming!"
+ },
+ {
+  "id": "35",
+  "who": "jaya",
+  "text": "Let's go!"
+ },
+ {
+  "id": "36",
+  "who": "coco",
+  "text": "Ready!"
+ },
+ {
+  "id": "37",
+  "who": "zip",
+  "text": "I'm ready! Slowly!"
+ },
+ {
+  "id": "38",
+  "who": "turtel",
+  "text": "And... GO!"
+ },
+ {
+  "id": "39",
+  "who": "pip",
+  "text": "Jaya is in the lead! No, Coco!"
+ },
+ {
+  "id": "40",
+  "who": "pip",
+  "text": "Wait. Who is THAT?"
+ },
+ {
+  "id": "41",
+  "who": "ellie",
+  "text": "It's Snooze! He fell in!"
+ },
+ {
+  "id": "42",
+  "who": "pip",
+  "text": "And he's swimming?! Fast?!"
+ },
+ {
+  "id": "43",
+  "who": "jaya",
+  "text": "Sloths are actually great swimmers!"
+ },
+ {
+  "id": "44",
+  "who": "turtel",
+  "text": "Gold for... SNOOZE?!"
+ },
+ {
+  "id": "45",
+  "who": "pip",
+  "text": "Everyone has a medal. Except me."
+ },
+ {
+  "id": "46",
+  "who": "pip",
+  "text": "I can't run fast. Or lift. Or swim."
+ },
+ {
+  "id": "47",
+  "who": "zip",
+  "text": "You can fly!"
+ },
+ {
+  "id": "48",
+  "who": "pip",
+  "text": "There's no flying event."
+ },
+ {
+  "id": "49",
+  "who": "ellie",
+  "text": "Hmm. What is Pip the best at?"
+ },
+ {
+  "id": "50",
+  "who": "mango",
+  "text": "Talking. Loudly. All the time."
+ },
+ {
+  "id": "51",
+  "who": "turtel",
+  "text": "Event five! The cheering contest!"
+ },
+ {
+  "id": "52",
+  "who": "pip",
+  "text": "Cheering?!"
+ },
+ {
+  "id": "53",
+  "who": "pip",
+  "text": "GO TEAM! YOU'RE AMAZING! WOOO!"
+ },
+ {
+  "id": "54",
+  "who": "zip",
+  "text": "My ears!"
+ },
+ {
+  "id": "55",
+  "who": "jaya",
+  "text": "That's the loudest bird I've ever heard."
+ },
+ {
+  "id": "56",
+  "who": "turtel",
+  "text": "Gold for Pip!"
+ },
+ {
+  "id": "57",
+  "who": "pip",
+  "text": "I won! I WON!"
+ },
+ {
+  "id": "58",
+  "who": "snooze",
+  "text": "Too... loud."
+ },
+ {
+  "id": "59",
+  "who": "turtel",
+  "text": "The medal ceremony!"
+ },
+ {
+  "id": "60",
+  "who": "zip",
+  "text": "One gold!"
+ },
+ {
+  "id": "61",
+  "who": "ellie",
+  "text": "One gold!"
+ },
+ {
+  "id": "62",
+  "who": "mango",
+  "text": "One gold!"
+ },
+ {
+  "id": "63",
+  "who": "pip",
+  "text": "One LOUD gold!"
+ },
+ {
+  "id": "64",
+  "who": "turtel",
+  "text": "And the swimming gold goes to Snooze!"
+ },
+ {
+  "id": "65",
+  "who": "zip",
+  "text": "He's asleep on the podium."
+ },
+ {
+  "id": "66",
+  "who": "coco",
+  "text": "I got a medal too! For trying!"
+ },
+ {
+  "id": "67",
+  "who": "jaya",
+  "text": "Best sport! Nice, Coco!"
+ },
+ {
+  "id": "68",
+  "who": "pip",
+  "text": "And Turtel crosses the finish line!"
+ },
+ {
+  "id": "69",
+  "who": "turtel",
+  "text": "Told you. Pacing myself."
+ }
+]

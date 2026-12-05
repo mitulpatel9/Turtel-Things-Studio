@@ -1,0 +1,15 @@
+{
+  "title": "Leo vs the Butterfly",
+  "duration": 28.5,
+  "voices": {
+    "leo": ["en-US-ChristopherNeural", {"rate": "-4%", "pitch": "-2Hz"}]
+  },
+  "lines": [
+    ["leo", "Rooooar! Behold, the king of the mountain!", 0.4],
+    ["leo", "A butterfly? Ha! What's it gonna do, tickle me?", 4.3],
+    ["leo", "Wait—stay back! BACK UP! BACK OFF!", 9.8],
+    ["leo", "I am NOT hiding! This is tactical positioning!", 15.2],
+    ["leo", "Wait... it's... so tiny and warm...", 20.0],
+    ["leo", "I meant to do that.", 25.0]
+  ]
+}

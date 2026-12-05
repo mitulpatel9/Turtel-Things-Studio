@@ -1,0 +1,97 @@
+{
+ "title": "Superhero Training Day",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+ },
+ "scenes": [
+  {"id": "cold", "dur": 10, "lines": [
+   ["mango", "Watch this! SUPERHERO LANDING!", 0.6],
+   ["zip", "Is he okay?", 5.6],
+   ["mango", "I meant to land like this.", 7.4]
+  ]},
+  {"id": "intro", "dur": 2.2, "lines": []},
+  {"id": "setup", "dur": 30, "lines": [
+   ["turtel", "Welcome, heroes, to Training Day!", 0.8],
+   ["pip", "Training? I thought we were already heroes.", 5.0],
+   ["turtel", "Real heroes practice. Every day.", 10.2],
+   ["zip", "Can we practice FAST?", 14.8],
+   ["turtel", "First station: landings!", 18.4],
+   ["mango", "My time to shine!", 22.4],
+   ["ellie", "Please be careful, Mango.", 26.0]
+  ]},
+  {"id": "landing", "dur": 36, "lines": [
+   ["mango", "Try number two!", 0.8],
+   ["pip", "You landed in a bush.", 6.2],
+   ["mango", "Try number three!", 10.0],
+   ["zip", "Ow! Why me?!", 14.0],
+   ["mango", "Sorry! Try number four!", 18.4],
+   ["ellie", "He bounced off my back!", 25.0],
+   ["turtel", "Landings... need more practice.", 29.2],
+   ["mango", "My knees need a hug.", 32.8]
+  ]},
+  {"id": "brakes", "dur": 32, "lines": [
+   ["turtel", "Next. Blur, learn to stop.", 0.8],
+   ["zip", "Stop. Easy. Watch!", 4.4],
+   ["pip", "You knocked over every cone.", 13.6],
+   ["zip", "I stopped! At the tree.", 17.0],
+   ["ellie", "I'll help! Pillow wall!", 21.0],
+   ["zip", "Here I go again!", 25.0],
+   ["turtel", "Better!", 29.6]
+  ]},
+  {"id": "echo", "dur": 32, "lines": [
+   ["turtel", "Echo. Voice training.", 0.8],
+   ["pip", "Copy any sound? Easy!", 3.8],
+   ["pip", "FWEEEET!", 8.0],
+   ["zip", "That's the whistle! Line up!", 10.6],
+   ["pip", "FWEEET! FWEEET!", 15.4],
+   ["mango", "Stop whistling! I'm dizzy!", 20.0],
+   ["turtel", "Pip! Only one whistle!", 24.6],
+   ["pip", "Sorry! FWEE...", 28.4]
+  ]},
+  {"id": "strength", "dur": 32, "lines": [
+   ["turtel", "Trunk Tank. Strength test.", 0.8],
+   ["ellie", "Lifting... a log!", 4.4],
+   ["zip", "Snooze is ON the log!", 10.4],
+   ["snooze", "Five... more... minutes.", 14.0],
+   ["ellie", "He didn't even wake up!", 21.0],
+   ["turtel", "Snooze passes the sleep test.", 25.4]
+  ]},
+  {"id": "course", "dur": 44, "lines": [
+   ["turtel", "Final test! The obstacle course!", 0.8],
+   ["turtel", "Ready, set... GO!", 5.0],
+   ["zip", "Too fast! I missed the bridge!", 9.0],
+   ["mango", "Superhero swing!", 14.0],
+   ["pip", "I'll fly over! Oof! A branch!", 21.0],
+   ["ellie", "The bridge is too small for me!", 27.0],
+   ["turtel", "Is everyone okay?", 33.6],
+   ["mango", "Nope.", 37.0]
+  ]},
+  {"id": "low", "dur": 22, "lines": [
+   ["mango", "We're the worst heroes ever.", 1.0],
+   ["pip", "We can't even finish the course.", 5.6],
+   ["zip", "Maybe we're not heroes.", 10.4],
+   ["turtel", "Wait. What do heroes do?", 14.6],
+   ["ellie", "They... help people?", 18.4]
+  ]},
+  {"id": "payoff", "dur": 30, "lines": [
+   ["turtel", "Then let's help each other!", 0.8],
+   ["ellie", "Climb on my back, everyone!", 5.0],
+   ["zip", "Mango! Catch me so I can stop!", 10.6],
+   ["mango", "Got you! Hero catch!", 15.0],
+   ["pip", "We all finished! Together!", 19.0],
+   ["turtel", "That's what makes a team of heroes.", 23.4]
+  ]},
+  {"id": "button", "dur": 14.8, "lines": [
+   ["mango", "One more try. Superhero landing!", 0.6],
+   ["zip", "He did it!", 6.0],
+   ["mango", "YES!", 8.0],
+   ["mango", "...Ow.", 11.4]
+  ]},
+  {"id": "end", "dur": 15, "lines": []}
+ ]
+}

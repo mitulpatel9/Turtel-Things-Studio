@@ -1,0 +1,40 @@
+# Dependencies & Remotion build/render caches
+node_modules/
+jungle-engine/node_modules/
+jungle-engine/bundle/
+jungle-engine/bundle-*/
+jungle-engine/chunks/
+jungle-engine/out/
+jungle-engine/9600/
+*.log
+
+# Raw downloaded archives & local binaries
+downloads/
+whisper.cpp/
+
+# Rendered video outputs & large media files (exceed GitHub 100 MB limit)
+*.mp4
+*.mov
+*.mkv
+
+# Episode-generated TTS voice caches and mixed WAVs (regenerated via `node <episode>/build.mjs`)
+jungle-engine/public/*/*.wav
+jungle-engine/public/*/*.mp3
+jungle-engine/public/*/vo/
+jungle-engine/public/*/vo_short/
+jungle-engine/public/mix.wav
+
+# Always keep shared studio SFX, music themes, layers, and base vo assets
+!jungle-engine/public/sfx/
+!jungle-engine/public/sfx/**
+!jungle-engine/public/music/
+!jungle-engine/public/music/**
+!jungle-engine/public/vo/
+!jungle-engine/public/vo/**
+!jungle-engine/public/layers/
+!jungle-engine/public/layers/**
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini

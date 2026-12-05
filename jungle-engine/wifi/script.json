@@ -1,0 +1,24 @@
+{
+  "title": "POV: The Jungle Wi-Fi Is Down",
+  "duration": 29.5,
+  "voices": {
+    "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+    "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+    "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+    "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+    "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+    "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+  },
+  "lines": [
+    ["zip", "NO NO NO! I was on level ninety-nine!", 1.8],
+    ["mango", "Have you tried hitting it?", 5.25],
+    ["pip", "How will anyone know what I ate for breakfast?!", 8.0],
+    ["ellie", "I'll follow the cable.", 11.6],
+    ["snooze", "Comfy.", 15.0],
+    ["turtel", "So... no Wi-Fi?", 17.0],
+    ["zip", "Nah.", 24.6],
+    ["mango", "Nah.", 24.75],
+    ["pip", "Nah.", 24.9],
+    ["turtel", "Best Wi-Fi ever.", 26.3]
+  ]
+}

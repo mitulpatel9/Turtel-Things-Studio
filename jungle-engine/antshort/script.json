@@ -1,0 +1,23 @@
+{
+ "title": "Leafcutter Ants Are Actually Farmers (Short)",
+ "voices": {
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["mango", "Who stole my salad?!", 0.3],
+   ["mango", "Wait. That leaf is walking.", 2.6],
+   ["mango", "Little thief! Where are you going?", 5.8],
+   ["pip", "Leafcutter ants don't eat leaves.", 10.4],
+   ["pip", "They grow a fungus garden with them!", 13.2],
+   ["mango", "So they stole my salad... to feed THEIR salad?", 16.6],
+   ["pip", "Ants have been farming fungus for about fifty million years.", 21.2],
+   ["mango", "Okay... that's actually fair.", 25.8],
+   ["mango", "Wait. Why are you picking ME up?!", 29.4],
+   ["zip", "You do look kind of leafy.", 33.0],
+   ["mango", "HEY!", 36.2]
+  ]}
+ ]
+}

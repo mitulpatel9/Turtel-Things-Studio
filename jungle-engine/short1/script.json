@@ -1,0 +1,19 @@
+{
+  "voices": {
+    "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+    "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+    "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+  },
+  "start": 0.9,
+  "lines": [
+    {"id": "go", "who": "zip", "text": "Ready... set... GO!"},
+    {"id": "step", "who": "turtel", "text": "Okay. Here we go. Big step.", "gap": 0.9},
+    {"id": "slow", "who": "snooze", "text": "I am going... as fast... as I can.", "gap": 0.4},
+    {"id": "there", "who": "turtel", "text": "Are we there yet?", "gap": 2.2},
+    {"id": "cm", "who": "snooze", "text": "We moved... one centimetre.", "gap": 0.3},
+    {"id": "won", "who": "zip", "text": "Wait. The SNAIL won?!", "gap": 1.9},
+    {"id": "moving", "who": "turtel", "text": "Hey. Slow is still moving.", "gap": 0.5},
+    {"id": "rematch", "who": "zip", "text": "Rematch! Ready... set...", "gap": 0.4}
+  ],
+  "tail": 0.6
+}

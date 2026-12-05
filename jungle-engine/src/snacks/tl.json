@@ -1,0 +1,3199 @@
+{
+  "duration": 300,
+  "lines": [
+    {
+      "who": "ellie",
+      "text": "MY SNACKS! The entire jungle picnic basket is completely empty!",
+      "t0": 2.5,
+      "t1": 7.993,
+      "file": "public/snacks/vo/e1918a533d/audio.mp3"
+    },
+    {
+      "who": "zip",
+      "text": "SOUND THE ALARM! We have a code red snack emergency!",
+      "t0": 8.5,
+      "t1": 12.497,
+      "file": "public/snacks/vo/673ba0839e/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "Remain calm, everyone. Detective Turtel is on the case.",
+      "t0": 13.5,
+      "t1": 17.64,
+      "file": "public/snacks/vo/16efb88e34/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "Yes, absolutely remain calm! Whoever took them is probably very far away by now!",
+      "t0": 18.5,
+      "t1": 23.902,
+      "file": "public/snacks/vo/ab45b52e7c/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "Mango... why are you sweating, and why is there orange powder on your whiskers?",
+      "t0": 24.5,
+      "t1": 28.794,
+      "file": "public/snacks/vo/236a83cb5a/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "This is facial moisturizer! It revitalizes my tropical glow!",
+      "t0": 30,
+      "t1": 34.496,
+      "file": "public/snacks/vo/5b9e2082b8/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "Let us examine the primary suspect: Mango the Monkey.",
+      "t0": 38,
+      "t1": 41.584,
+      "file": "public/snacks/vo/a5163db207/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "Suspect?! Me?! I am an innocent fruit enthusiast!",
+      "t0": 43.5,
+      "t1": 48.173,
+      "file": "public/snacks/vo/fe5dab5b3b/audio.mp3"
+    },
+    {
+      "who": "zip",
+      "text": "Aha! Look at his paws! Sticky with fresh mango nectar!",
+      "t0": 49,
+      "t1": 53.987,
+      "file": "public/snacks/vo/dba4da6dee/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "Why would I deceive you, Zip? We are like brothers!",
+      "t0": 54.5,
+      "t1": 58.046,
+      "file": "public/snacks/vo/a526903c42/audio.mp3"
+    },
+    {
+      "who": "zip",
+      "text": "Brothers who don't steal my crunchy sunflower seeds!",
+      "t0": 59,
+      "t1": 62.135,
+      "file": "public/snacks/vo/7f580190b4/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "Mango, where were you between the hours of midnight and sunrise?",
+      "t0": 64,
+      "t1": 67.792,
+      "file": "public/snacks/vo/b451aff262/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "I was performing advanced spiritual meditation on the highest canopy.",
+      "t0": 69.5,
+      "t1": 73.086,
+      "file": "public/snacks/vo/b44ef7d913/audio.mp3"
+    },
+    {
+      "who": "pip",
+      "text": "LIES! Objections! Slander! I have eyewitness testimony!",
+      "t0": 74.5,
+      "t1": 80.067,
+      "file": "public/snacks/vo/899b4111c5/audio.mp3"
+    },
+    {
+      "who": "pip",
+      "text": "At precisely two fifteen AM, I observed a shadowy primate tip-toeing toward the pantry!",
+      "t0": 84,
+      "t1": 88.801,
+      "file": "public/snacks/vo/aff2121a1c/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "It was a windy night! You saw a swaying palm branch!",
+      "t0": 91.5,
+      "t1": 95.103,
+      "file": "public/snacks/vo/9fa16736bb/audio.mp3"
+    },
+    {
+      "who": "pip",
+      "text": "Since when do palm branches open airtight tupperware containers?!",
+      "t0": 97,
+      "t1": 100.281,
+      "file": "public/snacks/vo/901a635483/audio.mp3"
+    },
+    {
+      "who": "ellie",
+      "text": "My famous berry muffins had triple-locked security lids!",
+      "t0": 103,
+      "t1": 106.643,
+      "file": "public/snacks/vo/93041da534/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "Exhibit A: A trail of crumbs leading in a suspicious circular pattern.",
+      "t0": 108.5,
+      "t1": 113.257,
+      "file": "public/snacks/vo/b3120d7c5b/audio.mp3"
+    },
+    {
+      "who": "zip",
+      "text": "The footprints match a size four opposable monkey thumb!",
+      "t0": 115,
+      "t1": 118.144,
+      "file": "public/snacks/vo/22bdd80072/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "Many jungle creatures have hands! Have you interrogated the raccoons?!",
+      "t0": 120.5,
+      "t1": 125.087,
+      "file": "public/snacks/vo/91d892cdf1/audio.mp3"
+    },
+    {
+      "who": "leo",
+      "text": "Step aside, amateurs. The King's personal jerky reserves were also raided.",
+      "t0": 130,
+      "t1": 135.961,
+      "file": "public/snacks/vo/88ceeb02d6/audio.mp3"
+    },
+    {
+      "who": "zip",
+      "text": "Even the King's meat was taken?! This criminal has no fear!",
+      "t0": 137,
+      "t1": 141.018,
+      "file": "public/snacks/vo/7efcd1ddfa/audio.mp3"
+    },
+    {
+      "who": "leo",
+      "text": "I demand justice! Or at least a replacement platter of smoked salmon!",
+      "t0": 142.5,
+      "t1": 147.751,
+      "file": "public/snacks/vo/56a6f2cd56/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "Wait. Monkeys are herbivores. Mango would never eat smoked salmon.",
+      "t0": 149,
+      "t1": 153.78,
+      "file": "public/snacks/vo/8414aac0cd/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "SEE! The brilliant detective proves my innocence! Release me from custody!",
+      "t0": 155,
+      "t1": 160.722,
+      "file": "public/snacks/vo/2c86ffdc4e/audio.mp3"
+    },
+    {
+      "who": "pip",
+      "text": "Not so fast! What about the fifty missing watermelons?!",
+      "t0": 161.5,
+      "t1": 165.224,
+      "file": "public/snacks/vo/b244b94e6b/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "How could I carry fifty watermelons?! My arms are literally noodles!",
+      "t0": 167,
+      "t1": 171.426,
+      "file": "public/snacks/vo/c98164fcd3/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "The math does not add up. A single monkey cannot transport forty kilograms of fruit.",
+      "t0": 178,
+      "t1": 183.51,
+      "file": "public/snacks/vo/e21ab8c6f6/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "LOOK! A LEOPARD IN THE BUSHES!",
+      "t0": 185,
+      "t1": 187.644,
+      "file": "public/snacks/vo/af8b497bbf/audio.mp3"
+    },
+    {
+      "who": "zip",
+      "text": "WHERE?! RUN FOR YOUR LIVES!",
+      "t0": 189.5,
+      "t1": 192.007,
+      "file": "public/snacks/vo/2c5b61e9fc/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "Zip, stop running in circles. There is no leopard.",
+      "t0": 194.5,
+      "t1": 198.227,
+      "file": "public/snacks/vo/24a1e92687/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "Ouch! My tactical escape route has been blocked by Ellie's leg!",
+      "t0": 200,
+      "t1": 204.185,
+      "file": "public/snacks/vo/a64e0f4c42/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "Did you know that monkeys use tactical deception alarm calls to distract others and steal food?",
+      "t0": 206,
+      "t1": 210.952,
+      "file": "public/snacks/vo/c569c3195b/audio.mp3"
+    },
+    {
+      "who": "ellie",
+      "text": "Mango, were you weaponizing science against us?!",
+      "t0": 213.5,
+      "t1": 216.625,
+      "file": "public/snacks/vo/3857716dec/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "Okay fine! I took ONE banana! Just one single potassium snack!",
+      "t0": 218.5,
+      "t1": 224.104,
+      "file": "public/snacks/vo/fba9b33f53/audio.mp3"
+    },
+    {
+      "who": "zip",
+      "text": "If you only took one banana... then WHO TOOK THE REST OF THE PICNIC?!",
+      "t0": 228,
+      "t1": 231.569,
+      "file": "public/snacks/vo/4d10b6f309/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "Listen... does anyone hear that rhythmic rumbling behind the willow tree?",
+      "t0": 234.5,
+      "t1": 238.364,
+      "file": "public/snacks/vo/c16619ae94/audio.mp3"
+    },
+    {
+      "who": "pip",
+      "text": "It sounds like a snoring lawnmower!",
+      "t0": 241,
+      "t1": 242.953,
+      "file": "public/snacks/vo/e8c9a87beb/audio.mp3"
+    },
+    {
+      "who": "ellie",
+      "text": "Wait... look inside the big rolling watermelon wagon!",
+      "t0": 245.5,
+      "t1": 248.999,
+      "file": "public/snacks/vo/be907d1d06/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "Behold the true mastermind: Snooze the Sloth!",
+      "t0": 251,
+      "t1": 254.213,
+      "file": "public/snacks/vo/3254eb387f/audio.mp3"
+    },
+    {
+      "who": "snooze",
+      "text": "Mmff... the melon makes a very comfy mattress...",
+      "t0": 257,
+      "t1": 264.297,
+      "file": "public/snacks/vo/4240009f0f/audio.mp3"
+    },
+    {
+      "who": "zip",
+      "text": "HE DIDN'T EAT THEM! HE WAS USING THE PICNIC AS BEDDING!",
+      "t0": 265.5,
+      "t1": 269.208,
+      "file": "public/snacks/vo/1e64b4d6a9/audio.mp3"
+    },
+    {
+      "who": "ellie",
+      "text": "Oh, thank goodness! All fifty watermelons are completely safe!",
+      "t0": 272,
+      "t1": 277.4,
+      "file": "public/snacks/vo/03d5545b5d/audio.mp3"
+    },
+    {
+      "who": "mango",
+      "text": "I told you I was innocent! Except for the banana, which was delicious.",
+      "t0": 278,
+      "t1": 282.583,
+      "file": "public/snacks/vo/842c72fdf5/audio.mp3"
+    },
+    {
+      "who": "turtel",
+      "text": "Case closed by Detective Turtel. Now let us eat together!",
+      "t0": 283.5,
+      "t1": 287.176,
+      "file": "public/snacks/vo/beb87130f2/audio.mp3"
+    },
+    {
+      "who": "zip",
+      "text": "PICNIC TIME! Dibs on the biggest melon slice!",
+      "t0": 288.5,
+      "t1": 292.231,
+      "file": "public/snacks/vo/f06adec9df/audio.mp3"
+    },
+    {
+      "who": "snooze",
+      "text": "Save me a pillow...",
+      "t0": 293.5,
+      "t1": 295.685,
+      "file": "public/snacks/vo/8a5beaf9d1/audio.mp3"
+    }
+  ],
+  "words": [
+    {
+      "w": "MY",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "SNACKS",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "The",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "entire",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "jungle",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "picnic",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "basket",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "is",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "completely",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "empty",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "SOUND",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "THE",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "ALARM",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "We",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "have",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "a",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "code",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "red",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "snack",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "emergency",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Remain",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "calm",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "everyone",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Detective",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Turtel",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "is",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "on",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "case",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Yes",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "absolutely",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "remain",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "calm",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Whoever",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "took",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "them",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "is",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "probably",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "very",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "far",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "away",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "by",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "now",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Mango",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "why",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "are",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "sweating",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "and",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "why",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "is",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "there",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "orange",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "powder",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "on",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "your",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "whiskers",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "This",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "is",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "facial",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "moisturizer",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "It",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "revitalizes",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "my",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "tropical",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "glow",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Let",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "us",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "examine",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "primary",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "suspect",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Mango",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Monkey",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Suspect",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Me",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "I",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "am",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "an",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "innocent",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "fruit",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "enthusiast",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Aha",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Look",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "at",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "his",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "paws",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Sticky",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "with",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "fresh",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "mango",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "nectar",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Why",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "would",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "I",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "deceive",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Zip",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "We",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "are",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "like",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "brothers",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Brothers",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "who",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "don't",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "steal",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "my",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "crunchy",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "sunflower",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "seeds",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Mango",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "where",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "were",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "between",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "hours",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "of",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "midnight",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "and",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "sunrise",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "I",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "was",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "performing",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "advanced",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "spiritual",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "meditation",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "on",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "highest",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "canopy",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "LIES",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "Objections",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "Slander",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "I",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "have",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "eyewitness",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "testimony",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "At",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "precisely",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "two",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "fifteen",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "AM",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "I",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "observed",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "a",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "shadowy",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "primate",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "tip-toeing",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "toward",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "pantry",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "It",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "was",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "a",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "windy",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "night",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "You",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "saw",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "a",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "swaying",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "palm",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "branch",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Since",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "when",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "do",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "palm",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "branches",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "open",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "airtight",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "tupperware",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "containers",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "My",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "famous",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "berry",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "muffins",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "had",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "triple-locked",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "security",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "lids",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "Exhibit",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "A",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "A",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "trail",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "of",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "crumbs",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "leading",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "in",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "a",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "suspicious",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "circular",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "pattern",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "The",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "footprints",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "match",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "a",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "size",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "four",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "opposable",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "monkey",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "thumb",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Many",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "jungle",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "creatures",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "have",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "hands",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Have",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "interrogated",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "raccoons",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Step",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "aside",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "amateurs",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "The",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "King's",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "personal",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "jerky",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "reserves",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "were",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "also",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "raided",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "Even",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "King's",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "meat",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "was",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "taken",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "This",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "criminal",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "has",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "no",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "fear",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "I",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "demand",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "justice",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "Or",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "at",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "least",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "a",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "replacement",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "platter",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "of",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "smoked",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "salmon",
+      "s": null,
+      "e": null,
+      "who": "leo"
+    },
+    {
+      "w": "Wait",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Monkeys",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "are",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "herbivores",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Mango",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "would",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "never",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "eat",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "smoked",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "salmon",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "SEE",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "The",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "brilliant",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "detective",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "proves",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "my",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "innocence",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Release",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "me",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "from",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "custody",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Not",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "so",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "fast",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "What",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "about",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "fifty",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "missing",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "watermelons",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "How",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "could",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "I",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "carry",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "fifty",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "watermelons",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "My",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "arms",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "are",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "literally",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "noodles",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "The",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "math",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "does",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "not",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "add",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "up",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "A",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "single",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "monkey",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "cannot",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "transport",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "forty",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "kilograms",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "of",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "fruit",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "LOOK",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "A",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "LEOPARD",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "IN",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "THE",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "BUSHES",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "WHERE",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "RUN",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "FOR",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "YOUR",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "LIVES",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Zip",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "stop",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "running",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "in",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "circles",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "There",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "is",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "no",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "leopard",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Ouch",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "My",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "tactical",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "escape",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "route",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "has",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "been",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "blocked",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "by",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Ellie's",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "leg",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Did",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "know",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "that",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "monkeys",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "use",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "tactical",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "deception",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "alarm",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "calls",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "to",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "distract",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "others",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "and",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "steal",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "food",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Mango",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "were",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "weaponizing",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "science",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "against",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "us",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "Okay",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "fine",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "I",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "took",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "ONE",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "banana",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Just",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "one",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "single",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "potassium",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "snack",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "If",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "only",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "took",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "one",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "banana",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "then",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "WHO",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "TOOK",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "THE",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "REST",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "OF",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "THE",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "PICNIC",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Listen",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "does",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "anyone",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "hear",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "that",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "rhythmic",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "rumbling",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "behind",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "willow",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "tree",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "It",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "sounds",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "like",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "a",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "snoring",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "lawnmower",
+      "s": null,
+      "e": null,
+      "who": "pip"
+    },
+    {
+      "w": "Wait",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "look",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "inside",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "big",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "rolling",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "watermelon",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "wagon",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "Behold",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "true",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "mastermind",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Snooze",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Sloth",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Mmff",
+      "s": null,
+      "e": null,
+      "who": "snooze"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "snooze"
+    },
+    {
+      "w": "melon",
+      "s": null,
+      "e": null,
+      "who": "snooze"
+    },
+    {
+      "w": "makes",
+      "s": null,
+      "e": null,
+      "who": "snooze"
+    },
+    {
+      "w": "a",
+      "s": null,
+      "e": null,
+      "who": "snooze"
+    },
+    {
+      "w": "very",
+      "s": null,
+      "e": null,
+      "who": "snooze"
+    },
+    {
+      "w": "comfy",
+      "s": null,
+      "e": null,
+      "who": "snooze"
+    },
+    {
+      "w": "mattress",
+      "s": null,
+      "e": null,
+      "who": "snooze"
+    },
+    {
+      "w": "HE",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "DIDN'T",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "EAT",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "THEM",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "HE",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "WAS",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "USING",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "THE",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "PICNIC",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "AS",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "BEDDING",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Oh",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "thank",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "goodness",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "All",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "fifty",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "watermelons",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "are",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "completely",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "safe",
+      "s": null,
+      "e": null,
+      "who": "ellie"
+    },
+    {
+      "w": "I",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "told",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "you",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "I",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "was",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "innocent",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Except",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "for",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "banana",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "which",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "was",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "delicious",
+      "s": null,
+      "e": null,
+      "who": "mango"
+    },
+    {
+      "w": "Case",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "closed",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "by",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Detective",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Turtel",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "Now",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "let",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "us",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "eat",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "together",
+      "s": null,
+      "e": null,
+      "who": "turtel"
+    },
+    {
+      "w": "PICNIC",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "TIME",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Dibs",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "on",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "the",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "biggest",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "melon",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "slice",
+      "s": null,
+      "e": null,
+      "who": "zip"
+    },
+    {
+      "w": "Save",
+      "s": null,
+      "e": null,
+      "who": "snooze"
+    },
+    {
+      "w": "me",
+      "s": null,
+      "e": null,
+      "who": "snooze"
+    },
+    {
+      "w": "a",
+      "s": null,
+      "e": null,
+      "who": "snooze"
+    },
+    {
+      "w": "pillow",
+      "s": null,
+      "e": null,
+      "who": "snooze"
+    }
+  ]
+}

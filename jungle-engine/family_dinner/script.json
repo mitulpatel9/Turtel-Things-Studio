@@ -1,0 +1,21 @@
+{
+  "title": "POV: Mango at Every Family Dinner",
+  "duration": 27.5,
+  "voices": {
+    "turtel": ["en-US-AndrewNeural", {"rate": "-5%", "pitch": "-2Hz"}],
+    "mango": ["en-US-GuyNeural", {"rate": "+12%", "pitch": "+14Hz"}],
+    "leo": ["en-US-ChristopherNeural", {"rate": "-4%", "pitch": "-2Hz"}],
+    "ellie": ["en-US-JennyNeural", {"rate": "-8%", "pitch": "-6Hz"}]
+  },
+  "lines": [
+    ["turtel", "Dinner is NOT ready yet, Mango!", 0.4],
+    ["mango", "I'm not eating! I'm performing safety inspections!", 2.6],
+    ["turtel", "Everyone bow your heads in silent thanks.", 6.6],
+    ["mango", "Mmm, this roll is so blessed!", 9.8],
+    ["leo", "So Mango, when are you getting a real job in the canopy?", 13.0],
+    ["mango", "Wish I could answer, Uncle Leo, but my mouth is legally occupied!", 16.8],
+    ["ellie", "Wait! Who ate the four-tier berry pie?!", 21.0],
+    ["turtel", "Mango, you have whipped cream on your eyebrows.", 23.6],
+    ["mango", "It hydrates the pores!", 26.0]
+  ]
+}

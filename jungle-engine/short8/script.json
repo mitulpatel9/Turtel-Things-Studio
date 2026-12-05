@@ -1,0 +1,22 @@
+{
+  "title": "Things in the Jungle That Just Make Sense",
+  "duration": 28.5,
+  "voices": {
+    "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+    "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}],
+    "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+    "zip": ["en-US-AnaNeural", {"rate": "+20%", "pitch": "+8Hz"}]
+  },
+  "lines": [
+    ["turtel", "Things in the jungle that just make sense.", 0.3],
+    ["turtel", "Part one: The express commute.", 2.8],
+    ["snooze", "I'm speeding...", 5.0],
+    ["turtel", "Part two: Mango's lost and found.", 7.4],
+    ["mango", "It's not stealing if I return it in forty years.", 9.8],
+    ["turtel", "Part three: How we go to sleep.", 13.5],
+    ["zip", "I am relaxing! THIS IS HOW I RELAX!", 15.8],
+    ["turtel", "And four: Handling daily stress.", 19.5],
+    ["turtel", "Come back on Monday.", 22.8],
+    ["turtel", "Follow for more jungle logic.", 25.2]
+  ]
+}

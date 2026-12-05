@@ -1,0 +1,23 @@
+{
+ "title": "Jungle Animals as Phone Notifications (Short)",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["pip", "Jungle animals as phone notifications!", 0.3],
+   ["zip", "Hey! Hey! Hey!", 3.4],
+   ["snooze", "Reminder... from... last week.", 8.6],
+   ["mango", "Your snack has arrived. I ate it.", 14.6],
+   ["ellie", "Incoming call! Loud mode!", 19.8],
+   ["turtel", "Update installing. See you tomorrow.", 25.2],
+   ["pip", "Ring ring! Ding! Buzz!", 30.2],
+   ["pip", "That one was me.", 34.4]
+  ]}
+ ]
+}

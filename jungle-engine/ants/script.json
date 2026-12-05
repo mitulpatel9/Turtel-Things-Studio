@@ -1,0 +1,109 @@
+{
+ "title": "Turtel Visits the Ant Farm",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+ },
+ "scenes": [
+  {"id": "cold", "dur": 12, "lines": [
+   ["mango", "Uh... that leaf is walking.", 0.9],
+   ["zip", "A LEAF GHOST!", 3.4],
+   ["pip", "It's an ant, you two.", 6.0],
+   ["mango", "MY SALAD!!", 9.6]
+  ]},
+  {"id": "intro", "dur": 2.2, "lines": []},
+  {"id": "setup", "dur": 26, "lines": [
+   ["turtel", "Morning! Why is Mango crying?", 0.6],
+   ["mango", "Someone stole every leaf off my salad bush.", 3.4],
+   ["zip", "The leaf ghost did it!", 7.4],
+   ["pip", "It was ants. Thousands of them.", 9.6],
+   ["mango", "Ants eat salad? Those tiny thieves!", 12.8],
+   ["turtel", "Let's follow the trail and ask them nicely.", 16.1],
+   ["ellie", "Ooh, I love ants. They're so tidy!", 18.7],
+   ["snooze", "Don't let them... take my tree.", 22.75]
+  ]},
+  {"id": "highway", "dur": 30, "lines": [
+   ["turtel", "Look. A whole road of leaves.", 0.8],
+   ["pip", "It's an ant highway!", 3.8],
+   ["zip", "I'll catch the thief. Zip speed!", 6.2],
+   ["zip", "Sorry! Excuse me! Sorry!", 11.6],
+   ["mango", "Gotcha! Give that back!", 15.6],
+   ["pip", "Careful! Ants can carry many times their own weight.", 20.4],
+   ["mango", "Noted.", 27.2]
+  ]},
+  {"id": "mound", "dur": 32, "lines": [
+   ["turtel", "This must be their home.", 0.8],
+   ["mango", "Open up! Salad police!", 3.4],
+   ["zip", "Uh oh. These ones are BIG.", 8.6],
+   ["pip", "Soldier ants. They guard the nest.", 11.6],
+   ["mango", "I'm not scared of a... bug.", 14.8],
+   ["ellie", "Let me try. I'll just peek inside.", 18.8],
+   ["ellie", "Um... my trunk is stuck.", 24.4],
+   ["zip", "Okay. We are never getting in there.", 28.6]
+  ]},
+  {"id": "inside", "dur": 34, "lines": [
+   ["zip", "Disguise time. I'm an ant now.", 0.6],
+   ["mango", "You're a rabbit holding a leaf.", 3.8],
+   ["zip", "Wait, wait! Put me down!", 8.4],
+   ["zip", "Whoa. There's a garden down here!", 14.4],
+   ["zip", "They're chewing the leaves into mush.", 18.6],
+   ["zip", "And growing this fluffy white stuff?", 22.4],
+   ["zip", "Mmm. Tastes like... mushroom.", 26.4],
+   ["zip", "Okay, okay, I'm leaving!", 30.4]
+  ]},
+  {"id": "farmers", "dur": 30, "lines": [
+   ["zip", "Guys! They're FARMERS!", 0.6],
+   ["pip", "It's true! Leafcutter ants don't eat leaves.", 3.0],
+   ["turtel", "They feed the leaves to a fungus.", 6.8],
+   ["turtel", "And then they eat the fungus.", 9.8],
+   ["mango", "So they stole my salad... to feed THEIR salad?", 12.8],
+   ["pip", "Ants have been farming fungus for about fifty million years!", 17.4],
+   ["ellie", "That's older than all of us!", 21.8],
+   ["mango", "Fine. But my bush is NOT their farm.", 25.0]
+  ]},
+  {"id": "guard", "dur": 36, "lines": [
+   ["mango", "My salad is back. And I'm guarding it.", 1.6],
+   ["mango", "Ellie, you're the wall.", 5.8],
+   ["ellie", "Happy to help!", 8.0],
+   ["zip", "Here they come!", 11.0],
+   ["ellie", "Hee hee! That tickles!", 15.0],
+   ["ellie", "Oops.", 19.2],
+   ["mango", "Plan B! The blanket!", 21.4],
+   ["mango", "Hey! Not the bush! Not ME!", 28.4],
+   ["pip", "They took... everything.", 32.4]
+  ]},
+  {"id": "low", "dur": 22, "lines": [
+   ["mango", "I just wanted one salad.", 1.4],
+   ["ellie", "Ants need food too, Mango.", 5.0],
+   ["mango", "I know. But why MY bush?", 8.4],
+   ["turtel", "Hmm. Look at Snooze's tree.", 12.8],
+   ["zip", "It's so leafy he can't see the sun!", 16.6]
+  ]},
+  {"id": "deal", "dur": 30, "lines": [
+   ["turtel", "The ants need leaves. Snooze has too many.", 0.6],
+   ["pip", "A trade!", 4.6],
+   ["mango", "And what do I get?", 9.6],
+   ["turtel", "Your bush grows back. In peace.", 12.0],
+   ["snooze", "Why... is my tree... walking away?", 17.2],
+   ["snooze", "Ooh... sunshine.", 24.0],
+   ["mango", "It's working!", 27.4]
+  ]},
+  {"id": "payoff", "dur": 16, "lines": [
+   ["mango", "Fresh salad! And zero thieves!", 0.8],
+   ["zip", "And Snooze got a haircut!", 4.4],
+   ["turtel", "Everyone farms a little differently.", 7.8],
+   ["pip", "Even ants!", 11.6]
+  ]},
+  {"id": "button", "dur": 14.8, "lines": [
+   ["mango", "Look! I'm a farmer now too!", 0.6],
+   ["ellie", "Mango... that's a moldy banana.", 3.8],
+   ["mango", "It's organic.", 7.4],
+   ["mango", "HEY!", 10.8]
+  ]},
+  {"id": "end", "dur": 15, "lines": []}
+ ]
+}

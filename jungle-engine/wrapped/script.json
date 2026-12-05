@@ -1,0 +1,72 @@
+{
+  "dur": 300,
+  "shortDur": 34,
+  "mainLines": [
+    {"who": "turtel", "s": 2.5, "text": "Welcome jungle residents to your official Jungle Wrapped 2026!"},
+    {"who": "zip", "s": 7.0, "text": "YES! Tell me I won! Tell me I'm number one in every category!"},
+    {"who": "turtel", "s": 12.6, "text": "Today we reveal the unfiltered truth about your entire year."},
+    {"who": "mango", "s": 16.8, "text": "Wait... does this include snacks taken without permission?"},
+    {"who": "turtel", "s": 20.6, "text": "Especially snacks taken without permission, Mango."},
+    {"who": "pip", "s": 24.5, "text": "Ooh, the receipts are coming out! Read them, Turtel!"},
+    {"who": "turtel", "s": 29.0, "text": "Let's begin with our top runner: Zip the Rabbit."},
+
+    {"who": "turtel", "s": 38.0, "text": "Category one: Distance Traveled. Zip, you ran forty-two thousand kilometers."},
+    {"who": "zip", "s": 44.2, "text": "Ha! That's more than around the entire Earth!"},
+    {"who": "turtel", "s": 48.0, "text": "Yes, but your next stat is: Times Asked to Slow Down: one thousand, eight hundred."},
+    {"who": "zip", "s": 54.5, "text": "And how many times did I actually slow down?!"},
+    {"who": "turtel", "s": 58.5, "text": "Zero. A mathematically perfect zero percent compliance rate."},
+    {"who": "mango", "s": 63.2, "text": "He didn't even slow down to sleep!"},
+    {"who": "zip", "s": 66.8, "text": "Sleep is for people who don't have three thousand places to be!"},
+
+    {"who": "turtel", "s": 77.5, "text": "Next up: Mango the Monkey's Nutrition and Culinary Habits."},
+    {"who": "mango", "s": 82.2, "text": "I was a model citizen! I ate leafy greens and shared everything!"},
+    {"who": "turtel", "s": 87.5, "text": "According to the tree log, you ate three thousand, four hundred papayas."},
+    {"who": "ellie", "s": 93.0, "text": "Wait, where did you find three thousand papayas?!"},
+    {"who": "turtel", "s": 97.5, "text": "And your most repeated phrase was: It fell directly into my mouth."},
+    {"who": "mango", "s": 103.0, "text": "It was an unusually windy year! Gravity was extremely active!"},
+    {"who": "pip", "s": 108.5, "text": "Windy?! You were caught eating in the pantry at midnight!"},
+
+    {"who": "turtel", "s": 117.0, "text": "Moving to Sound and Vibrations: Ellie and Pip."},
+    {"who": "ellie", "s": 121.5, "text": "Oh dear... please tell me I didn't shake the riverbank too hard."},
+    {"who": "turtel", "s": 127.0, "text": "Ellie, your stomps registered on seismic sensors across three valleys."},
+    {"who": "ellie", "s": 132.5, "text": "I was just doing my morning jungle aerobics!"},
+    {"who": "turtel", "s": 137.0, "text": "And Pip: you squawked one million, two hundred thousand words."},
+    {"who": "pip", "s": 142.5, "text": "That is an insult! I am concise! I am eloquent! I am—"},
+    {"who": "zip", "s": 148.5, "text": "Pip, you're literally proving the stat right now!"},
+
+    {"who": "turtel", "s": 157.0, "text": "And now: Leo the Lion's Majesty Score."},
+    {"who": "leo", "s": 161.2, "text": "Finally, recognition for my untamed monarch elegance."},
+    {"who": "turtel", "s": 166.0, "text": "Hours spent grooming your mane in front of pond reflections: two thousand hours."},
+    {"who": "zip", "s": 172.0, "text": "TWO THOUSAND HOURS?! Bro spent a quarter of the year staring at himself!"},
+    {"who": "leo", "s": 177.5, "text": "Perfection requires dedication, rodent."},
+    {"who": "turtel", "s": 181.5, "text": "However, your Dignity Score dropped ninety percent on August twelfth."},
+    {"who": "leo", "s": 187.0, "text": "We agreed never to speak of the butterfly incident!"},
+
+    {"who": "turtel", "s": 197.0, "text": "And now, the moment you have all been waiting for."},
+    {"who": "turtel", "s": 201.2, "text": "The grand title: Jungle Resident of the Year 2026!"},
+    {"who": "zip", "s": 205.8, "text": "Pick me! I ran forty thousand kilometers!"},
+    {"who": "mango", "s": 210.0, "text": "Pick me! I supported the local fruit economy!"},
+    {"who": "turtel", "s": 214.5, "text": "The calculations are processing... hold on, the projector is sparking!"},
+    {"who": "pip", "s": 220.2, "text": "It's overheating! Too much raw data!"},
+    {"who": "ellie", "s": 224.2, "text": "Everyone stand back! It's going to burst!"},
+    {"who": "turtel", "s": 228.8, "text": "The winner has broken every record in efficiency and energy conservation!"},
+    {"who": "zip", "s": 235.0, "text": "WHO IS IT?!"},
+
+    {"who": "turtel", "s": 248.0, "text": "The 2026 Winner... with eight thousand, seven hundred and sixty hours of sleep..."},
+    {"who": "turtel", "s": 254.5, "text": "SNOOZE THE SLOTH!"},
+    {"who": "mango", "s": 258.0, "text": "HE SLEPT THROUGH THE WHOLE YEAR!"},
+    {"who": "zip", "s": 262.2, "text": "EIGHT THOUSAND HOURS?! That's literally every second of 2026!"},
+    {"who": "ellie", "s": 268.0, "text": "A perfect one hundred percent attendance record in dreamland."},
+    {"who": "turtel", "s": 273.5, "text": "Snooze, come accept your Golden Pillow trophy!"},
+    {"who": "snooze", "s": 279.0, "text": "Did the year start yet?"},
+    {"who": "zip", "s": 283.5, "text": "BRO, THE YEAR IS ALREADY OVER!"},
+    {"who": "turtel", "s": 288.5, "text": "Happy New Year, jungle friends. See you in 2027!"}
+  ],
+  "shortLines": [
+    {"who": "turtel", "s": 2.2, "text": "Snooze, your 2026 Wrapped is in!"},
+    {"who": "zip", "s": 7.5, "text": "Wait... there are only eight thousand, seven hundred and sixty hours in a year!"},
+    {"who": "mango", "s": 16.5, "text": "He literally didn't touch the ground once!"},
+    {"who": "zip", "s": 23.5, "text": "Bro moved four meters in twelve months?!"},
+    {"who": "snooze", "s": 28.5, "text": "Best year ever."}
+  ]
+}

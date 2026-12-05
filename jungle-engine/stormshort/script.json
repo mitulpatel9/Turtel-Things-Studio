@@ -1,0 +1,20 @@
+{
+ "title": "Snooze Sleeps Through the Whole Storm (Short)",
+ "voices": {
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}],
+  "coco": ["en-US-EricNeural", {"rate": "-8%", "pitch": "-6Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["pip", "Snooze! Storm! Wake up!", 0.4],
+   ["zip", "SNOOZE! LIGHTNING!", 6.0],
+   ["mango", "The water's at his toes!", 12.6],
+   ["coco", "Should I... wake him?", 19.0],
+   ["pip", "We tried EVERYTHING.", 23.6],
+   ["snooze", "Huh. What a... quiet... night.", 29.0]
+  ]}
+ ]
+}

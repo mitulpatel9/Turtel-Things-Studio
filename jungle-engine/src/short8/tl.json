@@ -1,0 +1,487 @@
+{
+  "duration": 28.5,
+  "lines": [
+    {
+      "who": "turtel",
+      "text": "Things in the jungle that just make sense.",
+      "s": 0.3,
+      "e": 2.58
+    },
+    {
+      "who": "turtel",
+      "text": "Part one: The express commute.",
+      "s": 2.8,
+      "e": 4.773
+    },
+    {
+      "who": "snooze",
+      "text": "I'm speeding...",
+      "s": 5,
+      "e": 6.739
+    },
+    {
+      "who": "turtel",
+      "text": "Part two: Mango's lost and found.",
+      "s": 7.4,
+      "e": 10.012
+    },
+    {
+      "who": "mango",
+      "text": "It's not stealing if I return it in forty years.",
+      "s": 9.8,
+      "e": 12.368
+    },
+    {
+      "who": "turtel",
+      "text": "Part three: How we go to sleep.",
+      "s": 13.5,
+      "e": 15.64
+    },
+    {
+      "who": "zip",
+      "text": "I am relaxing! THIS IS HOW I RELAX!",
+      "s": 15.8,
+      "e": 19.125
+    },
+    {
+      "who": "turtel",
+      "text": "And four: Handling daily stress.",
+      "s": 19.5,
+      "e": 21.934
+    },
+    {
+      "who": "turtel",
+      "text": "Come back on Monday.",
+      "s": 22.8,
+      "e": 23.893
+    },
+    {
+      "who": "turtel",
+      "text": "Follow for more jungle logic.",
+      "s": 25.2,
+      "e": 26.983
+    }
+  ],
+  "words": [
+    {
+      "w": "Things",
+      "n": "things",
+      "who": "turtel",
+      "s": 0.46,
+      "e": 0.686
+    },
+    {
+      "w": "in",
+      "n": "in",
+      "who": "turtel",
+      "s": 0.699,
+      "e": 0.765
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "turtel",
+      "s": 0.779,
+      "e": 0.858
+    },
+    {
+      "w": "jungle",
+      "n": "jungle",
+      "who": "turtel",
+      "s": 0.872,
+      "e": 1.271
+    },
+    {
+      "w": "that",
+      "n": "that",
+      "who": "turtel",
+      "s": 1.337,
+      "e": 1.47
+    },
+    {
+      "w": "just",
+      "n": "just",
+      "who": "turtel",
+      "s": 1.484,
+      "e": 1.683
+    },
+    {
+      "w": "make",
+      "n": "make",
+      "who": "turtel",
+      "s": 1.696,
+      "e": 1.869
+    },
+    {
+      "w": "sense",
+      "n": "sense",
+      "who": "turtel",
+      "s": 1.882,
+      "e": 2.481
+    },
+    {
+      "w": "Part",
+      "n": "part",
+      "who": "turtel",
+      "s": 2.92,
+      "e": 3.119
+    },
+    {
+      "w": "one",
+      "n": "one",
+      "who": "turtel",
+      "s": 3.132,
+      "e": 3.372
+    },
+    {
+      "w": "The",
+      "n": "the",
+      "who": "turtel",
+      "s": 3.704,
+      "e": 3.784
+    },
+    {
+      "w": "express",
+      "n": "express",
+      "who": "turtel",
+      "s": 3.797,
+      "e": 4.236
+    },
+    {
+      "w": "commute",
+      "n": "commute",
+      "who": "turtel",
+      "s": 4.249,
+      "e": 4.662
+    },
+    {
+      "w": "I'm",
+      "n": "im",
+      "who": "snooze",
+      "s": 5.136,
+      "e": 5.61
+    },
+    {
+      "w": "speeding",
+      "n": "speeding",
+      "who": "snooze",
+      "s": 5.653,
+      "e": 6.602
+    },
+    {
+      "w": "Part",
+      "n": "part",
+      "who": "turtel",
+      "s": 7.52,
+      "e": 7.719
+    },
+    {
+      "w": "two",
+      "n": "two",
+      "who": "turtel",
+      "s": 7.732,
+      "e": 8.012
+    },
+    {
+      "w": "Mango's",
+      "n": "mangos",
+      "who": "turtel",
+      "s": 8.451,
+      "e": 8.849
+    },
+    {
+      "w": "lost",
+      "n": "lost",
+      "who": "turtel",
+      "s": 8.863,
+      "e": 9.302
+    },
+    {
+      "w": "and",
+      "n": "and",
+      "who": "turtel",
+      "s": 9.315,
+      "e": 9.395
+    },
+    {
+      "w": "found",
+      "n": "found",
+      "who": "turtel",
+      "s": 9.408,
+      "e": 9.9
+    },
+    {
+      "w": "It's",
+      "n": "its",
+      "who": "mango",
+      "s": 9.895,
+      "e": 10.1
+    },
+    {
+      "w": "not",
+      "n": "not",
+      "who": "mango",
+      "s": 10.111,
+      "e": 10.27
+    },
+    {
+      "w": "stealing",
+      "n": "stealing",
+      "who": "mango",
+      "s": 10.282,
+      "e": 10.668
+    },
+    {
+      "w": "if",
+      "n": "if",
+      "who": "mango",
+      "s": 10.691,
+      "e": 10.793
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "mango",
+      "s": 10.816,
+      "e": 10.907
+    },
+    {
+      "w": "return",
+      "n": "return",
+      "who": "mango",
+      "s": 10.93,
+      "e": 11.293
+    },
+    {
+      "w": "it",
+      "n": "it",
+      "who": "mango",
+      "s": 11.316,
+      "e": 11.407
+    },
+    {
+      "w": "in",
+      "n": "in",
+      "who": "mango",
+      "s": 11.43,
+      "e": 11.52
+    },
+    {
+      "w": "forty",
+      "n": "forty",
+      "who": "mango",
+      "s": 11.532,
+      "e": 11.839
+    },
+    {
+      "w": "years",
+      "n": "years",
+      "who": "mango",
+      "s": 11.861,
+      "e": 12.282
+    },
+    {
+      "w": "Part",
+      "n": "part",
+      "who": "turtel",
+      "s": 13.62,
+      "e": 13.819
+    },
+    {
+      "w": "three",
+      "n": "three",
+      "who": "turtel",
+      "s": 13.832,
+      "e": 14.218
+    },
+    {
+      "w": "How",
+      "n": "how",
+      "who": "turtel",
+      "s": 14.644,
+      "e": 14.75
+    },
+    {
+      "w": "we",
+      "n": "we",
+      "who": "turtel",
+      "s": 14.763,
+      "e": 14.856
+    },
+    {
+      "w": "go",
+      "n": "go",
+      "who": "turtel",
+      "s": 14.87,
+      "e": 15.003
+    },
+    {
+      "w": "to",
+      "n": "to",
+      "who": "turtel",
+      "s": 15.016,
+      "e": 15.082
+    },
+    {
+      "w": "sleep",
+      "n": "sleep",
+      "who": "turtel",
+      "s": 15.096,
+      "e": 15.521
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "zip",
+      "s": 15.892,
+      "e": 16.058
+    },
+    {
+      "w": "am",
+      "n": "am",
+      "who": "zip",
+      "s": 16.069,
+      "e": 16.235
+    },
+    {
+      "w": "relaxing",
+      "n": "relaxing",
+      "who": "zip",
+      "s": 16.246,
+      "e": 16.933
+    },
+    {
+      "w": "THIS",
+      "n": "this",
+      "who": "zip",
+      "s": 17.644,
+      "e": 17.883
+    },
+    {
+      "w": "IS",
+      "n": "is",
+      "who": "zip",
+      "s": 17.894,
+      "e": 18.029
+    },
+    {
+      "w": "HOW",
+      "n": "how",
+      "who": "zip",
+      "s": 18.04,
+      "e": 18.258
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "zip",
+      "s": 18.269,
+      "e": 18.394
+    },
+    {
+      "w": "RELAX",
+      "n": "relax",
+      "who": "zip",
+      "s": 18.404,
+      "e": 19.029
+    },
+    {
+      "w": "And",
+      "n": "and",
+      "who": "turtel",
+      "s": 19.606,
+      "e": 19.713
+    },
+    {
+      "w": "four",
+      "n": "four",
+      "who": "turtel",
+      "s": 19.726,
+      "e": 20.152
+    },
+    {
+      "w": "Handling",
+      "n": "handling",
+      "who": "turtel",
+      "s": 20.604,
+      "e": 20.896
+    },
+    {
+      "w": "daily",
+      "n": "daily",
+      "who": "turtel",
+      "s": 20.91,
+      "e": 21.215
+    },
+    {
+      "w": "stress",
+      "n": "stress",
+      "who": "turtel",
+      "s": 21.229,
+      "e": 21.827
+    },
+    {
+      "w": "Come",
+      "n": "come",
+      "who": "turtel",
+      "s": 22.906,
+      "e": 23.013
+    },
+    {
+      "w": "back",
+      "n": "back",
+      "who": "turtel",
+      "s": 23.026,
+      "e": 23.252
+    },
+    {
+      "w": "on",
+      "n": "on",
+      "who": "turtel",
+      "s": 23.265,
+      "e": 23.358
+    },
+    {
+      "w": "Monday",
+      "n": "monday",
+      "who": "turtel",
+      "s": 23.372,
+      "e": 23.744
+    },
+    {
+      "w": "Follow",
+      "n": "follow",
+      "who": "turtel",
+      "s": 25.346,
+      "e": 25.572
+    },
+    {
+      "w": "for",
+      "n": "for",
+      "who": "turtel",
+      "s": 25.586,
+      "e": 25.745
+    },
+    {
+      "w": "more",
+      "n": "more",
+      "who": "turtel",
+      "s": 25.758,
+      "e": 26.038
+    },
+    {
+      "w": "jungle",
+      "n": "jungle",
+      "who": "turtel",
+      "s": 26.051,
+      "e": 26.37
+    },
+    {
+      "w": "logic",
+      "n": "logic",
+      "who": "turtel",
+      "s": 26.383,
+      "e": 26.876
+    }
+  ]
+}

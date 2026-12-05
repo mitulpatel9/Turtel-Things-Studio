@@ -1,0 +1,29 @@
+{
+ "title": "POV: An Elephant Trying to Be Quiet (Short)",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}],
+  "leo": ["en-US-ChristopherNeural", {"rate": "-4%", "pitch": "-2Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["ellie", "Shhh. I'm being so quiet.", 1.4],
+   ["zip", "You are NOT.", 5.4],
+   ["ellie", "Quietest elephant ever.", 8.2],
+   ["pip", "Leo's waking up!", 12.2],
+   ["leo", "Who's there?", 14.4],
+   ["ellie", "Just a tree.", 16.2],
+   ["leo", "Trees don't carry cake.", 18.2],
+   ["ellie", "This one does.", 20.6],
+   ["leo", "Fair.", 22.4],
+   ["zip", "She made it!", 28.4],
+   ["ellie", "Told you. Silent.", 29.4],
+   ["leo", "Okay, WHO is stomping?!", 33.8],
+   ["ellie", "Shhh.", 36.4]
+  ]}
+ ]
+}

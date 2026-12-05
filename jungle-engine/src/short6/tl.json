@@ -1,0 +1,337 @@
+{
+  "duration": 28.5,
+  "lines": [
+    {
+      "who": "leo",
+      "text": "Rooooar! Behold, the king of the mountain!",
+      "s": 0.4,
+      "e": 3.939
+    },
+    {
+      "who": "leo",
+      "text": "A butterfly? Ha! What's it gonna do, tickle me?",
+      "s": 4.3,
+      "e": 9.266
+    },
+    {
+      "who": "leo",
+      "text": "Wait—stay back! BACK UP! BACK OFF!",
+      "s": 9.8,
+      "e": 14.697
+    },
+    {
+      "who": "leo",
+      "text": "I am NOT hiding! This is tactical positioning!",
+      "s": 15.2,
+      "e": 19.114
+    },
+    {
+      "who": "leo",
+      "text": "Wait... it's... so tiny and warm...",
+      "s": 20,
+      "e": 22.82
+    },
+    {
+      "who": "leo",
+      "text": "I meant to do that.",
+      "s": 25,
+      "e": 26.233
+    }
+  ],
+  "words": [
+    {
+      "w": "Rooooar",
+      "n": "rooooar",
+      "who": "leo",
+      "s": 0.502,
+      "e": 1.088
+    },
+    {
+      "w": "Behold",
+      "n": "behold",
+      "who": "leo",
+      "s": 1.976,
+      "e": 2.47
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "leo",
+      "s": 2.666,
+      "e": 2.783
+    },
+    {
+      "w": "king",
+      "n": "king",
+      "who": "leo",
+      "s": 2.796,
+      "e": 3.082
+    },
+    {
+      "w": "of",
+      "n": "of",
+      "who": "leo",
+      "s": 3.095,
+      "e": 3.186
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "leo",
+      "s": 3.2,
+      "e": 3.265
+    },
+    {
+      "w": "mountain",
+      "n": "mountain",
+      "who": "leo",
+      "s": 3.278,
+      "e": 3.864
+    },
+    {
+      "w": "A",
+      "n": "a",
+      "who": "leo",
+      "s": 4.402,
+      "e": 4.519
+    },
+    {
+      "w": "butterfly",
+      "n": "butterfly",
+      "who": "leo",
+      "s": 4.532,
+      "e": 5.248
+    },
+    {
+      "w": "Ha",
+      "n": "ha",
+      "who": "leo",
+      "s": 6.149,
+      "e": 6.631
+    },
+    {
+      "w": "What's",
+      "n": "whats",
+      "who": "leo",
+      "s": 7.516,
+      "e": 7.764
+    },
+    {
+      "w": "it",
+      "n": "it",
+      "who": "leo",
+      "s": 7.777,
+      "e": 7.868
+    },
+    {
+      "w": "gonna",
+      "n": "gonna",
+      "who": "leo",
+      "s": 7.881,
+      "e": 8.102
+    },
+    {
+      "w": "do",
+      "n": "do",
+      "who": "leo",
+      "s": 8.115,
+      "e": 8.402
+    },
+    {
+      "w": "tickle",
+      "n": "tickle",
+      "who": "leo",
+      "s": 8.636,
+      "e": 8.922
+    },
+    {
+      "w": "me",
+      "n": "me",
+      "who": "leo",
+      "s": 8.935,
+      "e": 9.196
+    },
+    {
+      "w": "Wait",
+      "n": "wait",
+      "who": "leo",
+      "s": 9.902,
+      "e": 10.28
+    },
+    {
+      "w": "stay",
+      "n": "stay",
+      "who": "leo",
+      "s": 10.501,
+      "e": 10.827
+    },
+    {
+      "w": "back",
+      "n": "back",
+      "who": "leo",
+      "s": 10.84,
+      "e": 11.36
+    },
+    {
+      "w": "BACK",
+      "n": "back",
+      "who": "leo",
+      "s": 12.261,
+      "e": 12.573
+    },
+    {
+      "w": "UP",
+      "n": "up",
+      "who": "leo",
+      "s": 12.586,
+      "e": 12.899
+    },
+    {
+      "w": "BACK",
+      "n": "back",
+      "who": "leo",
+      "s": 13.797,
+      "e": 14.11
+    },
+    {
+      "w": "OFF",
+      "n": "off",
+      "who": "leo",
+      "s": 14.123,
+      "e": 14.618
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "leo",
+      "s": 15.302,
+      "e": 15.497
+    },
+    {
+      "w": "am",
+      "n": "am",
+      "who": "leo",
+      "s": 15.51,
+      "e": 15.641
+    },
+    {
+      "w": "NOT",
+      "n": "not",
+      "who": "leo",
+      "s": 15.654,
+      "e": 15.888
+    },
+    {
+      "w": "hiding",
+      "n": "hiding",
+      "who": "leo",
+      "s": 15.901,
+      "e": 16.461
+    },
+    {
+      "w": "This",
+      "n": "this",
+      "who": "leo",
+      "s": 17.361,
+      "e": 17.635
+    },
+    {
+      "w": "is",
+      "n": "is",
+      "who": "leo",
+      "s": 17.648,
+      "e": 17.791
+    },
+    {
+      "w": "tactical",
+      "n": "tactical",
+      "who": "leo",
+      "s": 17.804,
+      "e": 18.325
+    },
+    {
+      "w": "positioning",
+      "n": "positioning",
+      "who": "leo",
+      "s": 18.338,
+      "e": 19.054
+    },
+    {
+      "w": "Wait",
+      "n": "wait",
+      "who": "leo",
+      "s": 20.102,
+      "e": 20.532
+    },
+    {
+      "w": "it's",
+      "n": "its",
+      "who": "leo",
+      "s": 20.805,
+      "e": 21.118
+    },
+    {
+      "w": "so",
+      "n": "so",
+      "who": "leo",
+      "s": 21.352,
+      "e": 21.573
+    },
+    {
+      "w": "tiny",
+      "n": "tiny",
+      "who": "leo",
+      "s": 21.586,
+      "e": 22.055
+    },
+    {
+      "w": "and",
+      "n": "and",
+      "who": "leo",
+      "s": 22.068,
+      "e": 22.198
+    },
+    {
+      "w": "warm",
+      "n": "warm",
+      "who": "leo",
+      "s": 22.211,
+      "e": 22.706
+    },
+    {
+      "w": "I",
+      "n": "i",
+      "who": "leo",
+      "s": 25.102,
+      "e": 25.232
+    },
+    {
+      "w": "meant",
+      "n": "meant",
+      "who": "leo",
+      "s": 25.245,
+      "e": 25.48
+    },
+    {
+      "w": "to",
+      "n": "to",
+      "who": "leo",
+      "s": 25.493,
+      "e": 25.571
+    },
+    {
+      "w": "do",
+      "n": "do",
+      "who": "leo",
+      "s": 25.584,
+      "e": 25.766
+    },
+    {
+      "w": "that",
+      "n": "that",
+      "who": "leo",
+      "s": 25.779,
+      "e": 26.183
+    }
+  ]
+}

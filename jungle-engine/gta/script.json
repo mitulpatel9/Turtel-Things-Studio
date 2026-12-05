@@ -1,0 +1,81 @@
+{
+  "title": "Turtel Gets Sucked Into GTA 6?! (Animated Parody)",
+  "voices": {
+    "turtel": ["en-US-AndrewNeural", {"rate": "-4%", "pitch": "-2Hz"}],
+    "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+    "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+    "pip": ["en-GB-MaisieNeural", {"rate": "+20%", "pitch": "+12Hz"}],
+    "ellie": ["en-US-JennyNeural", {"rate": "-14%", "pitch": "-8Hz"}],
+    "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}],
+    "boss": ["en-US-ChristopherNeural", {"rate": "+4%", "pitch": "-12Hz"}],
+    "croc": ["en-GB-ThomasNeural", {"rate": "-4%", "pitch": "-10Hz"}],
+    "goon": ["en-US-RogerNeural", {"rate": "+10%", "pitch": "+4Hz"}]
+  },
+  "scenes": [
+    {"id": "hook", "dur": 12, "lines": [
+      ["turtel", "Yep. That's me. You're probably wondering how a slow little turtle ended up here. Let's rewind.", 4.6]
+    ]},
+    {"id": "walk", "dur": 23, "lines": [
+      ["pip", "It's out! It's finally out! The biggest game of the year!", 2.6],
+      ["zip", "Turtel has the best computer in the jungle. Gaming night!", 8.4],
+      ["mango", "I brought snacks! Well... I borrowed snacks.", 13.8],
+      ["ellie", "Slow down, everyone. The game isn't going anywhere.", 18.2]
+    ]},
+    {"id": "boot", "dur": 20, "lines": [
+      ["turtel", "Okay everyone, sit down. Loading... loading...", 1.4],
+      ["snooze", "Even I... am faster... than this.", 7.6],
+      ["zip", "It's starting! It's starting!", 15.2]
+    ]},
+    {"id": "sucked", "dur": 15, "lines": [
+      ["turtel", "Uh... why is the screen so bright?", 1.6],
+      ["zip", "Whoaaaaa!", 6.2],
+      ["mango", "Whoaaaaa!", 6.5]
+    ]},
+    {"id": "welcome", "dur": 25, "lines": [
+      ["pip", "Where are we?!", 2.6],
+      ["turtel", "Guys... I think we're inside the game.", 5.2],
+      ["turtel", "Okay... I could get used to this.", 20.0]
+    ]},
+    {"id": "kidnap", "dur": 20, "lines": [
+      ["mango", "Hey! Let go of me!", 3.6],
+      ["zip", "Turtel! Help!", 6.0],
+      ["boss", "Want your friends back, shell boy? Come and find us at the old warehouse. Ha ha ha!", 9.6]
+    ]},
+    {"id": "car", "dur": 35, "lines": [
+      ["turtel", "I need a car. Fast.", 2.4],
+      ["croc", "Hey! That's my car!", 9.4],
+      ["turtel", "Sorry! Emergency! I'll bring it back!", 12.0],
+      ["turtel", "Hold on, friends. I'm coming!", 24.5]
+    ]},
+    {"id": "fight", "dur": 65, "lines": [
+      ["goon", "There he is! Get him!", 3.0],
+      ["turtel", "Shell spin!", 12.0],
+      ["goon", "Ow! My tail!", 16.5],
+      ["turtel", "Not today.", 27.0],
+      ["boss", "You're just a slow little turtle!", 38.0],
+      ["turtel", "Exactly. Slow and steady... wins the fight.", 43.5]
+    ]},
+    {"id": "rescue", "dur": 20, "lines": [
+      ["ellie", "Turtel! You came for us!", 3.6],
+      ["zip", "You were FAST! Since when are you fast?!", 8.4],
+      ["turtel", "Since my friends needed me.", 13.6]
+    ]},
+    {"id": "party", "dur": 30, "lines": [
+      ["pip", "Best. Mission. Ever!", 3.0],
+      ["ellie", "I always wanted to be a DJ!", 8.6],
+      ["snooze", "This float... is perfect.", 14.0],
+      ["mango", "Ooh... what does this button do?", 23.4]
+    ]},
+    {"id": "glitch", "dur": 15, "lines": [
+      ["turtel", "Mango, NO!", 0.6],
+      ["mango", "Oops.", 10.4]
+    ]},
+    {"id": "celebrate", "dur": 20, "lines": [
+      ["zip", "We're home!", 1.2],
+      ["ellie", "Three cheers for Turtel!", 4.6],
+      ["turtel", "Same time next week?", 13.0],
+      ["zip", "YES!", 15.4],
+      ["mango", "YES!", 15.5]
+    ]}
+  ]
+}

@@ -1,0 +1,311 @@
+{
+ "title": "The Jungle Snack Games",
+ "voices": {
+  "turtel": [
+   "en-US-AndrewNeural",
+   {
+    "rate": "-4%",
+    "pitch": "-2Hz"
+   }
+  ],
+  "zip": [
+   "en-US-AnaNeural",
+   {
+    "rate": "+18%",
+    "pitch": "+6Hz"
+   }
+  ],
+  "mango": [
+   "en-US-GuyNeural",
+   {
+    "rate": "+10%",
+    "pitch": "+14Hz"
+   }
+  ],
+  "pip": [
+   "en-GB-MaisieNeural",
+   {
+    "rate": "+22%",
+    "pitch": "+12Hz"
+   }
+  ],
+  "ellie": [
+   "en-US-JennyNeural",
+   {
+    "rate": "-10%",
+    "pitch": "-8Hz"
+   }
+  ],
+  "snooze": [
+   "en-US-GuyNeural",
+   {
+    "rate": "-42%",
+    "pitch": "-14Hz"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "dur": 12,
+   "lines": [
+    [
+     "zip",
+     "The LAST mango?!",
+     3.4
+    ],
+    [
+     "ellie",
+     "STOP!",
+     8.6
+    ]
+   ]
+  },
+  {
+   "id": "rules",
+   "dur": 20,
+   "lines": [
+    [
+     "ellie",
+     "One golden mango. Four challenges. Whoever wins... eats it.",
+     0.8
+    ],
+    [
+     "zip",
+     "Easy. I'm the fastest.",
+     7.6
+    ],
+    [
+     "mango",
+     "And I'm the snackiest!",
+     10.2
+    ],
+    [
+     "pip",
+     "And I'll do the commentary!",
+     11.8
+    ],
+    [
+     "turtel",
+     "Or... we could just share it?",
+     13.6
+    ],
+    [
+     "zip",
+     "NO!",
+     16.6
+    ],
+    [
+     "mango",
+     "NO!",
+     16.7
+    ],
+    [
+     "pip",
+     "NO!",
+     16.8
+    ]
+   ]
+  },
+  {
+   "id": "race",
+   "dur": 40,
+   "lines": [
+    [
+     "ellie",
+     "Challenge one. The sack race!",
+     0.8
+    ],
+    [
+     "pip",
+     "And they're OFF!",
+     4.4
+    ],
+    [
+     "zip",
+     "See ya, slowpokes!",
+     7.6
+    ],
+    [
+     "zip",
+     "Whoa, whoa, WHOA!",
+     16.2
+    ],
+    [
+     "mango",
+     "Shortcut!",
+     22.6
+    ],
+    [
+     "pip",
+     "Mango wins! Is that even allowed?",
+     28.6
+    ],
+    [
+     "ellie",
+     "Technically... yes.",
+     33.6
+    ]
+   ]
+  },
+  {
+   "id": "climb",
+   "dur": 36,
+   "lines": [
+    [
+     "ellie",
+     "Challenge two. Climb the tree, and grab the flag!",
+     0.8
+    ],
+    [
+     "zip",
+     "How do you even climb?!",
+     9
+    ],
+    [
+     "mango",
+     "Too easy!",
+     13.6
+    ],
+    [
+     "mango",
+     "Wait... who put a banana peel up here?!",
+     19.2
+    ],
+    [
+     "pip",
+     "I'll just... fly.",
+     25.4
+    ],
+    [
+     "zip",
+     "That's CHEATING!",
+     30.2
+    ]
+   ]
+  },
+  {
+   "id": "stare",
+   "dur": 32,
+   "lines": [
+    [
+     "ellie",
+     "Challenge three. A staring contest. No blinking!",
+     0.8
+    ],
+    [
+     "zip",
+     "I can't! My eyes are so DRY!",
+     10.4
+    ],
+    [
+     "mango",
+     "Ha ha! Stop looking at me!",
+     15.4
+    ],
+    [
+     "pip",
+     "Ow, ow, ow!",
+     20.6
+    ],
+    [
+     "ellie",
+     "And the winner is... Snooze?!",
+     24
+    ],
+    [
+     "snooze",
+     "Huh? Did I miss something?",
+     27.4
+    ]
+   ]
+  },
+  {
+   "id": "rope",
+   "dur": 60,
+   "lines": [
+    [
+     "ellie",
+     "Final challenge! Cross the river. First one to the golden mango... wins it all!",
+     0.8
+    ],
+    [
+     "zip",
+     "Speed run!",
+     8.2
+    ],
+    [
+     "mango",
+     "Watch the pro!",
+     17
+    ],
+    [
+     "pip",
+     "Wings, baby!",
+     25.6
+    ],
+    [
+     "ellie",
+     "No flying this time, Pip!",
+     28.4
+    ],
+    [
+     "turtel",
+     "Slow... and steady.",
+     37.6
+    ],
+    [
+     "zip",
+     "Ooooh!",
+     45.4
+    ],
+    [
+     "mango",
+     "Ooooh!",
+     45.5
+    ],
+    [
+     "pip",
+     "TURTEL WINS!",
+     55.6
+    ]
+   ]
+  },
+  {
+   "id": "share",
+   "dur": 40,
+   "lines": [
+    [
+     "turtel",
+     "Hmm... six pieces. One for everyone.",
+     2.6
+    ],
+    [
+     "zip",
+     "Turtel!",
+     10.2
+    ],
+    [
+     "ellie",
+     "Now THAT is how you really win.",
+     13.6
+    ],
+    [
+     "mango",
+     "Uh... guys? I may have... found more.",
+     19.4
+    ],
+    [
+     "zip",
+     "MANGO!",
+     26.6
+    ],
+    [
+     "turtel",
+     "Same time next week? Subscribe!",
+     34
+    ]
+   ]
+  }
+ ]
+}

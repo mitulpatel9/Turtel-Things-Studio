@@ -1,0 +1,307 @@
+[
+ {
+  "id": "1",
+  "who": "mango",
+  "text": "A CAT? In the WATER?!"
+ },
+ {
+  "id": "2",
+  "who": "zip",
+  "text": "Cats hate water!"
+ },
+ {
+  "id": "3",
+  "who": "jaya",
+  "text": "Not THIS cat."
+ },
+ {
+  "id": "4",
+  "who": "turtel",
+  "text": "Tomorrow is the big pool party at the pond!"
+ },
+ {
+  "id": "5",
+  "who": "ellie",
+  "text": "I'm bringing my trunk. It's a water slide!"
+ },
+ {
+  "id": "6",
+  "who": "mango",
+  "text": "I'm doing a cannonball!"
+ },
+ {
+  "id": "7",
+  "who": "pip",
+  "text": "Zip, what are you doing?"
+ },
+ {
+  "id": "8",
+  "who": "zip",
+  "text": "Me? Oh... I'll be... busy."
+ },
+ {
+  "id": "9",
+  "who": "turtel",
+  "text": "Zip. You can't swim, can you?"
+ },
+ {
+  "id": "10",
+  "who": "zip",
+  "text": "I can run REALLY fast next to the water."
+ },
+ {
+  "id": "11",
+  "who": "jaya",
+  "text": "Hey. I'm Jaya. I'm new here."
+ },
+ {
+  "id": "12",
+  "who": "pip",
+  "text": "Actually, jaguars are great swimmers!"
+ },
+ {
+  "id": "13",
+  "who": "mango",
+  "text": "Pip! You promised!"
+ },
+ {
+  "id": "14",
+  "who": "pip",
+  "text": "But it's TRUE this time!"
+ },
+ {
+  "id": "15",
+  "who": "jaya",
+  "text": "She's right. Unlike most big cats, jaguars love the water."
+ },
+ {
+  "id": "16",
+  "who": "jaya",
+  "text": "I could teach you, Zip."
+ },
+ {
+  "id": "17",
+  "who": "zip",
+  "text": "Teach ME? I don't need lessons!"
+ },
+ {
+  "id": "18",
+  "who": "zip",
+  "text": "Okay, I need lessons."
+ },
+ {
+  "id": "19",
+  "who": "jaya",
+  "text": "Lesson one. Floaties!"
+ },
+ {
+  "id": "20",
+  "who": "zip",
+  "text": "I'm floating! I'm floating!"
+ },
+ {
+  "id": "21",
+  "who": "pip",
+  "text": "You're also floating AWAY."
+ },
+ {
+  "id": "22",
+  "who": "zip",
+  "text": "Help! Turtel!"
+ },
+ {
+  "id": "23",
+  "who": "mango",
+  "text": "Don't worry! CANNONBALL!"
+ },
+ {
+  "id": "24",
+  "who": "ellie",
+  "text": "Mango! That's the opposite of help!"
+ },
+ {
+  "id": "25",
+  "who": "jaya",
+  "text": "Okay. Lesson one... was a lot."
+ },
+ {
+  "id": "26",
+  "who": "jaya",
+  "text": "Lesson two. Paddle your paws. Like this."
+ },
+ {
+  "id": "27",
+  "who": "zip",
+  "text": "Paddle, paddle, paddle!"
+ },
+ {
+  "id": "28",
+  "who": "jaya",
+  "text": "Great! Now try it in the water."
+ },
+ {
+  "id": "29",
+  "who": "zip",
+  "text": "Paddle, paddle, glub glub glub!"
+ },
+ {
+  "id": "30",
+  "who": "coco",
+  "text": "Um... hi. Need a lift?"
+ },
+ {
+  "id": "31",
+  "who": "jaya",
+  "text": "Whoa. Cool. Nice teeth."
+ },
+ {
+  "id": "32",
+  "who": "coco",
+  "text": "Nobody ever says that."
+ },
+ {
+  "id": "33",
+  "who": "zip",
+  "text": "Can we focus on ME, please?"
+ },
+ {
+  "id": "34",
+  "who": "ellie",
+  "text": "Here! A tiny pool, just for you!"
+ },
+ {
+  "id": "35",
+  "who": "zip",
+  "text": "It's only up to my knees."
+ },
+ {
+  "id": "36",
+  "who": "zip",
+  "text": "Still scary!"
+ },
+ {
+  "id": "37",
+  "who": "mango",
+  "text": "Look at Snooze. He's floating."
+ },
+ {
+  "id": "38",
+  "who": "pip",
+  "text": "He's asleep! He's floating while ASLEEP!"
+ },
+ {
+  "id": "39",
+  "who": "zip",
+  "text": "Even Snooze can do it?!"
+ },
+ {
+  "id": "40",
+  "who": "zip",
+  "text": "I'm the fastest in the jungle."
+ },
+ {
+  "id": "41",
+  "who": "zip",
+  "text": "But in the water, I'm the worst."
+ },
+ {
+  "id": "42",
+  "who": "zip",
+  "text": "Just skip the party without me."
+ },
+ {
+  "id": "43",
+  "who": "jaya",
+  "text": "Hey. Can I tell you a secret?"
+ },
+ {
+  "id": "44",
+  "who": "jaya",
+  "text": "My first time, I sank like a rock."
+ },
+ {
+  "id": "45",
+  "who": "zip",
+  "text": "You? Really?"
+ },
+ {
+  "id": "46",
+  "who": "jaya",
+  "text": "In the water, you don't need fast. You need calm."
+ },
+ {
+  "id": "47",
+  "who": "turtel",
+  "text": "Slow and steady. Trust me on this one."
+ },
+ {
+  "id": "48",
+  "who": "jaya",
+  "text": "Breathe. Lie back. Let the water hold you."
+ },
+ {
+  "id": "49",
+  "who": "zip",
+  "text": "It's... holding me."
+ },
+ {
+  "id": "50",
+  "who": "jaya",
+  "text": "Now kick. Slowly."
+ },
+ {
+  "id": "51",
+  "who": "zip",
+  "text": "I'm swimming! Slowly! I'm swimming slowly!"
+ },
+ {
+  "id": "52",
+  "who": "pip",
+  "text": "Welcome to the pool party!"
+ },
+ {
+  "id": "53",
+  "who": "mango",
+  "text": "CANNONBALL! Again!"
+ },
+ {
+  "id": "54",
+  "who": "ellie",
+  "text": "Water slide, open!"
+ },
+ {
+  "id": "55",
+  "who": "zip",
+  "text": "Look, everyone! I'm swimming!"
+ },
+ {
+  "id": "56",
+  "who": "turtel",
+  "text": "Nice and calm, Zip."
+ },
+ {
+  "id": "57",
+  "who": "coco",
+  "text": "Jaya, will you stay in the jungle?"
+ },
+ {
+  "id": "58",
+  "who": "jaya",
+  "text": "With a pond like this? Totally."
+ },
+ {
+  "id": "59",
+  "who": "zip",
+  "text": "Now watch my SUPER fast swim!"
+ },
+ {
+  "id": "60",
+  "who": "pip",
+  "text": "Oh no."
+ },
+ {
+  "id": "61",
+  "who": "jaya",
+  "text": "Okay. He's a speedboat now."
+ }
+]

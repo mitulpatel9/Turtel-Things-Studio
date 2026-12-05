@@ -1,0 +1,119 @@
+{
+  "title": "The Jungle Swimming Race",
+  "voices": {
+    "turtel": ["en-US-AndrewNeural", {"rate": "-4%", "pitch": "-2Hz"}],
+    "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+    "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+    "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+    "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+    "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "dur": 25,
+      "lines": [
+        ["turtel", "Welcome, jungle athletes, to the Great River Swimming Race!", 1.2],
+        ["zip", "My back legs are basically outboard motors. Victory is mine!", 7.5],
+        ["mango", "Monkeys invented the backstroke, Zip! Prepare to eat my splash!", 14.0]
+      ]
+    },
+    {
+      "id": "rules",
+      "dur": 20,
+      "lines": [
+        ["turtel", "The course: from Big Rock, around Lilypad Bend, to Palm Dock.", 1.2],
+        ["ellie", "Winner gets the Golden Coconut! No biting, no pulling tails!", 8.0],
+        ["snooze", "I... shall... watch... from... this... warm... rock...", 14.0]
+      ]
+    },
+    {
+      "id": "start",
+      "dur": 25,
+      "lines": [
+        ["turtel", "Racers to your marks! Three... two... one...", 1.2],
+        ["ellie", "GO!", 6.5],
+        ["zip", "Eat my bubbles, monkey!", 11.0],
+        ["snooze", "Whoa... big... wave...", 16.0]
+      ]
+    },
+    {
+      "id": "zippanic",
+      "dur": 25,
+      "lines": [
+        ["zip", "COLD! COLD! THE RIVER IS LIQUID ICE!", 1.5],
+        ["pip", "Zip is using the frantic windmill technique! It's ninety percent panic!", 7.5],
+        ["zip", "My ears are acting like water parachutes!", 16.0]
+      ]
+    },
+    {
+      "id": "mangovines",
+      "dur": 30,
+      "lines": [
+        ["mango", "Work smarter, not wetter! Why swim when you can swing?!", 1.5],
+        ["mango", "Tarzan has nothing on me! See you at the finish line, sucker!", 9.0],
+        ["mango", "Wait... this isn't a vine... IT'S A MOSS ROPE!", 18.0],
+        ["pip", "Ooh! A textbook belly flop onto a lilypad! Ten out of ten!", 23.5]
+      ]
+    },
+    {
+      "id": "turtelglide",
+      "dur": 25,
+      "lines": [
+        ["turtel", "Nice afternoon for a gentle paddle, gentlemen.", 1.5],
+        ["zip", "Turtel! You're floating backwards with a coconut drink?!", 8.0],
+        ["turtel", "Hydrodynamics, Zip. Work with the river, not against it.", 14.5]
+      ]
+    },
+    {
+      "id": "underwater",
+      "dur": 30,
+      "lines": [
+        ["pip", "Meanwhile, beneath the surface... a mysterious creature prowls!", 1.5],
+        ["snooze", "Very... peaceful... down... here...", 10.0],
+        ["snooze", "Hello... tiny... blue... fish...", 19.0]
+      ]
+    },
+    {
+      "id": "rapids",
+      "dur": 30,
+      "lines": [
+        ["zip", "RIVER RAPIDS AHEAD! HOLD ONTO YOUR TAIL!", 1.2],
+        ["mango", "My watermelon floatie popped! Zip, grab my hand!", 8.0],
+        ["zip", "Paddle, Mango! We sink or swim together!", 15.0],
+        ["mango", "I forgive you for eating my banana last Tuesday!", 22.0]
+      ]
+    },
+    {
+      "id": "finalstretch",
+      "dur": 30,
+      "lines": [
+        ["pip", "They've cleared the rapids! Palm Dock is fifty meters away!", 1.5],
+        ["zip", "Maximum rabbit overdrive! PUSH!", 9.0],
+        ["mango", "Ultimate monkey turbo stroke! GO!", 15.0],
+        ["ellie", "It's neck and neck! Who's going to touch the dock first?!", 21.0]
+      ]
+    },
+    {
+      "id": "twist",
+      "dur": 30,
+      "lines": [
+        ["zip", "I'VE GOT IT! I'M TOUCHING THE—", 1.2],
+        ["snooze", "Excuse... me...", 6.5],
+        ["snooze", "I... believe... I... have... arrived.", 13.5],
+        ["zip", "SNOOZE?! WHAT?! HOW?!", 21.0],
+        ["mango", "You've been underwater the entire race?!", 24.5]
+      ]
+    },
+    {
+      "id": "fact",
+      "dur": 30,
+      "lines": [
+        ["turtel", "Believe it or not, it's true! Sloths can hold their breath for forty minutes!", 1.5],
+        ["turtel", "They slow their heart rate to one-third. Faster underwater than on land!", 9.0],
+        ["snooze", "Golden... coconut... makes... a... lovely... pillow...", 18.0],
+        ["turtel", "And that's why slow, steady, and submerged wins the race!", 24.0]
+      ]
+    }
+  ]
+}

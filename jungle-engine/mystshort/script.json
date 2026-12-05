@@ -1,0 +1,21 @@
+{
+ "title": "The Twist: Leo Was Sleepwalking (Short)",
+ "voices": {
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "leo": ["en-US-ChristopherNeural", {"rate": "-4%", "pitch": "-2Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["pip", "Night camera. Two a.m.", 0.4],
+   ["pip", "Something is coming...", 4.0],
+   ["zip", "Is that... Leo?", 9.6],
+   ["mango", "Is he ASLEEP?!", 13.2],
+   ["leo", "Golden... mango...", 16.8],
+   ["mango", "NOOO! My mango!", 23.0],
+   ["leo", "Mmm... delicious.", 27.6],
+   ["pip", "Case closed.", 32.6]
+  ]}
+ ]
+}

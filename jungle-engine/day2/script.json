@@ -1,0 +1,182 @@
+{
+ "title": "A Day in My Life as a Jungle Turtle",
+ "voices": {
+  "turtel": [
+   "en-US-AndrewNeural",
+   {
+    "rate": "-4%",
+    "pitch": "-2Hz"
+   }
+  ],
+  "zip": [
+   "en-US-AnaNeural",
+   {
+    "rate": "+18%",
+    "pitch": "+6Hz"
+   }
+  ],
+  "ellie": [
+   "en-US-JennyNeural",
+   {
+    "rate": "-14%",
+    "pitch": "-8Hz"
+   }
+  ],
+  "pip": [
+   "en-GB-MaisieNeural",
+   {
+    "rate": "+20%",
+    "pitch": "+12Hz"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "wake",
+   "clock": "6:58 AM",
+   "lines": [
+    [
+     "turtel",
+     "Good morning, jungle! It's six fifty eight, and welcome to a day in my life."
+    ],
+    [
+     "turtel",
+     "Yes, I sleep in my shell. Best bed in the jungle. And no, I can't take it off. My shell is part of my skeleton."
+    ]
+   ]
+  },
+  {
+   "id": "sun",
+   "clock": "7:10 AM",
+   "lines": [
+    [
+     "turtel",
+     "First stop: my favourite rock. Turtles can't make their own body heat, so every morning, I warm up in the sun."
+    ],
+    [
+     "turtel",
+     "This is basically my morning coffee."
+    ],
+    [
+     "zip",
+     "Morning, Turtel! I already ran around the whole jungle. Twice!"
+    ],
+    [
+     "turtel",
+     "Good for you, Zip. I have... climbed one rock."
+    ]
+   ]
+  },
+  {
+   "id": "food",
+   "clock": "7:45 AM",
+   "lines": [
+    [
+     "turtel",
+     "Breakfast time! Today it's strawberries and some fresh green leaves. Lots of turtles eat a mix of plants, and tiny bugs."
+    ],
+    [
+     "zip",
+     "Ooh, want a beetle? I found a really crunchy one!"
+    ],
+    [
+     "turtel",
+     "I'm good, thanks Zip."
+    ]
+   ]
+  },
+  {
+   "id": "river",
+   "clock": "9:30 AM",
+   "lines": [
+    [
+     "turtel",
+     "And now, my favourite part. Swimming! On land, I'm slow. But in the water... I'm still slow. But I'm graceful."
+    ],
+    [
+     "turtel",
+     "Let me show you the river from underneath. Hold on to the camera..."
+    ],
+    [
+     "turtel",
+     "Uh oh. The camera. Okay... new camera angle.",
+     {
+      "gap": 1.6
+     }
+    ],
+    [
+     "turtel",
+     "Fun fact: some turtles can rest underwater for hours. I prefer to rest on land. With snacks."
+    ]
+   ]
+  },
+  {
+   "id": "friends",
+   "clock": "12:00 PM",
+   "lines": [
+    [
+     "turtel",
+     "Lunch break with my friends! This is Ellie, the wisest elephant in the jungle."
+    ],
+    [
+     "ellie",
+     "Hello, dear viewers. I'm having my mud bath. Mud keeps an elephant's skin safe from the sun, like sunscreen."
+    ],
+    [
+     "turtel",
+     "And this is Pip. Pip, say hi to the viewers!"
+    ],
+    [
+     "pip",
+     "Hi! Hi! Hi! Hello! Hi! Hi!"
+    ],
+    [
+     "turtel",
+     "Pip is training to be a news reporter. Tomorrow, he's doing his very first jungle news!"
+    ]
+   ]
+  },
+  {
+   "id": "nap",
+   "clock": "2:00 PM",
+   "lines": [
+    [
+     "turtel",
+     "And now, the most important part of my day. The afternoon nap."
+    ],
+    [
+     "zip",
+     "Turtel? Turtel! Are you awake?",
+     {
+      "gap": 6
+     }
+    ],
+    [
+     "turtel",
+     "I am now.",
+     {
+      "gap": 0.5
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sunset",
+   "clock": "6:45 PM",
+   "lines": [
+    [
+     "turtel",
+     "So, that was my day. I didn't do anything big. I warmed up, ate breakfast, went swimming, saw my friends, and rested."
+    ],
+    [
+     "turtel",
+     "But here's what I've learned. A good life isn't one giant day. It's lots of small, slow, good days in a row."
+    ],
+    [
+     "turtel",
+     "What does your day look like? Tell me in the comments. See you tomorrow, jungle!"
+    ]
+   ]
+  }
+ ]
+}

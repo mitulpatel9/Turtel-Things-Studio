@@ -1,0 +1,296 @@
+{
+  "duration": 34,
+  "lines": [
+    {
+      "who": "turtel",
+      "text": "Snooze, your 2026 Wrapped is in!",
+      "s": 2.2,
+      "e": 4.94
+    },
+    {
+      "who": "zip",
+      "text": "Wait... there are only eight thousand, seven hundred and sixty hours in a year!",
+      "s": 7.5,
+      "e": 12.131
+    },
+    {
+      "who": "mango",
+      "text": "He literally didn't touch the ground once!",
+      "s": 16.5,
+      "e": 18.654
+    },
+    {
+      "who": "zip",
+      "text": "Bro moved four meters in twelve months?!",
+      "s": 23.5,
+      "e": 25.939
+    },
+    {
+      "who": "snooze",
+      "text": "Best year ever.",
+      "s": 28.5,
+      "e": 30.313
+    }
+  ],
+  "words": [
+    {
+      "w": "Snooze",
+      "n": "snooze",
+      "who": "turtel",
+      "s": 2.3,
+      "e": 2.952
+    },
+    {
+      "w": "your",
+      "n": "your",
+      "who": "turtel",
+      "s": 3.151,
+      "e": 3.244
+    },
+    {
+      "w": "2026",
+      "n": "2026",
+      "who": "turtel",
+      "s": 3.257,
+      "e": 4.082
+    },
+    {
+      "w": "Wrapped",
+      "n": "wrapped",
+      "who": "turtel",
+      "s": 4.095,
+      "e": 4.374
+    },
+    {
+      "w": "is",
+      "n": "is",
+      "who": "turtel",
+      "s": 4.388,
+      "e": 4.547
+    },
+    {
+      "w": "in",
+      "n": "in",
+      "who": "turtel",
+      "s": 4.561,
+      "e": 4.8
+    },
+    {
+      "w": "Wait",
+      "n": "wait",
+      "who": "zip",
+      "s": 7.592,
+      "e": 7.921
+    },
+    {
+      "w": "there",
+      "n": "there",
+      "who": "zip",
+      "s": 8.175,
+      "e": 8.334
+    },
+    {
+      "w": "are",
+      "n": "are",
+      "who": "zip",
+      "s": 8.345,
+      "e": 8.514
+    },
+    {
+      "w": "only",
+      "n": "only",
+      "who": "zip",
+      "s": 8.525,
+      "e": 8.832
+    },
+    {
+      "w": "eight",
+      "n": "eight",
+      "who": "zip",
+      "s": 8.842,
+      "e": 9.044
+    },
+    {
+      "w": "thousand",
+      "n": "thousand",
+      "who": "zip",
+      "s": 9.054,
+      "e": 9.531
+    },
+    {
+      "w": "seven",
+      "n": "seven",
+      "who": "zip",
+      "s": 9.785,
+      "e": 10.124
+    },
+    {
+      "w": "hundred",
+      "n": "hundred",
+      "who": "zip",
+      "s": 10.135,
+      "e": 10.527
+    },
+    {
+      "w": "and",
+      "n": "and",
+      "who": "zip",
+      "s": 10.611,
+      "e": 10.686
+    },
+    {
+      "w": "sixty",
+      "n": "sixty",
+      "who": "zip",
+      "s": 10.696,
+      "e": 11.13
+    },
+    {
+      "w": "hours",
+      "n": "hours",
+      "who": "zip",
+      "s": 11.141,
+      "e": 11.512
+    },
+    {
+      "w": "in",
+      "n": "in",
+      "who": "zip",
+      "s": 11.522,
+      "e": 11.65
+    },
+    {
+      "w": "a",
+      "n": "a",
+      "who": "zip",
+      "s": 11.66,
+      "e": 11.681
+    },
+    {
+      "w": "year",
+      "n": "year",
+      "who": "zip",
+      "s": 11.692,
+      "e": 12.073
+    },
+    {
+      "w": "He",
+      "n": "he",
+      "who": "mango",
+      "s": 16.595,
+      "e": 16.755
+    },
+    {
+      "w": "literally",
+      "n": "literally",
+      "who": "mango",
+      "s": 16.777,
+      "e": 17.22
+    },
+    {
+      "w": "didn't",
+      "n": "didnt",
+      "who": "mango",
+      "s": 17.243,
+      "e": 17.516
+    },
+    {
+      "w": "touch",
+      "n": "touch",
+      "who": "mango",
+      "s": 17.527,
+      "e": 17.743
+    },
+    {
+      "w": "the",
+      "n": "the",
+      "who": "mango",
+      "s": 17.766,
+      "e": 17.868
+    },
+    {
+      "w": "ground",
+      "n": "ground",
+      "who": "mango",
+      "s": 17.88,
+      "e": 18.175
+    },
+    {
+      "w": "once",
+      "n": "once",
+      "who": "mango",
+      "s": 18.198,
+      "e": 18.595
+    },
+    {
+      "w": "Bro",
+      "n": "bro",
+      "who": "zip",
+      "s": 23.594,
+      "e": 23.87
+    },
+    {
+      "w": "moved",
+      "n": "moved",
+      "who": "zip",
+      "s": 23.88,
+      "e": 24.177
+    },
+    {
+      "w": "four",
+      "n": "four",
+      "who": "zip",
+      "s": 24.188,
+      "e": 24.452
+    },
+    {
+      "w": "meters",
+      "n": "meters",
+      "who": "zip",
+      "s": 24.463,
+      "e": 24.865
+    },
+    {
+      "w": "in",
+      "n": "in",
+      "who": "zip",
+      "s": 24.876,
+      "e": 25.035
+    },
+    {
+      "w": "twelve",
+      "n": "twelve",
+      "who": "zip",
+      "s": 25.046,
+      "e": 25.385
+    },
+    {
+      "w": "months",
+      "n": "months",
+      "who": "zip",
+      "s": 25.395,
+      "e": 25.861
+    },
+    {
+      "w": "Best",
+      "n": "best",
+      "who": "snooze",
+      "s": 28.636,
+      "e": 29.24
+    },
+    {
+      "w": "year",
+      "n": "year",
+      "who": "snooze",
+      "s": 29.283,
+      "e": 29.649
+    },
+    {
+      "w": "ever",
+      "n": "ever",
+      "who": "snooze",
+      "s": 29.671,
+      "e": 30.296
+    }
+  ]
+}

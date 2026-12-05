@@ -1,0 +1,342 @@
+[
+ {
+  "id": "1",
+  "who": "zip",
+  "text": "Morning! Done! What's next?!"
+ },
+ {
+  "id": "2",
+  "who": "turtel",
+  "text": "Mmm. Five more minutes."
+ },
+ {
+  "id": "3",
+  "who": "zip",
+  "text": "TURTEL! It's party day!"
+ },
+ {
+  "id": "4",
+  "who": "pip",
+  "text": "Ellie's birthday party! Noon, at Party Hill!"
+ },
+ {
+  "id": "5",
+  "who": "pip",
+  "text": "Bring a present. Don't be late!"
+ },
+ {
+  "id": "6",
+  "who": "zip",
+  "text": "Noon? I'll be there by nine!"
+ },
+ {
+  "id": "7",
+  "who": "turtel",
+  "text": "Noon. I should leave... now."
+ },
+ {
+  "id": "8",
+  "who": "pip",
+  "text": "Wait. How am I in both rooms?"
+ },
+ {
+  "id": "9",
+  "who": "turtel",
+  "text": "First, a big stretch."
+ },
+ {
+  "id": "10",
+  "who": "zip",
+  "text": "Brushed! Bed made! Hair done!"
+ },
+ {
+  "id": "11",
+  "who": "zip",
+  "text": "Now what? Now what?!"
+ },
+ {
+  "id": "12",
+  "who": "turtel",
+  "text": "Now I brush... every... tooth."
+ },
+ {
+  "id": "13",
+  "who": "zip",
+  "text": "I made my bed four times."
+ },
+ {
+  "id": "14",
+  "who": "turtel",
+  "text": "Oh wait. Turtles don't have teeth."
+ },
+ {
+  "id": "15",
+  "who": "turtel",
+  "text": "So that was quick."
+ },
+ {
+  "id": "16",
+  "who": "zip",
+  "text": "I'm SO bored. Breakfast time!"
+ },
+ {
+  "id": "17",
+  "who": "turtel",
+  "text": "Okay. Now, a little nap."
+ },
+ {
+  "id": "18",
+  "who": "zip",
+  "text": "Carrot! Carrot! Carrot!"
+ },
+ {
+  "id": "19",
+  "who": "mango",
+  "text": "Zip! That was MY breakfast!"
+ },
+ {
+  "id": "20",
+  "who": "turtel",
+  "text": "Mmm. One strawberry. Very nice."
+ },
+ {
+  "id": "21",
+  "who": "zip",
+  "text": "Sorry Mango! Gotta go!"
+ },
+ {
+  "id": "22",
+  "who": "mango",
+  "text": "It's eight o'clock! The party is at noon!"
+ },
+ {
+  "id": "23",
+  "who": "snooze",
+  "text": "Slow... down... Turtel."
+ },
+ {
+  "id": "24",
+  "who": "turtel",
+  "text": "Snooze thinks I'm fast."
+ },
+ {
+  "id": "25",
+  "who": "turtel",
+  "text": "A gift for Ellie. I'll make one."
+ },
+ {
+  "id": "26",
+  "who": "zip",
+  "text": "Gift! Wrapped! Done!"
+ },
+ {
+  "id": "27",
+  "who": "pip",
+  "text": "Zip, what did you wrap?"
+ },
+ {
+  "id": "28",
+  "who": "zip",
+  "text": "No idea. It was very fast."
+ },
+ {
+  "id": "29",
+  "who": "turtel",
+  "text": "One flower. In a pot. With love."
+ },
+ {
+  "id": "30",
+  "who": "zip",
+  "text": "I'm leaving! See you at noon!"
+ },
+ {
+  "id": "31",
+  "who": "zip",
+  "text": "Wait. Where IS Party Hill?"
+ },
+ {
+  "id": "32",
+  "who": "turtel",
+  "text": "Done. Now I'll leave too."
+ },
+ {
+  "id": "33",
+  "who": "turtel",
+  "text": "Left at the big log. Easy."
+ },
+ {
+  "id": "34",
+  "who": "zip",
+  "text": "Left! No, right! No, LEFT!"
+ },
+ {
+  "id": "35",
+  "who": "zip",
+  "text": "Hi Turtel! Bye Turtel!"
+ },
+ {
+  "id": "36",
+  "who": "turtel",
+  "text": "Hi, Zip."
+ },
+ {
+  "id": "37",
+  "who": "zip",
+  "text": "Hi Turtel again!"
+ },
+ {
+  "id": "38",
+  "who": "turtel",
+  "text": "Zip. You're running in circles."
+ },
+ {
+  "id": "39",
+  "who": "zip",
+  "text": "FAST circles!"
+ },
+ {
+  "id": "40",
+  "who": "turtel",
+  "text": "Slow and steady. Steady and slow."
+ },
+ {
+  "id": "41",
+  "who": "zip",
+  "text": "Wait. I've seen this mushroom before."
+ },
+ {
+  "id": "42",
+  "who": "zip",
+  "text": "A river?! I can't swim!"
+ },
+ {
+  "id": "43",
+  "who": "zip",
+  "text": "I'll jump the stones. Easy!"
+ },
+ {
+  "id": "44",
+  "who": "zip",
+  "text": "Not easy! Not easy!"
+ },
+ {
+  "id": "45",
+  "who": "turtel",
+  "text": "Hop on. I'm a good swimmer."
+ },
+ {
+  "id": "46",
+  "who": "zip",
+  "text": "Whoa! You're fast in the water!"
+ },
+ {
+  "id": "47",
+  "who": "turtel",
+  "text": "Shh. Don't tell anyone."
+ },
+ {
+  "id": "48",
+  "who": "zip",
+  "text": "Wait. Where's my present?"
+ },
+ {
+  "id": "49",
+  "who": "zip",
+  "text": "I left it at home. Across the river."
+ },
+ {
+  "id": "50",
+  "who": "zip",
+  "text": "Now I'll be late AND giftless."
+ },
+ {
+  "id": "51",
+  "who": "turtel",
+  "text": "It's ten to twelve. Ten minutes left."
+ },
+ {
+  "id": "52",
+  "who": "zip",
+  "text": "Even I can't do that."
+ },
+ {
+  "id": "53",
+  "who": "turtel",
+  "text": "Zip. Ten minutes is forever for you."
+ },
+ {
+  "id": "54",
+  "who": "zip",
+  "text": "You're right!"
+ },
+ {
+  "id": "55",
+  "who": "zip",
+  "text": "Home! Gift! Bridge! Back!"
+ },
+ {
+  "id": "56",
+  "who": "turtel",
+  "text": "And I'll take the slow way up the hill."
+ },
+ {
+  "id": "57",
+  "who": "zip",
+  "text": "Almost there! Almost!"
+ },
+ {
+  "id": "58",
+  "who": "turtel",
+  "text": "Almost."
+ },
+ {
+  "id": "59",
+  "who": "ellie",
+  "text": "You both made it! Right at noon!"
+ },
+ {
+  "id": "60",
+  "who": "pip",
+  "text": "Same time! How?!"
+ },
+ {
+  "id": "61",
+  "who": "turtel",
+  "text": "Slow and steady."
+ },
+ {
+  "id": "62",
+  "who": "zip",
+  "text": "Fast and... also steady-ish."
+ },
+ {
+  "id": "63",
+  "who": "ellie",
+  "text": "A flower! I love it."
+ },
+ {
+  "id": "64",
+  "who": "ellie",
+  "text": "And Zip's is... an alarm clock?"
+ },
+ {
+  "id": "65",
+  "who": "zip",
+  "text": "So you're never late!"
+ },
+ {
+  "id": "66",
+  "who": "snooze",
+  "text": "Am I... early?"
+ },
+ {
+  "id": "67",
+  "who": "pip",
+  "text": "Snooze. That was yesterday."
+ },
+ {
+  "id": "68",
+  "who": "snooze",
+  "text": "Then I'm... early... for next year."
+ }
+]

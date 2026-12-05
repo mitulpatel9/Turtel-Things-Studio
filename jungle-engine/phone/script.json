@@ -1,0 +1,104 @@
+{
+ "title": "Pip Gets Her First Phone",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+ },
+ "scenes": [
+  {"id": "cold", "dur": 10, "lines": [
+   ["zip", "Whose phone is ringing?", 1.6],
+   ["mango", "Not mine! I don't even have pockets.", 3.6],
+   ["pip", "Ring ring! Hee hee. That was me.", 6.7]
+  ]},
+  {"id": "intro", "dur": 2.2, "lines": []},
+  {"id": "setup", "dur": 28, "lines": [
+   ["turtel", "Happy hatch day, Pip!", 0.6],
+   ["mango", "We all chipped in. Open it!", 3.0],
+   ["pip", "A PHONE?! My very first phone!", 6.6],
+   ["ellie", "It has a camera and everything.", 10.6],
+   ["turtel", "Just remember. Phones are tools, not friends.", 14.0],
+   ["pip", "Got it! Tools! Totally!", 18.8],
+   ["pip", "Okay, selfie time!", 22.0],
+   ["zip", "Here we go.", 24.8]
+  ]},
+  {"id": "selfie", "dur": 36, "lines": [
+   ["pip", "Selfie with Turtel! Selfie with Zip!", 0.6],
+   ["zip", "My eyes! The flash!", 4.4],
+   ["pip", "Ellie, smile!", 8.2],
+   ["ellie", "I am smiling. My trunk is in the way.", 10.6],
+   ["pip", "Mango, pose like a banana!", 15.4],
+   ["mango", "I'm a monkey, not a banana.", 18.6],
+   ["pip", "Perfect! Forty-two photos!", 23.0],
+   ["turtel", "Pip, we've been standing still for an hour.", 27.0],
+   ["pip", "One more! Everybody squeeze!", 31.4]
+  ]},
+  {"id": "notif", "dur": 36, "lines": [
+   ["pip", "Ooh! Mango liked my photo!", 1.0],
+   ["mango", "I'm right here. I can just say I like it.", 4.4],
+   ["pip", "Zip liked it too! And Zip! And Zip!", 9.6],
+   ["zip", "I tapped it nine times. I'm fast.", 14.0],
+   ["ellie", "Pip, do you want to play tag?", 18.4],
+   ["pip", "Can't. I'm replying to Ellie.", 22.0],
+   ["ellie", "I AM Ellie.", 25.4],
+   ["pip", "Oh! Hi Ellie! Love your photo.", 28.4],
+   ["turtel", "She's gone, everyone.", 32.4]
+  ]},
+  {"id": "race", "dur": 28, "lines": [
+   ["zip", "Race time! Me versus Mango!", 0.6],
+   ["mango", "To the big tree and back!", 3.6],
+   ["turtel", "Ready. Set. GO!", 7.0],
+   ["zip", "Pip! Are you watching?!", 12.0],
+   ["pip", "Yes! Totally!", 15.0],
+   ["mango", "Zip wins! Again!", 20.0],
+   ["zip", "Did you SEE that, Pip?", 23.0],
+   ["pip", "See what?", 26.0]
+  ]},
+  {"id": "walk", "dur": 36, "lines": [
+   ["pip", "Fourteen new messages!", 0.8],
+   ["pip", "Ow! Who put a tree there?", 4.4],
+   ["turtel", "Pip, look up sometimes.", 8.6],
+   ["pip", "Can't! I have a streak!", 11.6],
+   ["zip", "She flew into the pond.", 17.0],
+   ["pip", "My phone is fine! Phew!", 20.6],
+   ["ellie", "Ouch. Hello, Pip.", 25.6],
+   ["pip", "Sorry, Ellie! I didn't see you.", 28.7],
+   ["ellie", "I'm the biggest animal here!", 32.2]
+  ]},
+  {"id": "low", "dur": 28, "lines": [
+   ["turtel", "Look, everyone. The sunset.", 1.0],
+   ["pip", "Wait! I need to film it!", 4.4],
+   ["pip", "One percent battery?! No, no, no!", 9.0],
+   ["pip", "It's gone. My whole life is gone.", 14.4],
+   ["snooze", "Welcome... back... Pip.", 19.4]
+  ]},
+  {"id": "solution", "dur": 34, "lines": [
+   ["pip", "Oh. The sky is... really pretty.", 0.6],
+   ["zip", "You missed my race. I can show you!", 4.6],
+   ["zip", "Zoom! Zoom! Big finish!", 9.0],
+   ["pip", "Ha! That's way better than a video.", 12.6],
+   ["pip", "Ding! Pip liked this.", 17.0],
+   ["mango", "Did you just make a phone sound?", 20.0],
+   ["pip", "Some parrots can copy almost any sound. Even ringtones!", 23.4],
+   ["turtel", "Now that's a cool feature.", 29.6]
+  ]},
+  {"id": "payoff", "dur": 32, "lines": [
+   ["pip", "Morning! My phone is charging. In its nest.", 1.0],
+   ["ellie", "So... no selfies today?", 5.6],
+   ["pip", "Just one. Then we play!", 8.6],
+   ["zip", "Tag! Pip is it!", 13.0],
+   ["pip", "Ring ring!", 19.0],
+   ["mango", "Whose phone is that?!", 21.0],
+   ["pip", "Got you! Again!", 24.0],
+   ["turtel", "Best feature ever.", 27.6]
+  ]},
+  {"id": "button", "dur": 14.8, "lines": [
+   ["snooze", "Pip's phone... is the best... pillow.", 0.8],
+   ["snooze", "I'll call... them back... tomorrow.", 8.0]
+  ]},
+  {"id": "end", "dur": 15, "lines": []}
+ ]
+}

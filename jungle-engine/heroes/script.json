@@ -1,0 +1,95 @@
+{
+ "title": "If Jungle Animals Were Superheroes",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}]
+ },
+ "scenes": [
+  {"id": "cold", "dur": 10, "lines": [
+   ["mango", "Did something just go past?", 2.2],
+   ["zip", "I went around the jungle. Twice.", 5.4]
+  ]},
+  {"id": "intro", "dur": 2.2, "lines": []},
+  {"id": "heroes1", "dur": 30, "lines": [
+   ["turtel", "If we were superheroes...", 0.8],
+   ["turtel", "Zip would be... The Blur!", 4.4],
+   ["zip", "Too fast to see!", 8.6],
+   ["pip", "We really can't see you.", 11.6],
+   ["turtel", "Ellie would be... Trunk Tank!", 16.0],
+   ["ellie", "I can lift a whole tree!", 20.4],
+   ["mango", "Please put my tree back.", 25.6]
+  ]},
+  {"id": "heroes2", "dur": 30, "lines": [
+   ["turtel", "Mango would be... Banana Boomerang!", 0.8],
+   ["mango", "Throw the banana... and it comes back!", 5.4],
+   ["mango", "Ow. It came back.", 12.6],
+   ["turtel", "And Pip would be... Echo!", 16.0],
+   ["pip", "I can copy any sound!", 19.6],
+   ["pip", "ROAAAR!", 23.4],
+   ["zip", "That was too good.", 26.4]
+  ]},
+  {"id": "heroes3", "dur": 30, "lines": [
+   ["turtel", "Snooze would be... The Sleeper.", 0.8],
+   ["pip", "What's his power?", 5.0],
+   ["turtel", "He can sleep through anything.", 7.8],
+   ["mango", "And you're Captain Shell!", 13.6],
+   ["zip", "We need a team name!", 17.6],
+   ["pip", "The Furry Five!", 20.6],
+   ["turtel", "I have a shell.", 23.2],
+   ["ellie", "And Pip has feathers.", 26.0]
+  ]},
+  {"id": "alarm", "dur": 24, "lines": [
+   ["pip", "Emergency! Look at the river!", 0.8],
+   ["ellie", "Snooze is asleep on a log!", 5.0],
+   ["mango", "And it's going to the WATERFALL!", 9.4],
+   ["turtel", "Heroes... go!", 15.6]
+  ]},
+  {"id": "try1", "dur": 30, "lines": [
+   ["zip", "The Blur is on it!", 0.8],
+   ["pip", "Blur! You went past him!", 7.2],
+   ["zip", "I can't stop!", 11.6],
+   ["zip", "Okay, coming back!", 16.6],
+   ["mango", "You went past him AGAIN!", 21.8],
+   ["zip", "I need brakes.", 26.2]
+  ]},
+  {"id": "try2", "dur": 32, "lines": [
+   ["ellie", "Trunk Tank! Water blast!", 0.8],
+   ["mango", "Ellie, it's going FASTER!", 7.6],
+   ["ellie", "Oops! Wrong way!", 11.4],
+   ["mango", "Banana Boomerang to the rescue!", 15.6],
+   ["mango", "The vine is too short!", 22.0],
+   ["pip", "Mango fell in the river!", 26.6]
+  ]},
+  {"id": "try3", "dur": 26, "lines": [
+   ["pip", "Echo will wake him up!", 0.8],
+   ["pip", "WAKE UP! BEEP BEEP BEEP!", 4.4],
+   ["zip", "He's snoring louder!", 10.4],
+   ["ellie", "The waterfall! It's so close!", 15.4],
+   ["turtel", "Leave it to me.", 20.6]
+  ]},
+  {"id": "save", "dur": 34, "lines": [
+   ["zip", "Turtel? You're so slow!", 1.0],
+   ["pip", "On land, yes...", 5.0],
+   ["mango", "Whoa! He's FAST in the water!", 10.6],
+   ["ellie", "He's pushing the log!", 16.6],
+   ["zip", "He did it!", 24.0],
+   ["turtel", "On land, I'm slow. In water, I'm Captain Shell.", 27.2]
+  ]},
+  {"id": "payoff", "dur": 22, "lines": [
+   ["zip", "Okay. Team name. The Jungle Squad!", 0.8],
+   ["ellie", "The Jungle Squad!", 5.6],
+   ["pip", "The Jungle Squad! ROAAAR!", 9.0],
+   ["turtel", "Heroes come in all speeds.", 14.6]
+  ]},
+  {"id": "button", "dur": 14.8, "lines": [
+   ["snooze", "Did... I... miss... anything?", 1.0],
+   ["zip", "NOPE!", 8.8],
+   ["mango", "Nothing at all.", 10.4]
+  ]},
+  {"id": "end", "dur": 15, "lines": []}
+ ]
+}

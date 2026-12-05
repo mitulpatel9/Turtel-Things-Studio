@@ -1,0 +1,102 @@
+{
+ "title": "Ellie Tries to Sneak Past Sleeping Leo (5:00)",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}],
+  "leo": ["en-US-ChristopherNeural", {"rate": "-4%", "pitch": "-2Hz"}]
+ },
+ "scenes": [
+  {"id": "cold", "dur": 12, "lines": [
+   ["ellie", "Okay. That one was a little loud.", 3.6],
+   ["zip", "A LITTLE?!", 7.2],
+   ["pip", "Shhhh!", 8.3]
+  ]},
+  {"id": "intro", "dur": 2.2, "lines": []},
+  {"id": "setup", "dur": 28, "lines": [
+   ["turtel", "Tonight is the moonlight picnic!", 0.8],
+   ["zip", "On top of Star Hill!", 3.6],
+   ["mango", "And Ellie made the cake!", 5.6],
+   ["ellie", "Three layers. Mango, banana, coconut.", 8.6],
+   ["mango", "I'm not crying. You're crying.", 13.3],
+   ["pip", "Bad news! Leo fell asleep on the bridge!", 16.6],
+   ["turtel", "The only bridge to Star Hill.", 19.9],
+   ["zip", "And nobody wakes up Leo.", 22.4],
+   ["mango", "Last time he was grumpy for a week!", 24.6]
+  ]},
+  {"id": "problem", "dur": 30, "lines": [
+   ["zip", "Easy. Watch and learn.", 3.0],
+   ["zip", "Done!", 8.4],
+   ["mango", "Too easy!", 9.6],
+   ["pip", "Bye!", 13.0],
+   ["turtel", "My turn.", 15.2],
+   ["turtel", "Made it.", 20.4],
+   ["ellie", "Um. Guys? I'm an elephant.", 22.6],
+   ["pip", "With a cake!", 27.0],
+   ["zip", "You got this, Ellie!", 28.1]
+  ]},
+  {"id": "tiptoe", "dur": 34, "lines": [
+   ["ellie", "Elephants can be very quiet. Watch.", 0.6],
+   ["zip", "Ow! Ow! Ow!", 7.6],
+   ["leo", "Mmm. Five more minutes.", 11.4],
+   ["ellie", "Phew. Okay. Slower.", 15.4],
+   ["ellie", "Uh oh.", 19.8],
+   ["mango", "Maybe try... less elephant?", 24.4],
+   ["ellie", "Less elephant. Got it.", 27.0],
+   ["pip", "That's not how elephants work!", 30.1]
+  ]},
+  {"id": "bush", "dur": 34, "lines": [
+   ["mango", "Plan B! Disguise!", 0.6],
+   ["ellie", "I am a tree. A small, quiet tree.", 3.4],
+   ["turtel", "Very... convincing.", 7.4],
+   ["leo", "Since when do trees have trunks?", 13.6],
+   ["ellie", "All trees have trunks.", 17.0],
+   ["leo", "Fair.", 19.8],
+   ["pip", "Ten out of ten for acting.", 29.4],
+   ["ellie", "Thank you.", 31.8]
+  ]},
+  {"id": "lullaby", "dur": 38, "lines": [
+   ["pip", "Plan C! I'll sing him into a deep sleep!", 0.6],
+   ["pip", "Sleep, big lion. Sleeeep.", 3.8],
+   ["snooze", "Did someone say sleep?", 7.8],
+   ["turtel", "Oh no. It's contagious.", 19.0],
+   ["ellie", "Guys?", 25.0],
+   ["ellie", "Guys?!", 27.0],
+   ["ellie", "Great. Now everybody is asleep.", 30.0],
+   ["ellie", "Except me. And the cake.", 33.6]
+  ]},
+  {"id": "low", "dur": 24, "lines": [
+   ["ellie", "Maybe I'm just too big for sneaking.", 2.0],
+   ["ellie", "Too big for bridges. Too big for bushes.", 8.0],
+   ["ellie", "Too big for the bridge...", 16.8],
+   ["ellie", "But just right for the river!", 19.6]
+  ]},
+  {"id": "river", "dur": 34, "lines": [
+   ["ellie", "Cake goes up. Elephant goes in.", 1.4],
+   ["ellie", "Ah... ah...", 13.2],
+   ["ellie", "Phew.", 17.6],
+   ["ellie", "I did it. I actually did it!", 24.6]
+  ]},
+  {"id": "payoff", "dur": 32, "lines": [
+   ["zip", "Ellie! You made it!", 1.4],
+   ["mango", "THE CAKE MADE IT!", 3.5],
+   ["ellie", "Shhh! Don't wake Leo!", 5.6],
+   ["ellie", "Ah... ah...", 8.4],
+   ["leo", "You are having a picnic...", 16.0],
+   ["leo", "without ME?", 19.0],
+   ["ellie", "You were asleep on the bridge!", 21.0],
+   ["leo", "I was waiting for you on the bridge! I fell asleep!", 23.2],
+   ["turtel", "So we could have just woken him up.", 27.5]
+  ]},
+  {"id": "button", "dur": 16.8, "lines": [
+   ["leo", "Best. Picnic. Ever.", 0.8],
+   ["mango", "Next year, I'll carry the cake.", 4.7],
+   ["pip", "Absolutely not.", 6.9],
+   ["snooze", "Is the picnic starting?", 8.6]
+  ]},
+  {"id": "end", "dur": 15, "lines": []}
+ ]
+}

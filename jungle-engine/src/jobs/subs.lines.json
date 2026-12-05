@@ -1,0 +1,347 @@
+[
+ {
+  "id": "1",
+  "who": "zip",
+  "text": "Special delivery! Special delivery!"
+ },
+ {
+  "id": "2",
+  "who": "mango",
+  "text": "Zip, that's MY banana."
+ },
+ {
+  "id": "3",
+  "who": "zip",
+  "text": "And now it's delivered!"
+ },
+ {
+  "id": "4",
+  "who": "turtel",
+  "text": "Today is Jungle Job Day!"
+ },
+ {
+  "id": "5",
+  "who": "turtel",
+  "text": "Everyone tries a real job."
+ },
+ {
+  "id": "6",
+  "who": "zip",
+  "text": "Mail carrier! I'm the fastest!"
+ },
+ {
+  "id": "7",
+  "who": "mango",
+  "text": "Chef! Obviously."
+ },
+ {
+  "id": "8",
+  "who": "ellie",
+  "text": "Gardener! I love watering."
+ },
+ {
+  "id": "9",
+  "who": "pip",
+  "text": "News reporter! I love talking!"
+ },
+ {
+  "id": "10",
+  "who": "coco",
+  "text": "I'll be... the dentist."
+ },
+ {
+  "id": "11",
+  "who": "zip",
+  "text": "Uh oh."
+ },
+ {
+  "id": "12",
+  "who": "zip",
+  "text": "Letter for Ellie!"
+ },
+ {
+  "id": "13",
+  "who": "ellie",
+  "text": "This says Mango."
+ },
+ {
+  "id": "14",
+  "who": "zip",
+  "text": "Letter for Mango!"
+ },
+ {
+  "id": "15",
+  "who": "mango",
+  "text": "This says Pip."
+ },
+ {
+  "id": "16",
+  "who": "zip",
+  "text": "Letter for Pip!"
+ },
+ {
+  "id": "17",
+  "who": "pip",
+  "text": "This is a leaf."
+ },
+ {
+  "id": "18",
+  "who": "turtel",
+  "text": "Zip, did you read the names?"
+ },
+ {
+  "id": "19",
+  "who": "zip",
+  "text": "Reading is slow!"
+ },
+ {
+  "id": "20",
+  "who": "turtel",
+  "text": "Reading is important."
+ },
+ {
+  "id": "21",
+  "who": "mango",
+  "text": "Welcome to Chef Mango's!"
+ },
+ {
+  "id": "22",
+  "who": "mango",
+  "text": "Today's special: banana soup!"
+ },
+ {
+  "id": "23",
+  "who": "ellie",
+  "text": "Where's the soup?"
+ },
+ {
+  "id": "24",
+  "who": "mango",
+  "text": "I ate the bananas."
+ },
+ {
+  "id": "25",
+  "who": "zip",
+  "text": "Then what's in the pot?"
+ },
+ {
+  "id": "26",
+  "who": "mango",
+  "text": "Hot water. With love."
+ },
+ {
+  "id": "27",
+  "who": "pip",
+  "text": "Two stars."
+ },
+ {
+  "id": "28",
+  "who": "ellie",
+  "text": "Time to water the flowers!"
+ },
+ {
+  "id": "29",
+  "who": "turtel",
+  "text": "Gently, Ellie."
+ },
+ {
+  "id": "30",
+  "who": "ellie",
+  "text": "Gently!"
+ },
+ {
+  "id": "31",
+  "who": "zip",
+  "text": "My carrots! They're swimming!"
+ },
+ {
+  "id": "32",
+  "who": "mango",
+  "text": "The flowers are... flat."
+ },
+ {
+  "id": "33",
+  "who": "ellie",
+  "text": "Oops. Too much love."
+ },
+ {
+  "id": "34",
+  "who": "pip",
+  "text": "Ellie! You made a pond!"
+ },
+ {
+  "id": "35",
+  "who": "pip",
+  "text": "Breaking news! The garden is a pond!"
+ },
+ {
+  "id": "36",
+  "who": "pip",
+  "text": "And Chef Mango ate the soup!"
+ },
+ {
+  "id": "37",
+  "who": "mango",
+  "text": "Pip! That's private!"
+ },
+ {
+  "id": "38",
+  "who": "pip",
+  "text": "And Zip can't read!"
+ },
+ {
+  "id": "39",
+  "who": "zip",
+  "text": "I CAN read! I just didn't!"
+ },
+ {
+  "id": "40",
+  "who": "turtel",
+  "text": "Pip, news should be kind."
+ },
+ {
+  "id": "41",
+  "who": "pip",
+  "text": "Kind news! Turtel is... slow!"
+ },
+ {
+  "id": "42",
+  "who": "coco",
+  "text": "Next patient, please."
+ },
+ {
+  "id": "43",
+  "who": "zip",
+  "text": "Not me! My teeth are perfect!"
+ },
+ {
+  "id": "44",
+  "who": "coco",
+  "text": "Rabbit teeth never stop growing. Let me check."
+ },
+ {
+  "id": "45",
+  "who": "zip",
+  "text": "Do you have to use YOUR teeth?"
+ },
+ {
+  "id": "46",
+  "who": "coco",
+  "text": "No. I use a little stick."
+ },
+ {
+  "id": "47",
+  "who": "zip",
+  "text": "Oh. That actually felt nice."
+ },
+ {
+  "id": "48",
+  "who": "coco",
+  "text": "Best patient ever!"
+ },
+ {
+  "id": "49",
+  "who": "turtel",
+  "text": "Hmm. Job Day is not going well."
+ },
+ {
+  "id": "50",
+  "who": "mango",
+  "text": "I'm a terrible chef."
+ },
+ {
+  "id": "51",
+  "who": "ellie",
+  "text": "I flooded the garden."
+ },
+ {
+  "id": "52",
+  "who": "pip",
+  "text": "Everyone's mad at my news."
+ },
+ {
+  "id": "53",
+  "who": "zip",
+  "text": "And nobody got the right letter."
+ },
+ {
+  "id": "54",
+  "who": "snooze",
+  "text": "Nice... job day."
+ },
+ {
+  "id": "55",
+  "who": "turtel",
+  "text": "Wait. What if we work together?"
+ },
+ {
+  "id": "56",
+  "who": "turtel",
+  "text": "Zip runs fast. I read slow. Together?"
+ },
+ {
+  "id": "57",
+  "who": "zip",
+  "text": "Super fast, super correct mail!"
+ },
+ {
+  "id": "58",
+  "who": "ellie",
+  "text": "And I water a garden for Mango's kitchen!"
+ },
+ {
+  "id": "59",
+  "who": "mango",
+  "text": "Fresh bananas! Real soup!"
+ },
+ {
+  "id": "60",
+  "who": "pip",
+  "text": "And I report GOOD news!"
+ },
+ {
+  "id": "61",
+  "who": "coco",
+  "text": "Teamwork!"
+ },
+ {
+  "id": "62",
+  "who": "pip",
+  "text": "Breaking news! Job Day is a success!"
+ },
+ {
+  "id": "63",
+  "who": "mango",
+  "text": "Banana soup! With actual bananas!"
+ },
+ {
+  "id": "64",
+  "who": "zip",
+  "text": "Every letter delivered!"
+ },
+ {
+  "id": "65",
+  "who": "turtel",
+  "text": "Correctly."
+ },
+ {
+  "id": "66",
+  "who": "ellie",
+  "text": "And the pond is a swimming pool now!"
+ },
+ {
+  "id": "67",
+  "who": "turtel",
+  "text": "And our night guard?"
+ },
+ {
+  "id": "68",
+  "who": "snooze",
+  "text": "Nothing... happened... all night."
+ },
+ {
+  "id": "69",
+  "who": "pip",
+  "text": "Because you were asleep!"
+ }
+]
