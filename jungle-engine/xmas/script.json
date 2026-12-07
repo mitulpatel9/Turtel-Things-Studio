@@ -1,0 +1,133 @@
+{
+  "title": "Decorating the Jungle Christmas Tree",
+  "voices": {
+    "turtel": "kokoro",
+    "zip": "kokoro",
+    "mango": "kokoro",
+    "pip": "kokoro",
+    "ellie": "kokoro",
+    "snooze": "kokoro",
+    "leo": "kokoro",
+    "hugo": "kokoro",
+    "coco": "kokoro",
+    "jaya": "kokoro",
+    "fifi": "kokoro"
+  },
+  "scenes": [
+    {
+      "id": "cold",
+      "dur": 10.0,
+      "lines": [
+        ["zip", "Already done! Three seconds flat!", 2.4],
+        ["turtel", "Zip... that is a watermelon on top.", 6.0]
+      ]
+    },
+    {
+      "id": "intro",
+      "dur": 2.2,
+      "lines": []
+    },
+    {
+      "id": "plan",
+      "dur": 30.0,
+      "lines": [
+        ["turtel", "Okay squad, slow and steady wins the holiday.", 1.0],
+        ["ellie", "Every branch gets one real ornament.", 5.8],
+        ["zip", "Got it! No rushing! Totally patient!", 10.6],
+        ["mango", "Wait... can we hang bananas?", 15.0],
+        ["fifi", "Bananas?! Darling, this tree needs sparkle!", 19.2],
+        ["turtel", "First team up: lower branches together.", 24.4]
+      ]
+    },
+    {
+      "id": "baubles",
+      "dur": 32.0,
+      "lines": [
+        ["ellie", "Hold steady, Turtel! Reaching left!", 1.2],
+        ["mango", "Special jungle baubles! Sticky and yellow!", 5.8],
+        ["hugo", "Ooh! Giant red berries?!", 10.6],
+        ["turtel", "Wait, Hugo! Those are glass balls!", 14.8],
+        ["pip", "TIMBER ON THE SHINY BALLS!", 20.6],
+        ["snooze", "Ooh... shiny pillow... since Tuesday...", 26.2]
+      ]
+    },
+    {
+      "id": "lights",
+      "dur": 34.0,
+      "lines": [
+        ["zip", "Relax! I can string five hundred lights in two seconds!", 1.0],
+        ["turtel", "Slow down, Gerald! You are twisting the cord!", 6.2],
+        ["zip", "Do NOT call me Gerald!", 11.4],
+        ["jaya", "Uh... Zip? Look down at your ears.", 16.4],
+        ["zip", "WHY AM I GLOWING LIKE A GLOWWORM?!", 21.8],
+        ["pip", "Even my three followers are laughing at that!", 27.4]
+      ]
+    },
+    {
+      "id": "star",
+      "dur": 34.0,
+      "lines": [
+        ["leo", "Step aside! The King places the golden Star!", 1.2],
+        ["hugo", "Ready to hold steady, Leo!", 6.2],
+        ["leo", "Witness true royal height and balance!", 10.6],
+        ["coco", "Uh... why did something shiny hit my nose?", 18.8],
+        ["fifi", "Well. The crocodile is wearing the star now.", 24.4],
+        ["coco", "Please don't mind the teeth! Does it glow?", 29.0]
+      ]
+    },
+    {
+      "id": "disaster",
+      "dur": 30.0,
+      "lines": [
+        ["pip", "WHOA! Giant winter gust incoming!", 1.4],
+        ["zip", "Wait... did my fast feet shake the roots?!", 6.8],
+        ["turtel", "Oh no! The whole tree went dark!", 12.6],
+        ["mango", "Not my fault! Look at that wind!", 17.6],
+        ["hugo", "Sorry guys... maybe the ground was too slippery.", 22.8]
+      ]
+    },
+    {
+      "id": "teamwork",
+      "dur": 36.0,
+      "lines": [
+        ["turtel", "Wait! Stop rushing alone. Let's use EVERY animal's gift!", 1.0],
+        ["hugo", "I'll anchor the trunk! Zero wobble!", 6.6],
+        ["coco", "Low branches? Leave them to gentle claws!", 11.2],
+        ["ellie", "Up you go, Turtel! Middle ring next!", 16.4],
+        ["jaya", "One smooth leap! High branches done!", 21.6],
+        ["pip", "Star topper locked! Fifi, tie the gold ribbon!", 26.8],
+        ["fifi", "Obviously fabulous! Ready for lights!", 31.6]
+      ]
+    },
+    {
+      "id": "reveal",
+      "dur": 40.0,
+      "lines": [
+        ["turtel", "Coco, flip the firefly switch! Three... two... one!", 1.0],
+        ["ellie", "WHOA! Look at that warm golden glow!", 7.4],
+        ["zip", "EVEN MY EARS ARE HAPPY!", 12.8],
+        ["coco", "And my star is finally in the right spot!", 18.0],
+        ["leo", "The King approves! Best tree in the jungle!", 23.6],
+        ["mango", "I still tucked ONE banana behind the back!", 29.2],
+        ["jaya", "Classic Mango. No splash, no style!", 34.4]
+      ]
+    },
+    {
+      "id": "button",
+      "dur": 36.8,
+      "lines": [
+        ["turtel", "Warm cocoa for everyone! Wait... where is Snooze?", 1.2],
+        ["zip", "Did he fall asleep by the river again?", 7.2],
+        ["pip", "Shh! Wait... WHY IS THE TREE SNORING?!", 13.0],
+        ["snooze", "Best... pine hammock... since Tuesday...", 21.8],
+        ["mango", "HE WAS THE TOP ORNAMENT ALL ALONG!", 27.6],
+        ["turtel", "Happy holidays, squad!", 32.6]
+      ]
+    },
+    {
+      "id": "end",
+      "dur": 15.0,
+      "lines": []
+    }
+  ]
+}

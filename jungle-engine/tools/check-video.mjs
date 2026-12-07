@@ -151,6 +151,15 @@ for (const f of tsxFiles) {
     else { const fd = fs.openSync(wav, 'r'); const b = Buffer.alloc(44); fs.readSync(fd, b, 0, 44, 0); fs.closeSync(fd); const ch = b.readUInt16LE(22), sr = b.readUInt32LE(24), bytes = b.readUInt32LE(40); const sec = bytes / (sr * ch * 2);
       if (ch !== 2) FAIL(label, `${path.basename(wav)} is ${ch === 1 ? 'MONO' : ch + ' channels'}; write stereo (copy the WAV writer from wifi/build.mjs).`); else OK(label, `${path.basename(wav)} stereo, ${sec.toFixed(1)} s`);
       if (Math.abs(sec - dur) > 1) WARN(label, `${path.basename(wav)} is ${sec.toFixed(1)} s but the timeline is ${dur.toFixed(1)} s.`); }
+    const hasFront = /(TurtelFront|ZipFront|MangoFront|PipFront|EllieFront|SnoozeFront|LeoFront|CocoFront|JayaFront|HugoFront)/.test(code);
+    if (hasFront && !/visemeAt|mouthShapeAt/.test(code)) WARN(where, 'Front-facing cast used without visemeAt()/mouthShapeAt() phoneme lip-sync.');
+    if (!/autoBlink/.test(code)) WARN(where, 'No autoBlink prop found — characters may look stiff in pauses.');
+    const buildPath = path.join(folder, 'build.mjs');
+    if (fs.existsSync(buildPath)) {
+      const bCode = fs.readFileSync(buildPath, 'utf8');
+      if (!/makeAmbience|OWN|amb/.test(bCode)) WARN(buildPath, 'No background ambience bed detected (consider tools/ambience.mjs).');
+      if (!/masterWav|loudnorm/.test(bCode)) WARN(buildPath, 'Uses manual mix writer instead of two-pass tools/master.mjs (-14 LUFS).');
+    }
     // thumbnail
     const folderStills = regs.filter((r) => r.kind === 'Still' && (importsFrom[r.comp] || '').startsWith(folder + '/'));
     const th = stills.find((s) => /thumb/i.test(s.comp || s.id)) || stills[0] || folderStills.find((s) => /thumb/i.test(s.comp || s.id));

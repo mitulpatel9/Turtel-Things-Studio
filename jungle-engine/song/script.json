@@ -1,0 +1,114 @@
+{
+  "scenes": [
+    {
+      "id": "cold",
+      "dur": 10.0,
+      "lines": [
+        ["zip", "Drop the beat! All eleven jungle friends — LET'S GO!", 2.0, 2.9],
+        ["turtel", "Whoa Zip! Slow and steady wins the groove!", 5.2, 3.0]
+      ]
+    },
+    {
+      "id": "intro",
+      "dur": 2.0,
+      "lines": []
+    },
+    {
+      "id": "chorus1",
+      "dur": 32.0,
+      "lines": [
+        ["turtel", "Welcome to the jungle, everybody clap your hands!", 0.5, 3.1],
+        ["zip", "Turtel Things Studio! Best crew in the land!", 4.0, 3.1],
+        ["mango", "Eleven wild friends turning trouble into gold!", 7.5, 3.1],
+        ["pip", "Subscribe right now before the chorus explodes!", 11.0, 3.1],
+        ["turtel", "Slow and steady under paper jungle trees!", 22.0, 3.1],
+        ["leo", "Raise your paws high — dance to the tropical breeze!", 25.5, 3.1]
+      ]
+    },
+    {
+      "id": "verse1",
+      "dur": 34.0,
+      "lines": [
+        ["turtel", "Remember the Waterfall? Zip took a shortcut down!", 0.5, 3.1],
+        ["zip", "Zip-zap! Blink once and I circled the town!", 4.0, 3.1],
+        ["turtel", "Slow and steady saves the day when rivers get wild!", 7.5, 3.1],
+        ["zip", "Just NEVER call me Gerald when I flash a smile!", 11.0, 3.1],
+        ["zip", "Three seconds flat! Whole Christmas tree done fast!", 20.0, 3.1],
+        ["turtel", "With a toaster on top?! Still laughing at that crash!", 23.5, 3.1]
+      ]
+    },
+    {
+      "id": "verse2",
+      "dur": 34.0,
+      "lines": [
+        ["mango", "Who ate the jungle feast? Hey — NOT MY FAULT!", 0.5, 3.1],
+        ["pip", "Caught you live! Wait — I got THREE followers now!", 4.0, 3.1],
+        ["mango", "Golden mango champion! Juggling snacks on the beat!", 7.5, 3.1],
+        ["pip", "Actually, bananas count as berries — super sweet!", 11.0, 3.1],
+        ["mango", "Zero regrets, big grins, spinning through the trees!", 20.0, 3.1],
+        ["pip", "Squawk! Drop a like right now or hear my gossip, please!", 23.5, 3.1]
+      ]
+    },
+    {
+      "id": "chorus2",
+      "dur": 32.0,
+      "lines": [
+        ["ellie", "Step left, stomp right! Shake the sandy floor!", 0.5, 3.1],
+        ["turtel", "Paper cutouts glowing, yeah we're back for more!", 4.0, 3.1],
+        ["zip", "Hop high, freeze frame! Hit the pose on time!", 7.5, 3.1],
+        ["mango", "From the beach to the cave, every beat's a rhyme!", 11.0, 3.1]
+      ]
+    },
+    {
+      "id": "verse3",
+      "dur": 36.0,
+      "lines": [
+        ["ellie", "Tiptoe past the lion — I'm an elephant, NOT a lift!", 0.5, 3.1],
+        ["leo", "Royal king of rhythm — wait, IS THAT A BUTTERFLY?!", 4.0, 3.1],
+        ["ellie", "Heavy stomp bass drop! Feel the whole night shake!", 11.5, 3.1],
+        ["snooze", "Sleeping since Tuesday… still won swimming GOLD… no wake.", 15.0, 3.5],
+        ["leo", "Captain Leo's back! Superhero cape glows in the dark!", 25.0, 3.1]
+      ]
+    },
+    {
+      "id": "verse4a",
+      "dur": 22.0,
+      "lines": [
+        ["fifi", "One leg balance! Hiding behind this tiny stick!", 0.5, 3.1],
+        ["coco", "Gentle storm hero! Saved the eggs real quick!", 4.0, 3.1],
+        ["fifi", "Pink feathers spinning — best style in the trees!", 13.0, 3.1],
+        ["coco", "Golden star on my snout — sweetest croc you'll see!", 16.5, 3.1]
+      ]
+    },
+    {
+      "id": "verse4b",
+      "dur": 22.0,
+      "lines": [
+        ["jaya", "Splash queen jaguar! Taught Zip to swim!", 0.5, 3.0],
+        ["hugo", "Wait a second… why'd that mossy rock open wide?!", 4.1, 3.0],
+        ["jaya", "Fast paws on the beat — catch me if you can!", 13.0, 3.1],
+        ["hugo", "Hugo in the building! Gentle hippo's number one fan!", 16.5, 3.1]
+      ]
+    },
+    {
+      "id": "finale",
+      "dur": 61.0,
+      "lines": [
+        ["turtel", "Key change! All eleven friends — hit the floor now!", 0.5, 3.1],
+        ["pip", "Four followers! The whole jungle's watching somehow!", 4.5, 3.1],
+        ["hugo", "Stomp the ground and jump! Hear the bass come alive!", 8.5, 3.1],
+        ["jaya", "Spin across the stage! Feel the rhythm arrive!", 12.5, 3.1],
+        ["fifi", "Strike the final pose! Best channel in the trees!", 30.0, 3.1],
+        ["coco", "New cartoons every day! Laughs in every scene!", 33.5, 3.1],
+        ["ellie", "Turtel Things Studio! Join the family today!", 37.0, 3.1],
+        ["turtel", "Slow and steady friends — let the big finale play!", 41.0, 3.1],
+        ["snooze", "Wait… did the song just start? Who turned off the light?", 53.5, 3.6]
+      ]
+    },
+    {
+      "id": "end",
+      "dur": 15.0,
+      "lines": []
+    }
+  ]
+}

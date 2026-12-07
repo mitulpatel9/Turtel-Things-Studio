@@ -1,7 +1,17 @@
+import {ArmRig, Gesture, GestureArms} from '../kit/gestures';
 import {BrowLine, ClosedEye, EyeActing, blinkNow, lookXY} from '../kit/eyes';
 import React from 'react';
 import {C, useBoil} from '../paper';
 import {Viseme} from '../upgrade';
+
+const FIFI_FRONT_RIG: ArmRig = {
+  sh: [36, -138], sh2: [-36, -138], face: [0, -340], eye: [-18, -356], eye2: [18, -356],
+  L: 62, w: 18, hand: 11, color: '#F48FB1', handColor: '#FCE4EC', front: true,
+};
+const FIFI_SIDE_RIG: ArmRig = {
+  sh: [10, -145], sh2: [-16, -145], face: [34, -390], eye: [36, -398],
+  L: 76, w: 20, hand: 12, color: '#F48FB1', handColor: '#FCE4EC', dark: '#D81B60',
+};
 
 export type FifiMood = 'proud' | 'surprised' | 'shy' | 'laugh' | 'drama' | 'curious' | 'shock';
 
@@ -22,6 +32,7 @@ export type FifiProps = {
   t?: number;
   tilt?: number;
   blush?: boolean;
+  gesture?: Gesture;
 } & EyeActing;
 
 export const Fifi: React.FC<FifiProps> = ({
@@ -41,6 +52,7 @@ export const Fifi: React.FC<FifiProps> = ({
   t = 0,
   tilt = 0,
   blush = false,
+  gesture,
   look,
   lookY,
   blink,
@@ -220,6 +232,7 @@ export const Fifi: React.FC<FifiProps> = ({
               </g>
             </g>
           </g>
+          <GestureArms kind={gesture} t={t} rig={FIFI_FRONT_RIG} filter={f} />
         </g>
       </svg>
     );
@@ -383,6 +396,7 @@ export const Fifi: React.FC<FifiProps> = ({
             </g>
           </g>
         </g>
+        <GestureArms kind={gesture} t={t} rig={FIFI_SIDE_RIG} filter={f} />
       </g>
     </svg>
   );

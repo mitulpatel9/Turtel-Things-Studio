@@ -71,6 +71,12 @@ import {HeroesEpisode, HeroesEpisodeThumb} from './heroes/HeroesEpisode';
 import {HeroShort, HeroShortThumb} from './heroshort/HeroShort';
 import {TrainingEpisode, TrainingEpisodeThumb} from './training/TrainingEpisode';
 import {TrainShort, TrainShortThumb} from './trainshort/TrainShort';
+import {MosquitoEpisode, MosquitoEpisodeThumb} from './mosquito/MosquitoEpisode';
+import {MosqShort, MosqShortThumb} from './mosqshort/MosqShort';
+import {MovieEpisode, MovieEpisodeThumb} from './movie/MovieEpisode';
+import {MovieShort, MovieShortThumb} from './movieshort/MovieShort';
+import {SongEpisode, SongEpisodeThumb} from './song/SongEpisode';
+import {SongShort, SongShortThumb} from './songshort/SongShort';
 import wifiEpTl from './wifiep/tl.json';
 import {SwimRace, SwimRaceThumb} from './swim/SwimRace';
 import swimTl from './swim/tl.json';
@@ -81,6 +87,11 @@ import {SnoozeWrappedShort, SnoozeWrappedThumb} from './wrapped/SnoozeWrappedSho
 import {WhoTookTheSnacks, WhoTookTheSnacksThumb} from './snacks/WhoTookTheSnacks';
 import {MangoDeceiveShort, MangoDeceiveThumb} from './snacks/MangoDeceiveShort';
 import {FifiPreview} from './cast/FifiPreview';
+import {HugoPreview} from './cast/HugoPreview';
+import {HugoEpisode, HugoEpisodeThumb} from './hugo/HugoEpisode';
+import {HugoShort, HugoShortThumb} from './hugoshort/HugoShort';
+import {XmasEpisode, XmasEpisodeThumb} from './xmas/XmasEpisode';
+import {XmasShort, XmasShortThumb} from './xmasshort/XmasShort';
 import {FifiEpisode, FifiEpisodeThumb} from './fifi/FifiEpisode';
 import {ShortFifi, ShortFifiThumb} from './fifi/ShortFifi';
 import {SnackShort, snackShortFrames} from './snack/SnackShort';
@@ -92,8 +103,11 @@ import {EyeTest} from './eyetest/EyeTest';
 import {GestureTest} from './eyetest/GestureTest';
 import {BounceTest} from './eyetest/BounceTest';
 import {KitDemo} from './eyetest/KitDemo';
+import {UpgradeShowcase, FrontCastSheet} from './eyetest/UpgradeShowcase';
 export const Root = () => (
   <>
+  <Composition id="UpgradeShowcase" component={UpgradeShowcase} durationInFrames={360} fps={30} width={1920} height={1080} />
+  <Still id="FrontCastSheet" component={FrontCastSheet} width={1920} height={1080} />
   <Composition id="KitDemo" component={KitDemo} durationInFrames={270} fps={30} width={1920} height={1080} />
   <Composition id="BounceTest" component={BounceTest} durationInFrames={150} fps={30} width={1920} height={1080} />
   <Still id="GestureTest" component={GestureTest} width={2000} height={1400} />
@@ -194,6 +208,14 @@ export const Root = () => (
   <Still id="TrainingEpisodeThumb" component={TrainingEpisodeThumb} width={1920} height={1080} />
   <Composition id="TrainShort" component={TrainShort} durationInFrames={1140} fps={30} width={1080} height={1920} />
   <Still id="TrainShortThumb" component={TrainShortThumb} width={1080} height={1920} />
+  <Composition id="MosquitoEpisode" component={MosquitoEpisode} durationInFrames={9000} fps={30} width={1920} height={1080} />
+  <Still id="MosquitoEpisodeThumb" component={MosquitoEpisodeThumb} width={1920} height={1080} />
+  <Composition id="MosqShort" component={MosqShort} durationInFrames={1140} fps={30} width={1080} height={1920} />
+  <Still id="MosqShortThumb" component={MosqShortThumb} width={1080} height={1920} />
+  <Composition id="MovieEpisode" component={MovieEpisode} durationInFrames={9000} fps={30} width={1920} height={1080} />
+  <Still id="MovieEpisodeThumb" component={MovieEpisodeThumb} width={1920} height={1080} />
+  <Composition id="MovieShort" component={MovieShort} durationInFrames={1140} fps={30} width={1080} height={1920} />
+  <Still id="MovieShortThumb" component={MovieShortThumb} width={1080} height={1920} />
   <Still id="WifiDiedThumb" component={WifiDiedThumb} width={1920} height={1080} />
   <Composition id="SwimRace" component={SwimRace} durationInFrames={Math.round(swimTl.duration * 30)} fps={30} width={1920} height={1080} />
   <Still id="SwimRaceThumb" component={SwimRaceThumb} width={1920} height={1080} />
@@ -215,9 +237,22 @@ export const Root = () => (
   <Composition id="MangoDeceiveShort" component={MangoDeceiveShort} durationInFrames={1020} fps={30} width={1080} height={1920} />
   <Still id="MangoDeceiveThumb" component={MangoDeceiveThumb} width={720} height={1280} />
   <Still id="FifiPreview" component={FifiPreview} width={1440} height={1080} />
+  <Still id="HugoPreview" component={HugoPreview} width={1920} height={1080} />
+  <Composition id="HugoEpisode" component={HugoEpisode} durationInFrames={9000} fps={30} width={1920} height={1080} />
+  <Still id="HugoEpisodeThumb" component={HugoEpisodeThumb} width={1920} height={1080} />
+  <Composition id="HugoShort" component={HugoShort} durationInFrames={1140} fps={30} width={1080} height={1920} />
+  <Still id="HugoShortThumb" component={HugoShortThumb} width={1080} height={1920} />
+  <Composition id="XmasEpisode" component={XmasEpisode} durationInFrames={9000} fps={30} width={1920} height={1080} />
+  <Still id="XmasEpisodeThumb" component={XmasEpisodeThumb} width={1920} height={1080} />
+  <Composition id="XmasShort" component={XmasShort} durationInFrames={1140} fps={30} width={1080} height={1920} />
+  <Still id="XmasShortThumb" component={XmasShortThumb} width={1080} height={1920} />
   <Composition id="FifiEpisode" component={FifiEpisode} durationInFrames={9600} fps={30} width={1920} height={1080} />
   <Still id="FifiEpisodeThumb" component={FifiEpisodeThumb} width={1920} height={1080} />
   <Composition id="ShortFifi" component={ShortFifi} durationInFrames={1020} fps={30} width={1080} height={1920} />
   <Still id="ShortFifiThumb" component={ShortFifiThumb} width={1080} height={1920} />
+  <Composition id="SongEpisode" component={SongEpisode} durationInFrames={9000} fps={30} width={1920} height={1080} />
+  <Still id="SongEpisodeThumb" component={SongEpisodeThumb} width={1920} height={1080} />
+  <Composition id="SongShort" component={SongShort} durationInFrames={1260} fps={30} width={1080} height={1920} />
+  <Still id="SongShortThumb" component={SongShortThumb} width={1080} height={1920} />
   </>
 );

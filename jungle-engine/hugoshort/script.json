@@ -1,0 +1,27 @@
+{
+  "title": "This Rock Has Eyes... Again",
+  "voices": {
+    "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+    "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+    "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+    "hugo": ["en-US-BrianNeural", {"rate": "-12%", "pitch": "-10Hz"}]
+  },
+  "scenes": [
+    {
+      "id": "short",
+      "dur": 38.0,
+      "lines": [
+        ["zip", "Best jumping rock in the jungle!", 0.6],
+        ["zip", "Watch this landing!", 3.6],
+        ["hugo", "Uh... excuse me.", 7.0],
+        ["zip", "THAT ROCK HAS EYES AGAIN!", 9.8],
+        ["mango", "Ha! How do you fall for that TWICE?!", 13.6],
+        ["zip", "Because he looks like a rock!", 17.4],
+        ["zip", "See? THAT one next to him is a real rock!", 21.0],
+        ["hugo", "Actually... I moved over here.", 25.8],
+        ["zip", "WHY DO ALL THE ROCKS TALK?!", 29.8],
+        ["turtel", "Hugo, stop pretending to be furniture!", 33.8]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "scenes": [
+    {
+      "id": "main",
+      "dur": 42.0,
+      "lines": [
+        ["zip", "Can ALL ELEVEN jungle friends hit ONE beat?!", 0.2, 1.8],
+        ["turtel", "Slow and steady groove!", 2.5, 1.5],
+        ["zip", "Faster — don't call me GERALD!", 4.5, 1.6],
+        ["mango", "Banana moonwalk! Not my fault!", 6.6, 1.6],
+        ["pip", "Three followers watching live!", 8.7, 1.6],
+        ["ellie", "Bass drop stomp! NOT a lift!", 10.8, 1.6],
+        ["leo", "Royal mane — WAIT, A BUTTERFLY?!", 13.0, 1.7],
+        ["snooze", "Slept since Tuesday… still won gold.", 15.6, 2.2],
+        ["fifi", "One leg pose!", 19.2, 1.3],
+        ["coco", "Gentle storm croc!", 21.1, 1.3],
+        ["jaya", "Jaguar splash leap!", 23.0, 1.3],
+        ["hugo", "Wait — that rock has EYES!", 25.0, 1.6],
+        ["turtel", "Turtel Things Studio — dance every day!", 32.5, 2.2],
+        ["snooze", "Wait… can we start the song now?", 37.8, 2.6]
+      ]
+    }
+  ]
+}

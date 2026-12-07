@@ -29,7 +29,17 @@ export const Captions: React.FC<{t: number; font: string; words?: W[]; top?: num
   const g = groups[gi];
   const pop = interpolate(t, [g[0].s - 0.05, g[0].s + 0.2], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.spring({damping: 12})});
   const zip = g[0].who !== 'turtel';
-  const tint = ({zip: '#F6D9D3', mango: '#F3E0C8', ellie: '#E4DDF0', snooze: '#E3EAD8', leo: '#FFEAA7'} as any)[g[0].who] || '#FBF7EE';
+  const tint = ({
+    zip: '#F6D9D3',
+    mango: '#F3E0C8',
+    ellie: '#E4DDF0',
+    snooze: '#E3EAD8',
+    leo: '#FFEAA7',
+    fifi: '#FCE4EC',
+    coco: '#DCEAD7',
+    jaya: '#FCE8C8',
+    hugo: '#E5E7F0',
+  } as any)[g[0].who] || '#FBF7EE';
   const tilt = (gi % 2 ? 1 : -1) * 1.2;
   return (
     <div style={{position: 'absolute', left: 0, right: 0, top, display: 'flex', justifyContent: 'center'}}>

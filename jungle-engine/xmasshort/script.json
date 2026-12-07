@@ -1,0 +1,18 @@
+{
+  "title": "Zip Decorates in 3 Seconds",
+  "scenes": [
+    {
+      "id": "main",
+      "dur": 38.0,
+      "lines": [
+        ["zip", "Already done! Three seconds flat!", 2.2],
+        ["turtel", "Zip... why is there a banana and a toaster on our tree?", 6.2],
+        ["zip", "Speed art! Beat THAT, slowpoke!", 12.2],
+        ["pip", "Uh... my three followers see one loose twig.", 17.6],
+        ["zip", "Nothing can stop this masterpiece!", 22.8],
+        ["turtel", "Every single ornament landed on your ears.", 29.2],
+        ["snooze", "Needs more glitter... since Tuesday.", 33.4]
+      ]
+    }
+  ]
+}

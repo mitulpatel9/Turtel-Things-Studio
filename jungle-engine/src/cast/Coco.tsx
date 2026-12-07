@@ -4,6 +4,7 @@
 //             walk cycle via `walking` + `t`, mouth via `mouth` (0..1), swim pose via `swim` (body sinks, only eyes/snout show above water).
 // CocoFront = front pose for talking close-ups; lip-sync via `viseme`.
 import React from 'react';
+import {ArmRig, Gesture, GestureArms} from '../kit/gestures';
 import {BrowLine, ClosedEye, EyeActing, blinkNow, lookXY} from '../kit/eyes';
 import {C, useBoil} from '../paper';
 import {Viseme} from '../upgrade';
@@ -12,9 +13,18 @@ export type CocoMood = 'happy' | 'shy' | 'shock' | 'sad' | 'smug' | 'angry';
 const SKIN = '#5E8F50', SKIN_D = '#4A7A40', BELLY = '#C9D9A0', TOOTH = '#FBF7EE';
 const moodBrow = (m: CocoMood) => (m === 'happy' ? 'happy' : m === 'shy' || m === 'sad' ? 'sad' : m === 'shock' ? 'up' : m === 'angry' ? 'angry' : undefined);
 
-export type CocoProps = {x: number; y: number; scale?: number; flip?: boolean; t?: number; mood?: CocoMood; mouth?: number; walking?: boolean; swim?: number; carry?: React.ReactNode} & EyeActing;
+const SIDE_RIG: ArmRig = {
+  sh: [75, -72], sh2: [108, -72], face: [168, -110], eye: [170, -130],
+  L: 78, w: 24, hand: 14, color: SKIN, handColor: SKIN_D, dark: SKIN_D,
+};
+const FRONT_RIG: ArmRig = {
+  sh: [110, -130], sh2: [-110, -130], face: [0, -270], eye: [-56, -336], eye2: [56, -336],
+  L: 96, w: 26, hand: 15, color: SKIN, handColor: SKIN_D, front: true,
+};
 
-export const Coco: React.FC<CocoProps> = ({x, y, scale = 1, flip, t = 0, mood = 'happy', mouth = 0, walking, swim = 0, carry, look, lookY, blink, autoBlink, brow}) => {
+export type CocoProps = {x: number; y: number; scale?: number; flip?: boolean; t?: number; mood?: CocoMood; mouth?: number; walking?: boolean; swim?: number; carry?: React.ReactNode; gesture?: Gesture} & EyeActing;
+
+export const Coco: React.FC<CocoProps> = ({x, y, scale = 1, flip, t = 0, mood = 'happy', mouth = 0, walking, swim = 0, carry, gesture, look, lookY, blink, autoBlink, brow}) => {
   const f = `url(#paper${useBoil()})`;
   const lk = lookXY({look, lookY}, 4, 3);
   const closed = blinkNow({blink, autoBlink}, t, 6);
@@ -82,6 +92,7 @@ export const Coco: React.FC<CocoProps> = ({x, y, scale = 1, flip, t = 0, mood = 
           <rect x={40 + leg(Math.PI)} y={-50 - lift(Math.PI)} width={38} height={54} rx={15} fill={SKIN} />
           {[-150, 40].map((lx, i) => <path key={i} d={`M ${lx + leg(i ? Math.PI : 0) - 4} ${4 - lift(i ? Math.PI : 0)} l 12 -8 l 12 8 l 12 -8 l 12 8`} stroke={SKIN_D} strokeWidth={4} fill="none" />)}
         </g>
+        <GestureArms kind={gesture} t={t} rig={SIDE_RIG} filter={f} />
       </g>
     </svg>
   );
@@ -89,7 +100,7 @@ export const Coco: React.FC<CocoProps> = ({x, y, scale = 1, flip, t = 0, mood = 
 
 // Front pose (talking close-ups). (x, y) = ground point.
 const VIS: Record<Viseme, number> = {rest: 0, mbp: 0, mid: 0.45, open: 0.9, wide: 0.6, round: 0.55, fv: 0.25};
-export const CocoFront: React.FC<{x: number; y: number; scale?: number; t?: number; mood?: CocoMood; viseme?: Viseme; mouth?: number} & EyeActing> = ({x, y, scale = 1, t = 0, mood = 'happy', viseme = 'rest', mouth, look, lookY, blink, autoBlink, brow}) => {
+export const CocoFront: React.FC<{x: number; y: number; scale?: number; t?: number; mood?: CocoMood; viseme?: Viseme; mouth?: number; gesture?: Gesture} & EyeActing> = ({x, y, scale = 1, t = 0, mood = 'happy', viseme = 'rest', mouth, gesture, look, lookY, blink, autoBlink, brow}) => {
   const f = `url(#paper${useBoil()})`;
   const lk = lookXY({look, lookY}, 5, 4);
   const closed = blinkNow({blink, autoBlink}, t, 6);
@@ -129,6 +140,7 @@ export const CocoFront: React.FC<{x: number; y: number; scale?: number; t?: numb
         ))}
         <BrowLine cx={-56} cy={-372} w={34} kind={b as any} inner={1} />
         <BrowLine cx={56} cy={-372} w={34} kind={b as any} inner={-1} />
+        <GestureArms kind={gesture} t={t} rig={FRONT_RIG} filter={f} />
       </g>
     </svg>
   );

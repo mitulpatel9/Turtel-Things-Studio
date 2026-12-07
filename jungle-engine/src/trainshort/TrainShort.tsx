@@ -95,8 +95,9 @@ export const TrainShortThumb: React.FC = () => {
   return (
     <AbsoluteFill style={{background: C.cream}}>
       <PaperDefs />
-      <Garden t={t} cam={{cx: LX, cy: 860, z: 3.2}} vw={W} vh={H}>
-        <MangoJ x={LX} y={GG - 180} rot={-20} tc={t} brow="happy" shock={1} gesture="point" />
+      <Garden t={t} cam={{cx: LX + 60, cy: 760, z: 3.2}} vw={W} vh={H}>
+        <Zip x={LX + 140} y={GG} scale={0.56} flip t={t} brow="up" shock={1} look={1} lookY={-1} />
+        <MangoJ x={LX + 10} y={GG - 200} rot={-20} tc={t} brow="happy" shock={1} gesture="point" />
         <Svg>{[0, 1, 2].map((i) => <path key={i} d={`M ${LX + 120 + i * 30} ${GG - 330 + i * 50} l 120 -60`} stroke="#FBF7EE" strokeWidth={9} strokeLinecap="round" />)}</Svg>
       </Garden>
       <div style={{position: 'absolute', left: 0, right: 0, top: 300, textAlign: 'center'}}><span style={{display: 'inline-block', background: C.brick, color: '#FBF7EE', fontFamily: F, fontWeight: 800, fontSize: 104, lineHeight: 1.05, padding: '8px 36px', transform: 'rotate(-3deg)', textShadow: '4px 4px 0 #2B2B2B'}}>HERO<br />LANDING?!</span></div>

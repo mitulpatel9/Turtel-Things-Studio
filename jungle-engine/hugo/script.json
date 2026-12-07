@@ -1,0 +1,148 @@
+{
+  "title": "New Friend: Hugo the Hippo",
+  "voices": {
+    "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+    "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+    "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+    "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+    "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+    "snooze": ["en-US-GuyNeural", {"rate": "-42%", "pitch": "-14Hz"}],
+    "leo": ["en-US-ChristopherNeural", {"rate": "-4%", "pitch": "-2Hz"}],
+    "coco": ["en-US-EricNeural", {"rate": "-8%", "pitch": "-6Hz"}],
+    "hugo": ["en-US-BrianNeural", {"rate": "-12%", "pitch": "-10Hz"}]
+  },
+  "scenes": [
+    {
+      "id": "cold",
+      "dur": 10.0,
+      "lines": [
+        ["zip", "Ooh! Best jumping rock ever!", 1.4],
+        ["hugo", "Uh... excuse me.", 5.1],
+        ["zip", "THAT ROCK JUST TALKED!", 7.2]
+      ]
+    },
+    {
+      "id": "intro",
+      "dur": 2.2,
+      "lines": []
+    },
+    {
+      "id": "meet",
+      "dur": 28.0,
+      "lines": [
+        ["turtel", "Zip, slow down! Wait... I know that rock!", 0.8],
+        ["hugo", "Hi guys. I'm Hugo.", 5.2],
+        ["zip", "THE SNEEZING HIPPO FROM THE WATERFALL?!", 7.8],
+        ["hugo", "Sorry! Everyone always thinks I'm a stone.", 11.4],
+        ["turtel", "Don't worry, Hugo! Come to our jungle picnic!", 15.6],
+        ["pip", "Rule number one: DO NOT curl up!", 19.6],
+        ["hugo", "Deal! No more looking like a rock!", 23.4]
+      ]
+    },
+    {
+      "id": "picnic",
+      "dur": 36.0,
+      "lines": [
+        ["ellie", "Snacks are ready! Who wants fruit?", 1.0],
+        ["mango", "Whoa! A mossy picnic table!", 5.2],
+        ["pip", "Careful, Mango. That table looks weirdly warm.", 9.4],
+        ["mango", "Best table in the jungle!", 14.2],
+        ["hugo", "Mmm... did somebody order bananas?", 18.0],
+        ["mango", "WHOA! MY BANANAS!", 22.8],
+        ["hugo", "Oops! Did I move again?", 26.8],
+        ["turtel", "Hugo, you can't nap near snacks.", 30.8]
+      ]
+    },
+    {
+      "id": "chase",
+      "dur": 28.0,
+      "lines": [
+        ["zip", "I have a plan! Rocks never move fast!", 0.8],
+        ["zip", "Just bounce like me! Hop, hop, hop!", 5.2],
+        ["hugo", "Okay... here goes ONE tiny hop!", 10.2],
+        ["pip", "WHOA! THE GROUND IS SHAKING!", 15.6],
+        ["snooze", "Earthquake... since Tuesday...", 19.8],
+        ["zip", "Maybe... stick to walking.", 24.4]
+      ]
+    },
+    {
+      "id": "makeover",
+      "dur": 38.0,
+      "lines": [
+        ["pip", "Plan B! Bright jungle flowers!", 1.0],
+        ["mango", "Plus a sign that literally says NOT A ROCK!", 5.0],
+        ["hugo", "Do I look fancy now?", 10.2],
+        ["turtel", "Nobody could confuse you now!", 14.0],
+        ["leo", "Ooh. What a fancy decorated garden bench!", 18.4],
+        ["hugo", "Uh... hi, Leo.", 24.4],
+        ["leo", "THE BENCH SAID HI?!", 28.0],
+        ["mango", "Not my fault! The flowers looked cozy!", 32.2]
+      ]
+    },
+    {
+      "id": "storm",
+      "dur": 30.0,
+      "lines": [
+        ["turtel", "Okay squad, welcome feast is across Sunset River!", 0.8],
+        ["ellie", "Wait... where did the log bridge go?!", 6.2],
+        ["zip", "The river washed it away!", 10.6],
+        ["mango", "No snacks?! This is an emergency!", 14.4],
+        ["pip", "I can fly across! Bye!", 18.8],
+        ["turtel", "Pip, get back here! Think, everyone!", 23.0]
+      ]
+    },
+    {
+      "id": "low",
+      "dur": 24.0,
+      "lines": [
+        ["zip", "Stand back! Super speed jump!", 0.8],
+        ["zip", "Cold! Too deep! Help!", 5.8],
+        ["ellie", "I can't carry everybody in fast water.", 9.8],
+        ["hugo", "I'm sorry, guys. I'm way too heavy.", 14.2],
+        ["hugo", "Hippos can't even float or swim...", 19.0]
+      ]
+    },
+    {
+      "id": "fact",
+      "dur": 26.0,
+      "lines": [
+        ["turtel", "Wait a second! Say that again!", 0.8],
+        ["hugo", "I'm too heavy to float?", 4.6],
+        ["turtel", "YES! Hippos don't swim! You WALK on the riverbed!", 8.2],
+        ["pip", "Wait, REALLY?! Heavy feet work underwater?!", 13.4],
+        ["turtel", "And adult hippos hold their breath up to five minutes!", 17.8],
+        ["hugo", "Wait... so my rock weight is a SUPERPOWER?!", 22.2]
+      ]
+    },
+    {
+      "id": "ferry",
+      "dur": 42.0,
+      "lines": [
+        ["hugo", "All aboard the Hippo Ferry!", 1.2],
+        ["zip", "Whoa! Look at him stomp underwater!", 5.8],
+        ["mango", "Best boat ever! And it's mossy!", 11.2],
+        ["ellie", "I'm walking right behind you, Hugo!", 16.4],
+        ["pip", "Full steam ahead, Captain Boulder!", 21.8],
+        ["coco", "Wait... is that a hippo river bus?!", 27.2],
+        ["hugo", "Next stop: jungle welcome feast!", 32.4],
+        ["turtel", "Three cheers for Hugo!", 37.2]
+      ]
+    },
+    {
+      "id": "button",
+      "dur": 20.8,
+      "lines": [
+        ["turtel", "Welcome to the squad, Hugo!", 0.8],
+        ["zip", "Wait... where did Hugo go?", 4.8],
+        ["pip", "Uhh... which mossy rock is he?", 9.0],
+        ["hugo", "Uh... it's me in the middle.", 14.0],
+        ["mango", "NEVER CHANGE, HUGO!", 17.4]
+      ]
+    },
+    {
+      "id": "end",
+      "dur": 15.0,
+      "lines": []
+    }
+  ]
+}

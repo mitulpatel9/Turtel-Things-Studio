@@ -1,0 +1,442 @@
+[
+ {
+  "id": "1",
+  "who": "pip",
+  "text": "I didn't say anything!"
+ },
+ {
+  "id": "2",
+  "who": "mango",
+  "text": "Your popcorn did."
+ },
+ {
+  "id": "3",
+  "who": "pip",
+  "text": "Okay. Who's that? Is he bad?"
+ },
+ {
+  "id": "4",
+  "who": "turtel",
+  "text": "Squad! Big news!"
+ },
+ {
+  "id": "5",
+  "who": "turtel",
+  "text": "The Mega Squad movie comes out tonight!"
+ },
+ {
+  "id": "6",
+  "who": "zip",
+  "text": "YES! Can we watch it?"
+ },
+ {
+  "id": "7",
+  "who": "turtel",
+  "text": "We'll make our own jungle cinema."
+ },
+ {
+  "id": "8",
+  "who": "ellie",
+  "text": "We need a screen, a light, snacks and seats."
+ },
+ {
+  "id": "9",
+  "who": "pip",
+  "text": "And talking! Lots of talking!"
+ },
+ {
+  "id": "10",
+  "who": "zip",
+  "text": "NO talking, Pip!"
+ },
+ {
+  "id": "11",
+  "who": "pip",
+  "text": "Quiet talking?"
+ },
+ {
+  "id": "12",
+  "who": "mango",
+  "text": "Zero talking."
+ },
+ {
+  "id": "13",
+  "who": "mango",
+  "text": "Leave the screen to me!"
+ },
+ {
+  "id": "14",
+  "who": "zip",
+  "text": "Mango? Where did you go?"
+ },
+ {
+  "id": "15",
+  "who": "mango",
+  "text": "Mmmf! I'm IN the screen!"
+ },
+ {
+  "id": "16",
+  "who": "ellie",
+  "text": "A screen, not a costume."
+ },
+ {
+  "id": "17",
+  "who": "turtel",
+  "text": "Perfect! Wait... there's a hole."
+ },
+ {
+  "id": "18",
+  "who": "mango",
+  "text": "Now it has a face!"
+ },
+ {
+  "id": "19",
+  "who": "pip",
+  "text": "Best movie ever. Five stars."
+ },
+ {
+  "id": "20",
+  "who": "turtel",
+  "text": "Ellie, patch it with a leaf."
+ },
+ {
+  "id": "21",
+  "who": "mango",
+  "text": "Hey! I'm still in here!"
+ },
+ {
+  "id": "22",
+  "who": "turtel",
+  "text": "Now we need a light."
+ },
+ {
+  "id": "23",
+  "who": "pip",
+  "text": "Fireflies! They glow!"
+ },
+ {
+  "id": "24",
+  "who": "zip",
+  "text": "Super speed! Be right back!"
+ },
+ {
+  "id": "25",
+  "who": "zip",
+  "text": "Got a jar full!"
+ },
+ {
+  "id": "26",
+  "who": "ellie",
+  "text": "Zip... those are bees."
+ },
+ {
+  "id": "27",
+  "who": "zip",
+  "text": "Oh. Hi, bees."
+ },
+ {
+  "id": "28",
+  "who": "mango",
+  "text": "Why is it always bees?!"
+ },
+ {
+  "id": "29",
+  "who": "zip",
+  "text": "Try number two!"
+ },
+ {
+  "id": "30",
+  "who": "turtel",
+  "text": "Fireflies! Well done, Zip."
+ },
+ {
+  "id": "31",
+  "who": "pip",
+  "text": "Hi, little glowy friends!"
+ },
+ {
+  "id": "32",
+  "who": "ellie",
+  "text": "Snacks! I brought corn."
+ },
+ {
+  "id": "33",
+  "who": "zip",
+  "text": "Corn isn't popcorn."
+ },
+ {
+  "id": "34",
+  "who": "ellie",
+  "text": "It needs heat."
+ },
+ {
+  "id": "35",
+  "who": "zip",
+  "text": "I can run around it really fast!"
+ },
+ {
+  "id": "36",
+  "who": "pip",
+  "text": "It's raining popcorn!"
+ },
+ {
+  "id": "37",
+  "who": "mango",
+  "text": "Where did it all go?"
+ },
+ {
+  "id": "38",
+  "who": "turtel",
+  "text": "Snooze ate all of it."
+ },
+ {
+  "id": "39",
+  "who": "snooze",
+  "text": "Mmm... more please."
+ },
+ {
+  "id": "40",
+  "who": "turtel",
+  "text": "Everyone, take a seat!"
+ },
+ {
+  "id": "41",
+  "who": "zip",
+  "text": "Ellie! We can't see!"
+ },
+ {
+  "id": "42",
+  "who": "ellie",
+  "text": "Oh! Sorry!"
+ },
+ {
+  "id": "43",
+  "who": "mango",
+  "text": "Now I see half an ear."
+ },
+ {
+  "id": "44",
+  "who": "ellie",
+  "text": "I'll lie down."
+ },
+ {
+  "id": "45",
+  "who": "pip",
+  "text": "Now there's a trunk in the movie."
+ },
+ {
+  "id": "46",
+  "who": "turtel",
+  "text": "Ellie, sit at the back."
+ },
+ {
+  "id": "47",
+  "who": "ellie",
+  "text": "But then I'm alone back there."
+ },
+ {
+  "id": "48",
+  "who": "turtel",
+  "text": "Not alone. We'll sit on you!"
+ },
+ {
+  "id": "49",
+  "who": "zip",
+  "text": "Best seats in the jungle!"
+ },
+ {
+  "id": "50",
+  "who": "pip",
+  "text": "Ooh! Who's that?"
+ },
+ {
+  "id": "51",
+  "who": "zip",
+  "text": "Shh! The hero."
+ },
+ {
+  "id": "52",
+  "who": "pip",
+  "text": "Is he strong? He looks strong."
+ },
+ {
+  "id": "53",
+  "who": "mango",
+  "text": "Pip! Shh!"
+ },
+ {
+  "id": "54",
+  "who": "pip",
+  "text": "Who's the guy with horns?"
+ },
+ {
+  "id": "55",
+  "who": "turtel",
+  "text": "The villain. Shh."
+ },
+ {
+  "id": "56",
+  "who": "pip",
+  "text": "I bet that's his brother."
+ },
+ {
+  "id": "57",
+  "who": "zip",
+  "text": "Wait... it IS his brother!"
+ },
+ {
+  "id": "58",
+  "who": "mango",
+  "text": "Pip, did you see this already?!"
+ },
+ {
+  "id": "59",
+  "who": "pip",
+  "text": "No! I just talk a lot."
+ },
+ {
+  "id": "60",
+  "who": "ellie",
+  "text": "Then please talk a little less."
+ },
+ {
+  "id": "61",
+  "who": "pip",
+  "text": "Okay. Talking less. Starting... now."
+ },
+ {
+  "id": "62",
+  "who": "pip",
+  "text": "Is it over? Who wins?"
+ },
+ {
+  "id": "63",
+  "who": "zip",
+  "text": "No, no, NO! The lights!"
+ },
+ {
+  "id": "64",
+  "who": "mango",
+  "text": "The fireflies went home!"
+ },
+ {
+  "id": "65",
+  "who": "ellie",
+  "text": "Right before the big ending."
+ },
+ {
+  "id": "66",
+  "who": "zip",
+  "text": "We'll never know who wins."
+ },
+ {
+  "id": "67",
+  "who": "turtel",
+  "text": "Hmm. Maybe we can know."
+ },
+ {
+  "id": "68",
+  "who": "turtel",
+  "text": "Pip. You guessed everything so far."
+ },
+ {
+  "id": "69",
+  "who": "pip",
+  "text": "I DID guess everything!"
+ },
+ {
+  "id": "70",
+  "who": "turtel",
+  "text": "So tell us the ending."
+ },
+ {
+  "id": "71",
+  "who": "pip",
+  "text": "Okay! The hero stands up..."
+ },
+ {
+  "id": "72",
+  "who": "pip",
+  "text": "The villain laughs!"
+ },
+ {
+  "id": "73",
+  "who": "mango",
+  "text": "Mwa ha ha!"
+ },
+ {
+  "id": "74",
+  "who": "pip",
+  "text": "The hero runs SUPER fast!"
+ },
+ {
+  "id": "75",
+  "who": "pip",
+  "text": "Then a GIANT appears!"
+ },
+ {
+  "id": "76",
+  "who": "ellie",
+  "text": "Hello. I'm the giant."
+ },
+ {
+  "id": "77",
+  "who": "pip",
+  "text": "The giant helps the hero!"
+ },
+ {
+  "id": "78",
+  "who": "pip",
+  "text": "And the brothers hug. The end!"
+ },
+ {
+  "id": "79",
+  "who": "zip",
+  "text": "Wait! The real movie is back!"
+ },
+ {
+  "id": "80",
+  "who": "mango",
+  "text": "It's the SAME ending!"
+ },
+ {
+  "id": "81",
+  "who": "turtel",
+  "text": "Pip, you're the best talker in the jungle."
+ },
+ {
+  "id": "82",
+  "who": "pip",
+  "text": "So I can talk during the next movie?"
+ },
+ {
+  "id": "83",
+  "who": "zip",
+  "text": "NO!"
+ },
+ {
+  "id": "84",
+  "who": "zip",
+  "text": "Wait! There's more after the end!"
+ },
+ {
+  "id": "85",
+  "who": "king",
+  "text": "Bzzz! Did you miss me?"
+ },
+ {
+  "id": "86",
+  "who": "mango",
+  "text": "NOT HIM!"
+ },
+ {
+  "id": "87",
+  "who": "king",
+  "text": "I'll be back. In part two!"
+ },
+ {
+  "id": "88",
+  "who": "snooze",
+  "text": "Is the movie... starting?"
+ }
+]

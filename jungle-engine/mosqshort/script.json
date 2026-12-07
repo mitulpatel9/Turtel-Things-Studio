@@ -1,0 +1,27 @@
+{
+ "title": "POV: The Villain's Plan Is Tiny (Short)",
+ "voices": {
+  "turtel": ["en-US-AndrewNeural", {"rate": "-6%", "pitch": "-2Hz"}],
+  "zip": ["en-US-AnaNeural", {"rate": "+18%", "pitch": "+6Hz"}],
+  "mango": ["en-US-GuyNeural", {"rate": "+10%", "pitch": "+14Hz"}],
+  "pip": ["en-GB-MaisieNeural", {"rate": "+22%", "pitch": "+12Hz"}],
+  "ellie": ["en-US-JennyNeural", {"rate": "-10%", "pitch": "-8Hz"}],
+  "king": ["en-GB-ThomasNeural", {"rate": "+16%", "pitch": "+28Hz"}]
+ },
+ "scenes": [
+  {"id": "short", "dur": 38, "lines": [
+   ["king", "Behold! My EVIL plan!", 0.3],
+   ["zip", "Ooh. World domination?", 3.2],
+   ["king", "I will bite one ankle.", 5.8],
+   ["pip", "That's it?", 9.4],
+   ["king", "Then ANOTHER ankle!", 11.2],
+   ["ellie", "Should we be scared?", 14.6],
+   ["mango", "I'm a little scared.", 17.2],
+   ["king", "Final step! The big toe!", 20.4],
+   ["king", "OW! Toenail! Too hard!", 25.8],
+   ["turtel", "Villain defeated.", 29.4],
+   ["king", "I'll be back! Maybe Thursday!", 31.4],
+   ["king", "Behold! My NEXT evil plan!", 35.0]
+  ]}
+ ]
+}

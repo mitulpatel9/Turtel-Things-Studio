@@ -748,6 +748,210 @@
     "file": "public/sfx/voice/crowd/boo.mp3",
     "says": "crowd boo"
    }
+  },
+  "hugo": {
+   "laugh": {
+    "file": "public/sfx/voice/hugo/laugh.mp3",
+    "says": "Ha ha ha!"
+   },
+   "giggle": {
+    "file": "public/sfx/voice/hugo/giggle.mp3",
+    "says": "Hee hee hee!"
+   },
+   "gasp": {
+    "file": "public/sfx/voice/hugo/gasp.mp3",
+    "says": "Huh!"
+   },
+   "whoa": {
+    "file": "public/sfx/voice/hugo/whoa.mp3",
+    "says": "Whoa!"
+   },
+   "wow": {
+    "file": "public/sfx/voice/hugo/wow.mp3",
+    "says": "Wow!"
+   },
+   "ooh": {
+    "file": "public/sfx/voice/hugo/ooh.mp3",
+    "says": "Ooooh!"
+   },
+   "huh": {
+    "file": "public/sfx/voice/hugo/huh.mp3",
+    "says": "Huh?"
+   },
+   "what": {
+    "file": "public/sfx/voice/hugo/what.mp3",
+    "says": "What?!"
+   },
+   "scream": {
+    "file": "public/sfx/voice/hugo/scream.mp3",
+    "says": "Aaaaah!"
+   },
+   "no": {
+    "file": "public/sfx/voice/hugo/no.mp3",
+    "says": "Nooooo!"
+   },
+   "yay": {
+    "file": "public/sfx/voice/hugo/yay.mp3",
+    "says": "Yaaay!"
+   },
+   "yes": {
+    "file": "public/sfx/voice/hugo/yes.mp3",
+    "says": "Yes!"
+   },
+   "ugh": {
+    "file": "public/sfx/voice/hugo/ugh.mp3",
+    "says": "Ugh."
+   },
+   "hmm": {
+    "file": "public/sfx/voice/hugo/hmm.mp3",
+    "says": "Hmmm..."
+   },
+   "uhoh": {
+    "file": "public/sfx/voice/hugo/uhoh.mp3",
+    "says": "Uh-oh."
+   },
+   "ow": {
+    "file": "public/sfx/voice/hugo/ow.mp3",
+    "says": "Ow!"
+   },
+   "oops": {
+    "file": "public/sfx/voice/hugo/oops.mp3",
+    "says": "Oops!"
+   },
+   "phew": {
+    "file": "public/sfx/voice/hugo/phew.mp3",
+    "says": "Phew!"
+   },
+   "eww": {
+    "file": "public/sfx/voice/hugo/eww.mp3",
+    "says": "Ewww!"
+   },
+   "hey": {
+    "file": "public/sfx/voice/hugo/hey.mp3",
+    "says": "Hey!"
+   },
+   "shh": {
+    "file": "public/sfx/voice/hugo/shh.mp3",
+    "says": "Shhh!"
+   },
+   "achoo": {
+    "file": "public/sfx/voice/hugo/achoo.mp3",
+    "says": "Ah... ah... ACHOO!"
+   },
+   "yawn": {
+    "file": "public/sfx/voice/hugo/yawn.mp3",
+    "says": "Aaaaah... hmm."
+   },
+   "nope": {
+    "file": "public/sfx/voice/hugo/nope.mp3",
+    "says": "Nope."
+   },
+   "sigh": {
+    "file": "public/sfx/voice/hugo/sigh.mp3",
+    "says": "Haaah..."
+   }
+  },
+  "coco": {
+   "laugh": {
+    "file": "public/sfx/voice/coco/laugh.mp3",
+    "says": "Ha ha ha!"
+   },
+   "giggle": {
+    "file": "public/sfx/voice/coco/giggle.mp3",
+    "says": "Hee hee hee!"
+   },
+   "gasp": {
+    "file": "public/sfx/voice/coco/gasp.mp3",
+    "says": "Huh!"
+   },
+   "whoa": {
+    "file": "public/sfx/voice/coco/whoa.mp3",
+    "says": "Whoa!"
+   },
+   "wow": {
+    "file": "public/sfx/voice/coco/wow.mp3",
+    "says": "Wow!"
+   },
+   "ooh": {
+    "file": "public/sfx/voice/coco/ooh.mp3",
+    "says": "Ooooh!"
+   },
+   "huh": {
+    "file": "public/sfx/voice/coco/huh.mp3",
+    "says": "Huh?"
+   },
+   "what": {
+    "file": "public/sfx/voice/coco/what.mp3",
+    "says": "What?!"
+   },
+   "scream": {
+    "file": "public/sfx/voice/coco/scream.mp3",
+    "says": "Aaaaah!"
+   },
+   "no": {
+    "file": "public/sfx/voice/coco/no.mp3",
+    "says": "Nooooo!"
+   },
+   "yay": {
+    "file": "public/sfx/voice/coco/yay.mp3",
+    "says": "Yaaay!"
+   },
+   "yes": {
+    "file": "public/sfx/voice/coco/yes.mp3",
+    "says": "Yes!"
+   },
+   "ugh": {
+    "file": "public/sfx/voice/coco/ugh.mp3",
+    "says": "Ugh."
+   },
+   "hmm": {
+    "file": "public/sfx/voice/coco/hmm.mp3",
+    "says": "Hmmm..."
+   },
+   "uhoh": {
+    "file": "public/sfx/voice/coco/uhoh.mp3",
+    "says": "Uh-oh."
+   },
+   "ow": {
+    "file": "public/sfx/voice/coco/ow.mp3",
+    "says": "Ow!"
+   },
+   "oops": {
+    "file": "public/sfx/voice/coco/oops.mp3",
+    "says": "Oops!"
+   },
+   "phew": {
+    "file": "public/sfx/voice/coco/phew.mp3",
+    "says": "Phew!"
+   },
+   "eww": {
+    "file": "public/sfx/voice/coco/eww.mp3",
+    "says": "Ewww!"
+   },
+   "hey": {
+    "file": "public/sfx/voice/coco/hey.mp3",
+    "says": "Hey!"
+   },
+   "shh": {
+    "file": "public/sfx/voice/coco/shh.mp3",
+    "says": "Shhh!"
+   },
+   "achoo": {
+    "file": "public/sfx/voice/coco/achoo.mp3",
+    "says": "Ah... ah... ACHOO!"
+   },
+   "yawn": {
+    "file": "public/sfx/voice/coco/yawn.mp3",
+    "says": "Aaaaah... hmm."
+   },
+   "nope": {
+    "file": "public/sfx/voice/coco/nope.mp3",
+    "says": "Nope."
+   },
+   "sigh": {
+    "file": "public/sfx/voice/coco/sigh.mp3",
+    "says": "Haaah..."
+   }
   }
  }
 }

@@ -11,6 +11,7 @@ jungle-engine/9600/
 # Raw downloaded archives & local binaries
 downloads/
 whisper.cpp/
+jungle-engine/tools/bin/
 
 # Rendered video outputs & large media files (exceed GitHub 100 MB limit)
 *.mp4

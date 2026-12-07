@@ -1,5 +1,6 @@
 import React from 'react';
-import {BrowLine, EyeActing, lookXY} from '../kit/eyes';
+import {BrowLine, ClosedEye, EyeActing, blinkNow, lookXY} from '../kit/eyes';
+import {ArmRig, Gesture, GestureArms} from '../kit/gestures';
 import {AbsoluteFill, Easing, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Audio} from '@remotion/media';
 import {loadFont} from '@remotion/google-fonts/BricolageGrotesque';
@@ -23,8 +24,13 @@ const mouthOf = (who: string, t: number, pf: number) => (talking(who, t) ? 0.3 +
 
 // Snooze the sloth, crawling on the ground, facing right.
 // awake: 0 = sleepy half-closed eyes (default), 1 = eyes wide open (surprise). look/lookY/brow work when awake.
-export const Snooze: React.FC<{x: number; y: number; scale?: number; reach?: number; mouth?: number; t?: number; awake?: number} & EyeActing> = ({x, y, scale = 1, reach = 0, mouth = 0, t = 0, awake = 0, look, lookY, brow}) => {
+const SNOOZE_RIG: ArmRig = {
+  sh: [40, -40], sh2: [10, -44], face: [124, -76], eye: [130, -86],
+  L: 80, w: 22, hand: 14, color: '#7E6C56', handColor: '#9C8A72',
+};
+export const Snooze: React.FC<{x: number; y: number; scale?: number; reach?: number; mouth?: number; t?: number; awake?: number} & EyeActing & {gesture?: Gesture}> = ({x, y, scale = 1, reach = 0, mouth = 0, t = 0, awake = 0, look, lookY, blink, autoBlink, brow, gesture}) => {
   const sl = lookXY({look, lookY}, 3, 3);
+  const closed = blinkNow({blink, autoBlink}, t, 7);
   const f = `url(#paper${useBoil()})`;
   const fur = '#9C8A72', dark = '#7E6C56', face = '#E8DCC4';
   const arm = reach * 40;
@@ -45,12 +51,13 @@ export const Snooze: React.FC<{x: number; y: number; scale?: number; reach?: num
           <path d="M 132 -86 C 140 -100, 158 -96, 160 -82 C 154 -76, 140 -76, 132 -86 Z" fill="#5a4a3a" />
         </g>
         {/* sleepy half-closed eyes */}
-        {awake > 0.5 ? <>{[110, 148].map((ex) => <g key={ex}><circle cx={ex} cy={-87} r={9} fill="#FFF8EC" /><circle cx={ex + 1 + sl.dx} cy={-87 + sl.dy} r={4.5} fill="#1f1a14" /></g>)}</> : <>
+        {awake > 0.5 && !closed ? <>{[110, 148].map((ex) => <g key={ex}><circle cx={ex} cy={-87} r={9} fill="#FFF8EC" /><circle cx={ex + 1 + sl.dx} cy={-87 + sl.dy} r={4.5} fill="#1f1a14" /></g>)}</> : <>
         <path d="M 102 -86 Q 110 -82 118 -86" stroke="#1f1a14" strokeWidth={4} fill="none" strokeLinecap="round" />
         <path d="M 140 -86 Q 148 -82 156 -86" stroke="#1f1a14" strokeWidth={4} fill="none" strokeLinecap="round" /></>}
         <BrowLine cx={110} cy={-104} w={18} kind={brow} inner={1} sw={3.5} /><BrowLine cx={148} cy={-104} w={18} kind={brow} inner={-1} sw={3.5} />
         <ellipse cx={136} cy={-70} rx={7} ry={5} fill="#3a2e24" />
         {mouth > 0.08 ? <ellipse cx={134} cy={-56} rx={9} ry={2 + mouth * 6} fill="#5a2a22" /> : <path d="M 124 -58 Q 134 -52 144 -58" stroke="#5a4a3a" strokeWidth={3} fill="none" strokeLinecap="round" />}
+        <GestureArms kind={gesture} t={t} rig={SNOOZE_RIG} filter={f} />
         <text x={190} y={-150 - Math.sin(t * 2) * 6} fontSize={40} fontWeight={800} fill="#6b7a8a" fontFamily="sans-serif" opacity={0.7}>z</text>
       </g>
     </svg>

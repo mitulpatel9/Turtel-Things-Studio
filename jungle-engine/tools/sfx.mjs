@@ -21,7 +21,8 @@ export function makeSfx(SR = 48000) {
   const cache = new Map();
   const decode = (rel) => {
     if (cache.has(rel)) return cache.get(rel);
-    const r = spawnSync(ffmpeg, ['-v', 'error', '-i', path.join(ENGINE, rel), '-f', 'f32le', '-ac', '1', '-ar', String(SR), '-'], {maxBuffer: 1 << 28});
+    const full = path.isAbsolute(rel) ? rel : path.join(ENGINE, rel);
+    const r = spawnSync(ffmpeg, ['-v', 'error', '-i', full, '-f', 'f32le', '-ac', '1', '-ar', String(SR), '-'], {maxBuffer: 1 << 28});
     const a = new Float32Array(new Uint8Array(r.stdout).buffer);
     cache.set(rel, a);
     return a;

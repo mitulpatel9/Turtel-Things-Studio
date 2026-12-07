@@ -3,7 +3,15 @@ import {ArmRig, Gesture, GestureArms, gestureArms} from './kit/gestures';
 import {BrowLine, EyeActing, blinkNow, lookXY} from './kit/eyes';
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
+import {noise2D} from '@remotion/noise';
 import {C, useBoil} from './paper';
+
+// Handheld camera drift helper (upgrade P5) using deterministic @remotion/noise.
+export const handheld = (t: number, amt = 1) => ({
+  dx: noise2D('cam-x', t * 0.45, 0) * 9 * amt,
+  dy: noise2D('cam-y', 0, t * 0.45) * 6 * amt,
+  rot: noise2D('cam-r', t * 0.35, 1) * 0.45 * amt,
+});
 
 // ---------- virtual camera ----------
 // Renders a 1920x1080 "world" and frames it into the output (W x H) around (cx, cy) at zoom z.
@@ -26,8 +34,26 @@ export const shotAt = (shots: Shot[], t: number) => {
 
 // ---------- lip-sync ----------
 export type Viseme = 'rest' | 'mbp' | 'mid' | 'open' | 'wide' | 'round' | 'fv';
-// Picks a mouth shape from the letter being spoken, using the word timings from TTS.
-export const visemeAt = (words: any[], who: string, t: number): Viseme => {
+export type MouthShape = 'A' | 'B' | 'C' | 'D' | 'E' | 'F' | 'G' | 'H' | 'X';
+const RHUBARB_MAP: Record<MouthShape, Viseme> = {
+  X: 'rest',
+  A: 'mbp',
+  B: 'mid',
+  C: 'wide',
+  D: 'open',
+  E: 'mid',
+  F: 'round',
+  G: 'fv',
+  H: 'open',
+};
+export const rhubarbToViseme = (s: MouthShape): Viseme => RHUBARB_MAP[s] || 'rest';
+export const mouthShapeAt = (mouths: any[], who: string, t: number): Viseme => {
+  const m = mouths.find((x) => x.who === who && t >= x.s && t <= x.e);
+  return m ? rhubarbToViseme(m.v as MouthShape) : 'rest';
+};
+// Picks a mouth shape from Rhubarb cues if provided, or falls back to TTS word timings.
+export const visemeAt = (words: any[], who: string, t: number, mouths?: any[]): Viseme => {
+  if (mouths?.length) return mouthShapeAt(mouths, who, t);
   const w = words.find((x) => x.who === who && t >= x.s - 0.02 && t <= x.e + 0.02);
   if (!w) return 'rest';
   const letters = w.w.toLowerCase().replace(/[^a-z]/g, '') || 'a';
@@ -40,17 +66,24 @@ export const visemeAt = (words: any[], who: string, t: number): Viseme => {
   if ('iy'.includes(ch)) return 'wide';
   return 'mid';
 };
-const Mouth: React.FC<{v: Viseme; smug?: boolean; x: number; y: number}> = ({v, smug, x, y}) => {
+export const Mouth: React.FC<{v: Viseme; smug?: boolean; x: number; y: number; scale?: number; lineColor?: string}> = ({v, smug, x, y, scale = 1, lineColor = '#3d6b3d'}) => {
   const dark = '#5a2a22', tongue = '#e07a6a';
-  if (v === 'rest') return smug
-    ? <path d={`M ${x - 34} ${y + 4} Q ${x - 4} ${y + 14} ${x + 30} ${y - 10}`} stroke="#3d6b3d" strokeWidth={7} fill="none" strokeLinecap="round" />
-    : <path d={`M ${x - 30} ${y} Q ${x} ${y + 22} ${x + 30} ${y}`} stroke="#3d6b3d" strokeWidth={7} fill="none" strokeLinecap="round" />;
-  if (v === 'mbp') return <path d={`M ${x - 26} ${y + 4} L ${x + 26} ${y + 4}`} stroke="#3d6b3d" strokeWidth={8} strokeLinecap="round" />;
-  if (v === 'fv') return <g><ellipse cx={x} cy={y + 6} rx={22} ry={8} fill={dark} /><rect x={x - 14} y={y - 2} width={28} height={7} rx={3} fill="#fff" /></g>;
-  if (v === 'round') return <g><ellipse cx={x} cy={y + 8} rx={14} ry={18} fill={dark} /><ellipse cx={x} cy={y + 16} rx={8} ry={6} fill={tongue} /></g>;
-  if (v === 'wide') return <g><ellipse cx={x} cy={y + 6} rx={32} ry={11} fill={dark} /><rect x={x - 24} y={y - 4} width={48} height={7} rx={3} fill="#fff" /></g>;
-  if (v === 'open') return <g><ellipse cx={x} cy={y + 10} rx={26} ry={24} fill={dark} /><ellipse cx={x} cy={y + 22} rx={15} ry={9} fill={tongue} /></g>;
-  return <g><ellipse cx={x} cy={y + 6} rx={22} ry={13} fill={dark} /><ellipse cx={x} cy={y + 12} rx={12} ry={5} fill={tongue} /></g>;
+  const inner = v === 'rest'
+    ? (smug
+        ? <path d={`M -34 4 Q -4 14 30 -10`} stroke={lineColor} strokeWidth={7} fill="none" strokeLinecap="round" />
+        : <path d={`M -30 0 Q 0 22 30 0`} stroke={lineColor} strokeWidth={7} fill="none" strokeLinecap="round" />)
+    : v === 'mbp'
+      ? <path d={`M -26 4 L 26 4`} stroke={lineColor} strokeWidth={8} strokeLinecap="round" />
+      : v === 'fv'
+        ? <g><ellipse cx={0} cy={6} rx={22} ry={8} fill={dark} /><rect x={-14} y={-2} width={28} height={7} rx={3} fill="#fff" /></g>
+        : v === 'round'
+          ? <g><ellipse cx={0} cy={8} rx={14} ry={18} fill={dark} /><ellipse cx={0} cy={16} rx={8} ry={6} fill={tongue} /></g>
+          : v === 'wide'
+            ? <g><ellipse cx={0} cy={6} rx={32} ry={11} fill={dark} /><rect x={-24} y={-4} width={48} height={7} rx={3} fill="#fff" /></g>
+            : v === 'open'
+              ? <g><ellipse cx={0} cy={10} rx={26} ry={24} fill={dark} /><ellipse cx={0} cy={22} rx={15} ry={9} fill={tongue} /></g>
+              : <g><ellipse cx={0} cy={6} rx={22} ry={13} fill={dark} /><ellipse cx={0} cy={12} rx={12} ry={5} fill={tongue} /></g>;
+  return scale === 1 ? <g transform={`translate(${x} ${y})`}>{inner}</g> : <g transform={`translate(${x} ${y}) scale(${scale})`}>{inner}</g>;
 };
 
 // ---------- front-facing Turtel ----------

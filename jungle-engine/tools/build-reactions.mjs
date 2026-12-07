@@ -23,7 +23,7 @@ export const VOICES = {
   snooze: ['en-US-GuyNeural', {rate: '-42%', pitch: '-14Hz'}],
   leo: ['en-US-ChristopherNeural', {rate: '-4%', pitch: '-2Hz'}],
   fifi: ['en-GB-LibbyNeural', {rate: '+8%', pitch: '+6Hz'}],
-  coco: ['en-US-DavisNeural', {rate: '-8%', pitch: '-6Hz'}],
+  coco: ['en-US-EricNeural', {rate: '-8%', pitch: '-6Hz'}],
   jaya: ['en-US-AriaNeural', {rate: '+4%', pitch: '-2Hz'}],
   hugo: ['en-US-BrianNeural', {rate: '-12%', pitch: '-10Hz'}],
   ollie: ['en-GB-RyanNeural', {rate: '-6%', pitch: '-4Hz'}],

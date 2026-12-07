@@ -3,6 +3,7 @@
 // Jaya      = side pose, facing right; (x, y) = ground point. `walking` + `t` = walk cycle, `swim` 0..1 = body sinks (draw water in front), `mood`, `mouth` 0..1.
 // JayaFront = front pose for talking close-ups; lip-sync via `viseme`.
 import React from 'react';
+import {ArmRig, Gesture, GestureArms} from '../kit/gestures';
 import {BrowLine, ClosedEye, EyeActing, blinkNow, lookXY} from '../kit/eyes';
 import {C, useBoil} from '../paper';
 import {Viseme} from '../upgrade';
@@ -15,9 +16,18 @@ const Rosette: React.FC<{x: number; y: number; r: number}> = ({x, y, r}) => (
   <g><circle cx={x} cy={y} r={r} fill="none" stroke={SPOT} strokeWidth={4} strokeDasharray={`${r * 1.3} ${r * 0.5}`} /><circle cx={x} cy={y} r={r * 0.35} fill={SPOT} /></g>
 );
 
-export type JayaProps = {x: number; y: number; scale?: number; flip?: boolean; t?: number; mood?: JayaMood; mouth?: number; walking?: boolean; swim?: number; dive?: number} & EyeActing;
+const SIDE_RIG: ArmRig = {
+  sh: [84, -120], sh2: [106, -120], face: [152, -192], eye: [176, -212],
+  L: 86, w: 28, hand: 16, color: FUR, handColor: BELLY, dark: FUR_D,
+};
+const FRONT_RIG: ArmRig = {
+  sh: [90, -140], sh2: [-90, -140], face: [0, -280], eye: [-34, -300], eye2: [34, -300],
+  L: 92, w: 28, hand: 16, color: FUR, handColor: BELLY, front: true,
+};
 
-export const Jaya: React.FC<JayaProps> = ({x, y, scale = 1, flip, t = 0, mood = 'cool', mouth = 0, walking, swim = 0, dive = 0, look, lookY, blink, autoBlink, brow}) => {
+export type JayaProps = {x: number; y: number; scale?: number; flip?: boolean; t?: number; mood?: JayaMood; mouth?: number; walking?: boolean; swim?: number; dive?: number; gesture?: Gesture} & EyeActing;
+
+export const Jaya: React.FC<JayaProps> = ({x, y, scale = 1, flip, t = 0, mood = 'cool', mouth = 0, walking, swim = 0, dive = 0, gesture, look, lookY, blink, autoBlink, brow}) => {
   const f = `url(#paper${useBoil()})`;
   const lk = lookXY({look, lookY}, 4, 3);
   const closed = blinkNow({blink, autoBlink}, t, 7);
@@ -71,13 +81,14 @@ export const Jaya: React.FC<JayaProps> = ({x, y, scale = 1, flip, t = 0, mood = 
           {(mood === 'cool' || mood === 'smug') && <path d="M 163 -212 A 13 13 0 0 1 189 -212 Z" fill={FUR} stroke={C.charcoal} strokeWidth={2} />}
         </>}
         <BrowLine cx={176} cy={-232} w={26} kind={b as any} inner={1} />
+        <GestureArms kind={gesture} t={t} rig={SIDE_RIG} filter={f} />
       </g>
     </svg>
   );
 };
 
 const VIS: Record<Viseme, number> = {rest: 0, mbp: 0, mid: 0.45, open: 0.9, wide: 0.6, round: 0.55, fv: 0.25};
-export const JayaFront: React.FC<{x: number; y: number; scale?: number; t?: number; mood?: JayaMood; viseme?: Viseme; mouth?: number} & EyeActing> = ({x, y, scale = 1, t = 0, mood = 'cool', viseme = 'rest', mouth, look, lookY, blink, autoBlink, brow}) => {
+export const JayaFront: React.FC<{x: number; y: number; scale?: number; t?: number; mood?: JayaMood; viseme?: Viseme; mouth?: number; gesture?: Gesture} & EyeActing> = ({x, y, scale = 1, t = 0, mood = 'cool', viseme = 'rest', mouth, gesture, look, lookY, blink, autoBlink, brow}) => {
   const f = `url(#paper${useBoil()})`;
   const lk = lookXY({look, lookY}, 5, 4);
   const closed = blinkNow({blink, autoBlink}, t, 7);
@@ -112,6 +123,7 @@ export const JayaFront: React.FC<{x: number; y: number; scale?: number; t?: numb
         ))}
         <BrowLine cx={-34} cy={-326} w={30} kind={b as any} inner={1} />
         <BrowLine cx={34} cy={-326} w={30} kind={b as any} inner={-1} />
+        <GestureArms kind={gesture} t={t} rig={FRONT_RIG} filter={f} />
       </g>
     </svg>
   );

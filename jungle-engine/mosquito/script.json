@@ -1,0 +1,463 @@
+{
+ "title": "Jungle Heroes vs the Mosquito King",
+ "voices": {
+  "turtel": [
+   "en-US-AndrewNeural",
+   {
+    "rate": "-6%",
+    "pitch": "-2Hz"
+   }
+  ],
+  "zip": [
+   "en-US-AnaNeural",
+   {
+    "rate": "+18%",
+    "pitch": "+6Hz"
+   }
+  ],
+  "mango": [
+   "en-US-GuyNeural",
+   {
+    "rate": "+10%",
+    "pitch": "+14Hz"
+   }
+  ],
+  "pip": [
+   "en-GB-MaisieNeural",
+   {
+    "rate": "+22%",
+    "pitch": "+12Hz"
+   }
+  ],
+  "ellie": [
+   "en-US-JennyNeural",
+   {
+    "rate": "-10%",
+    "pitch": "-8Hz"
+   }
+  ],
+  "snooze": [
+   "en-US-GuyNeural",
+   {
+    "rate": "-42%",
+    "pitch": "-14Hz"
+   }
+  ],
+  "king": [
+   "en-GB-ThomasNeural",
+   {
+    "rate": "+16%",
+    "pitch": "+28Hz"
+   }
+  ],
+  "queen": [
+   "en-GB-SoniaNeural",
+   {
+    "rate": "+4%",
+    "pitch": "+18Hz"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cold",
+   "dur": 10,
+   "lines": [
+    [
+     "mango",
+     "Ow! Who slapped me?!",
+     1.8
+    ],
+    [
+     "zip",
+     "You did.",
+     4.2
+    ],
+    [
+     "king",
+     "Ha ha! It is I, the MOSQUITO KING!",
+     5.6
+    ]
+   ]
+  },
+  {
+   "id": "intro",
+   "dur": 2.2,
+   "lines": []
+  },
+  {
+   "id": "hq",
+   "dur": 30,
+   "lines": [
+    [
+     "turtel",
+     "Heroes. We have a villain.",
+     0.8
+    ],
+    [
+     "pip",
+     "Where? I don't see anyone.",
+     4.2
+    ],
+    [
+     "king",
+     "Down here! Look DOWN!",
+     7.6
+    ],
+    [
+     "king",
+     "Tonight, at the Big Picnic, I will bite EVERYONE!",
+     11
+    ],
+    [
+     "zip",
+     "That's your whole evil plan?",
+     16.6
+    ],
+    [
+     "king",
+     "It's a BIG plan! For me!",
+     20.2
+    ],
+    [
+     "ellie",
+     "He's the size of a raisin.",
+     23.8
+    ],
+    [
+     "mango",
+     "An itchy raisin.",
+     27
+    ]
+   ]
+  },
+  {
+   "id": "search",
+   "dur": 34,
+   "lines": [
+    [
+     "turtel",
+     "Squad! Find that mosquito!",
+     0.6
+    ],
+    [
+     "zip",
+     "On it! Searching the whole jungle!",
+     3.6
+    ],
+    [
+     "zip",
+     "Checked everywhere! He's gone!",
+     12.6
+    ],
+    [
+     "king",
+     "I'm on your nose.",
+     16.4
+    ],
+    [
+     "zip",
+     "AAAH! Get it off!",
+     19.2
+    ],
+    [
+     "pip",
+     "Bzzz! Bzzz! I'm a mosquito too!",
+     23.2
+    ],
+    [
+     "king",
+     "A new friend? Bzzz!",
+     28
+    ],
+    [
+     "pip",
+     "Nope! Bad idea!",
+     31
+    ]
+   ]
+  },
+  {
+   "id": "banana",
+   "dur": 30,
+   "lines": [
+    [
+     "mango",
+     "Banana Boomerang, GO!",
+     0.8
+    ],
+    [
+     "king",
+     "Missed me!",
+     5.4
+    ],
+    [
+     "mango",
+     "Don't worry. It always comes back.",
+     8.4
+    ],
+    [
+     "mango",
+     "I forgot it always comes back.",
+     15.6
+    ],
+    [
+     "ellie",
+     "My turn! Trunk Tank, water blast!",
+     19.6
+    ],
+    [
+     "zip",
+     "Why is it ALWAYS me?!",
+     26
+    ]
+   ]
+  },
+  {
+   "id": "clap",
+   "dur": 30,
+   "lines": [
+    [
+     "zip",
+     "Super speed CLAP!",
+     0.8
+    ],
+    [
+     "zip",
+     "Got him! I got him!",
+     4.4
+    ],
+    [
+     "pip",
+     "Open your hands. Slowly.",
+     8
+    ],
+    [
+     "king",
+     "Over here, bunny!",
+     11.8
+    ],
+    [
+     "king",
+     "And now, I bite the turtle!",
+     15
+    ],
+    [
+     "king",
+     "OW! Who makes a snack out of ROCK?!",
+     20.6
+    ],
+    [
+     "turtel",
+     "It's a shell. Captain Shell.",
+     25
+    ]
+   ]
+  },
+  {
+   "id": "net",
+   "dur": 28,
+   "lines": [
+    [
+     "turtel",
+     "New plan. A giant net!",
+     0.8
+    ],
+    [
+     "ellie",
+     "I will hold it up high!",
+     4
+    ],
+    [
+     "zip",
+     "I will run it around the picnic!",
+     7.2
+    ],
+    [
+     "mango",
+     "Zip! You wrapped US!",
+     15.4
+    ],
+    [
+     "king",
+     "Ha! Your holes are bigger than me!",
+     19
+    ],
+    [
+     "pip",
+     "Mmmf! Mmmf mmf!",
+     23.6
+    ]
+   ]
+  },
+  {
+   "id": "picnic",
+   "dur": 40,
+   "lines": [
+    [
+     "turtel",
+     "Picnic time. Stay alert, team.",
+     0.8
+    ],
+    [
+     "king",
+     "DINNER IS SERVED!",
+     4.6
+    ],
+    [
+     "mango",
+     "He got my ear!",
+     8.4
+    ],
+    [
+     "ellie",
+     "He got my trunk!",
+     11.2
+    ],
+    [
+     "zip",
+     "He got my EVERYTHING!",
+     14.2
+    ],
+    [
+     "king",
+     "Ha ha! Bite! Bite! Burp.",
+     18.6
+    ],
+    [
+     "pip",
+     "He's too small to catch!",
+     23
+    ],
+    [
+     "turtel",
+     "Retreat! Back to the tree!",
+     27.4
+    ],
+    [
+     "snooze",
+     "Is it picnic time?",
+     33.4
+    ]
+   ]
+  },
+  {
+   "id": "low",
+   "dur": 24,
+   "lines": [
+    [
+     "mango",
+     "We lost. To a raisin.",
+     1
+    ],
+    [
+     "zip",
+     "We can't fight something that tiny.",
+     4.6
+    ],
+    [
+     "ellie",
+     "He's everywhere at once.",
+     9
+    ],
+    [
+     "turtel",
+     "Wait. How does he find us?",
+     13
+    ],
+    [
+     "pip",
+     "Fun fact! Mosquitoes smell the air we breathe out!",
+     16.4
+    ],
+    [
+     "turtel",
+     "Then we need a big breather.",
+     20.6
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "dur": 40,
+   "lines": [
+    [
+     "zip",
+     "Snooze breathes out a LOT.",
+     1.2
+    ],
+    [
+     "turtel",
+     "Snooze, keep sleeping. You're the bait.",
+     5
+    ],
+    [
+     "snooze",
+     "Easiest job ever.",
+     9.4
+    ],
+    [
+     "king",
+     "Mmm! Such big, yummy breath!",
+     15.2
+    ],
+    [
+     "turtel",
+     "Captain Shell uses a shell!",
+     21
+    ],
+    [
+     "king",
+     "Let me out! I'm a KING!",
+     25
+    ],
+    [
+     "ellie",
+     "Fly far away, little king!",
+     30
+    ],
+    [
+     "king",
+     "I'll be back! Bzzz!",
+     33.8
+    ],
+    [
+     "pip",
+     "We did it, Jungle Squad!",
+     37
+    ]
+   ]
+  },
+  {
+   "id": "button",
+   "dur": 16.8,
+   "lines": [
+    [
+     "king",
+     "Fun fact! Boy mosquitoes don't bite. Only GIRLS do!",
+     0.4
+    ],
+    [
+     "zip",
+     "Then who bit us?",
+     5.4
+    ],
+    [
+     "queen",
+     "Hello, darlings. I'm the Queen.",
+     7.8
+    ],
+    [
+     "mango",
+     "RUN!",
+     11.6
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 15,
+   "lines": []
+  }
+ ]
+}

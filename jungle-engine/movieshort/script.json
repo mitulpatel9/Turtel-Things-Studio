@@ -1,0 +1,144 @@
+{
+ "title": "POV: Your Friend Talks During the Movie",
+ "voices": {
+  "turtel": [
+   "en-US-AndrewNeural",
+   {
+    "rate": "-6%",
+    "pitch": "-2Hz"
+   }
+  ],
+  "zip": [
+   "en-US-AnaNeural",
+   {
+    "rate": "+18%",
+    "pitch": "+6Hz"
+   }
+  ],
+  "mango": [
+   "en-US-GuyNeural",
+   {
+    "rate": "+10%",
+    "pitch": "+14Hz"
+   }
+  ],
+  "pip": [
+   "en-GB-MaisieNeural",
+   {
+    "rate": "+22%",
+    "pitch": "+12Hz"
+   }
+  ],
+  "ellie": [
+   "en-US-JennyNeural",
+   {
+    "rate": "-10%",
+    "pitch": "-8Hz"
+   }
+  ],
+  "snooze": [
+   "en-US-GuyNeural",
+   {
+    "rate": "-42%",
+    "pitch": "-14Hz"
+   }
+  ],
+  "king": [
+   "en-GB-ThomasNeural",
+   {
+    "rate": "+16%",
+    "pitch": "+28Hz"
+   }
+  ],
+  "queen": [
+   "en-GB-SoniaNeural",
+   {
+    "rate": "+4%",
+    "pitch": "+18Hz"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "short",
+   "dur": 38,
+   "lines": [
+    [
+     "pip",
+     "Who's that?",
+     0.3
+    ],
+    [
+     "zip",
+     "Shh.",
+     1.6
+    ],
+    [
+     "pip",
+     "Is he the bad guy?",
+     2.8
+    ],
+    [
+     "zip",
+     "Shh!",
+     4.6
+    ],
+    [
+     "pip",
+     "Want some?",
+     8.4
+    ],
+    [
+     "zip",
+     "No. Shh!",
+     9.8
+    ],
+    [
+     "pip",
+     "Oh! I know this part. He falls off a cliff.",
+     11.6
+    ],
+    [
+     "zip",
+     "PIP! Spoiler!",
+     15.6
+    ],
+    [
+     "pip",
+     "Kidding!",
+     17.6
+    ],
+    [
+     "pip",
+     "He falls off a BUILDING.",
+     18.8
+    ],
+    [
+     "zip",
+     "PIIIP!",
+     21.4
+    ],
+    [
+     "zip",
+     "Ooh. Who's that? Is he the bad guy?",
+     28.4
+    ],
+    [
+     "pip",
+     "SHHH!",
+     32.1
+    ],
+    [
+     "mango",
+     "Both of you. SHHH!",
+     32.9
+    ],
+    [
+     "pip",
+     "Wait... who's that?",
+     35.9
+    ]
+   ]
+  }
+ ]
+}

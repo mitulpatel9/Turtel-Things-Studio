@@ -14,11 +14,12 @@ import {spawnSync} from 'node:child_process';
 import ffmpeg from 'ffmpeg-static';
 
 const ENGINE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const ROOT = path.join(ENGINE, 'public/music');
+const ROOTS = [path.join(ENGINE, 'public/music'), 'D:/TurtelAssets/music'];
 const scan = () => {
   const out = {};
   const walk = (d) => { if (!fs.existsSync(d)) return; for (const f of fs.readdirSync(d)) { const p = path.join(d, f); if (fs.statSync(p).isDirectory()) walk(p); else if (/\.(wav|mp3|ogg|m4a)$/i.test(f)) out[f.replace(/\.[^.]+$/, '')] = p; } };
-  walk(ROOT); return out;
+  for (const r of ROOTS) walk(r);
+  return out;
 };
 export function makeMusic(SR = 48000) {
   const files = scan(); const cache = new Map();

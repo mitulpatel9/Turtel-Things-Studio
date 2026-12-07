@@ -1,0 +1,332 @@
+[
+ {
+  "id": "1",
+  "who": "mango",
+  "text": "Ow! Who slapped me?!"
+ },
+ {
+  "id": "2",
+  "who": "zip",
+  "text": "You did."
+ },
+ {
+  "id": "3",
+  "who": "king",
+  "text": "Ha ha! It is I, the MOSQUITO KING!"
+ },
+ {
+  "id": "4",
+  "who": "turtel",
+  "text": "Heroes. We have a villain."
+ },
+ {
+  "id": "5",
+  "who": "pip",
+  "text": "Where? I don't see anyone."
+ },
+ {
+  "id": "6",
+  "who": "king",
+  "text": "Down here! Look DOWN!"
+ },
+ {
+  "id": "7",
+  "who": "king",
+  "text": "Tonight, at the Big Picnic, I will bite EVERYONE!"
+ },
+ {
+  "id": "8",
+  "who": "zip",
+  "text": "That's your whole evil plan?"
+ },
+ {
+  "id": "9",
+  "who": "king",
+  "text": "It's a BIG plan! For me!"
+ },
+ {
+  "id": "10",
+  "who": "ellie",
+  "text": "He's the size of a raisin."
+ },
+ {
+  "id": "11",
+  "who": "mango",
+  "text": "An itchy raisin."
+ },
+ {
+  "id": "12",
+  "who": "turtel",
+  "text": "Squad! Find that mosquito!"
+ },
+ {
+  "id": "13",
+  "who": "zip",
+  "text": "On it! Searching the whole jungle!"
+ },
+ {
+  "id": "14",
+  "who": "zip",
+  "text": "Checked everywhere! He's gone!"
+ },
+ {
+  "id": "15",
+  "who": "king",
+  "text": "I'm on your nose."
+ },
+ {
+  "id": "16",
+  "who": "zip",
+  "text": "AAAH! Get it off!"
+ },
+ {
+  "id": "17",
+  "who": "pip",
+  "text": "Bzzz! Bzzz! I'm a mosquito too!"
+ },
+ {
+  "id": "18",
+  "who": "king",
+  "text": "A new friend? Bzzz!"
+ },
+ {
+  "id": "19",
+  "who": "pip",
+  "text": "Nope! Bad idea!"
+ },
+ {
+  "id": "20",
+  "who": "mango",
+  "text": "Banana Boomerang, GO!"
+ },
+ {
+  "id": "21",
+  "who": "king",
+  "text": "Missed me!"
+ },
+ {
+  "id": "22",
+  "who": "mango",
+  "text": "Don't worry. It always comes back."
+ },
+ {
+  "id": "23",
+  "who": "mango",
+  "text": "I forgot it always comes back."
+ },
+ {
+  "id": "24",
+  "who": "ellie",
+  "text": "My turn! Trunk Tank, water blast!"
+ },
+ {
+  "id": "25",
+  "who": "zip",
+  "text": "Why is it ALWAYS me?!"
+ },
+ {
+  "id": "26",
+  "who": "zip",
+  "text": "Super speed CLAP!"
+ },
+ {
+  "id": "27",
+  "who": "zip",
+  "text": "Got him! I got him!"
+ },
+ {
+  "id": "28",
+  "who": "pip",
+  "text": "Open your hands. Slowly."
+ },
+ {
+  "id": "29",
+  "who": "king",
+  "text": "Over here, bunny!"
+ },
+ {
+  "id": "30",
+  "who": "king",
+  "text": "And now, I bite the turtle!"
+ },
+ {
+  "id": "31",
+  "who": "king",
+  "text": "OW! Who makes a snack out of ROCK?!"
+ },
+ {
+  "id": "32",
+  "who": "turtel",
+  "text": "It's a shell. Captain Shell."
+ },
+ {
+  "id": "33",
+  "who": "turtel",
+  "text": "New plan. A giant net!"
+ },
+ {
+  "id": "34",
+  "who": "ellie",
+  "text": "I will hold it up high!"
+ },
+ {
+  "id": "35",
+  "who": "zip",
+  "text": "I will run it around the picnic!"
+ },
+ {
+  "id": "36",
+  "who": "mango",
+  "text": "Zip! You wrapped US!"
+ },
+ {
+  "id": "37",
+  "who": "king",
+  "text": "Ha! Your holes are bigger than me!"
+ },
+ {
+  "id": "38",
+  "who": "pip",
+  "text": "Mmmf! Mmmf mmf!"
+ },
+ {
+  "id": "39",
+  "who": "turtel",
+  "text": "Picnic time. Stay alert, team."
+ },
+ {
+  "id": "40",
+  "who": "king",
+  "text": "DINNER IS SERVED!"
+ },
+ {
+  "id": "41",
+  "who": "mango",
+  "text": "He got my ear!"
+ },
+ {
+  "id": "42",
+  "who": "ellie",
+  "text": "He got my trunk!"
+ },
+ {
+  "id": "43",
+  "who": "zip",
+  "text": "He got my EVERYTHING!"
+ },
+ {
+  "id": "44",
+  "who": "king",
+  "text": "Ha ha! Bite! Bite! Burp."
+ },
+ {
+  "id": "45",
+  "who": "pip",
+  "text": "He's too small to catch!"
+ },
+ {
+  "id": "46",
+  "who": "turtel",
+  "text": "Retreat! Back to the tree!"
+ },
+ {
+  "id": "47",
+  "who": "snooze",
+  "text": "Is it picnic time?"
+ },
+ {
+  "id": "48",
+  "who": "mango",
+  "text": "We lost. To a raisin."
+ },
+ {
+  "id": "49",
+  "who": "zip",
+  "text": "We can't fight something that tiny."
+ },
+ {
+  "id": "50",
+  "who": "ellie",
+  "text": "He's everywhere at once."
+ },
+ {
+  "id": "51",
+  "who": "turtel",
+  "text": "Wait. How does he find us?"
+ },
+ {
+  "id": "52",
+  "who": "pip",
+  "text": "Fun fact! Mosquitoes smell the air we breathe out!"
+ },
+ {
+  "id": "53",
+  "who": "turtel",
+  "text": "Then we need a big breather."
+ },
+ {
+  "id": "54",
+  "who": "zip",
+  "text": "Snooze breathes out a LOT."
+ },
+ {
+  "id": "55",
+  "who": "turtel",
+  "text": "Snooze, keep sleeping. You're the bait."
+ },
+ {
+  "id": "56",
+  "who": "snooze",
+  "text": "Easiest job ever."
+ },
+ {
+  "id": "57",
+  "who": "king",
+  "text": "Mmm! Such big, yummy breath!"
+ },
+ {
+  "id": "58",
+  "who": "turtel",
+  "text": "Captain Shell uses a shell!"
+ },
+ {
+  "id": "59",
+  "who": "king",
+  "text": "Let me out! I'm a KING!"
+ },
+ {
+  "id": "60",
+  "who": "ellie",
+  "text": "Fly far away, little king!"
+ },
+ {
+  "id": "61",
+  "who": "king",
+  "text": "I'll be back! Bzzz!"
+ },
+ {
+  "id": "62",
+  "who": "pip",
+  "text": "We did it, Jungle Squad!"
+ },
+ {
+  "id": "63",
+  "who": "king",
+  "text": "Fun fact! Boy mosquitoes don't bite. Only GIRLS do!"
+ },
+ {
+  "id": "64",
+  "who": "zip",
+  "text": "Then who bit us?"
+ },
+ {
+  "id": "65",
+  "who": "queen",
+  "text": "Hello, darlings. I'm the Queen."
+ },
+ {
+  "id": "66",
+  "who": "mango",
+  "text": "RUN!"
+ }
+]

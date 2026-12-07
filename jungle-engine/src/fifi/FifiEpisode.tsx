@@ -299,8 +299,7 @@ export const FifiEpisode: React.FC = () => {
           scale={0.82}
           t={tc}
           mouth={zMouth}
-          shock={tc > 275 ? 1 : 0}
-          surprised={tc > 64 && tc < 94 ? 1 : 0}
+          shock={tc > 275 ? 1 : tc > 64 && tc < 94 ? 0.8 : 0}
           brow={tc > 14 && tc < 20 ? 'worried' : undefined}
           autoBlink
         />
@@ -312,7 +311,7 @@ export const FifiEpisode: React.FC = () => {
           scale={0.82}
           t={tc}
           mouth={mMouth}
-          surprised={tc > 280 && tc < 295 ? 1 : 0}
+          shock={tc > 280 && tc < 295 ? 1 : 0}
           autoBlink
         />
 
@@ -408,7 +407,7 @@ export const FifiEpisodeThumb: React.FC = () => {
       </svg>
 
       <Turtel x={300} y={960} scale={1.15} t={0} brow="happy" />
-      <Zip x={690} y={940} scale={1.3} surprised={1} brow="worried" />
+      <Zip x={690} y={940} scale={1.3} shock={1} brow="worried" />
       <Fifi x={1350} y={930} scale={1.55} mood="proud" wingUp={0.7} brow="up" />
 
       <svg style={{position: 'absolute', inset: 0, width: 1920, height: 1080}}>

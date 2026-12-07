@@ -1,0 +1,573 @@
+{
+ "title": "Superhero Movie Night in the Jungle",
+ "voices": {
+  "turtel": [
+   "en-US-AndrewNeural",
+   {
+    "rate": "-6%",
+    "pitch": "-2Hz"
+   }
+  ],
+  "zip": [
+   "en-US-AnaNeural",
+   {
+    "rate": "+18%",
+    "pitch": "+6Hz"
+   }
+  ],
+  "mango": [
+   "en-US-GuyNeural",
+   {
+    "rate": "+10%",
+    "pitch": "+14Hz"
+   }
+  ],
+  "pip": [
+   "en-GB-MaisieNeural",
+   {
+    "rate": "+22%",
+    "pitch": "+12Hz"
+   }
+  ],
+  "ellie": [
+   "en-US-JennyNeural",
+   {
+    "rate": "-10%",
+    "pitch": "-8Hz"
+   }
+  ],
+  "snooze": [
+   "en-US-GuyNeural",
+   {
+    "rate": "-42%",
+    "pitch": "-14Hz"
+   }
+  ],
+  "king": [
+   "en-GB-ThomasNeural",
+   {
+    "rate": "+16%",
+    "pitch": "+28Hz"
+   }
+  ],
+  "queen": [
+   "en-GB-SoniaNeural",
+   {
+    "rate": "+4%",
+    "pitch": "+18Hz"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "cold",
+   "dur": 10,
+   "lines": [
+    [
+     "pip",
+     "I didn't say anything!",
+     2.8
+    ],
+    [
+     "mango",
+     "Your popcorn did.",
+     4.9
+    ],
+    [
+     "pip",
+     "Okay. Who's that? Is he bad?",
+     6.3
+    ]
+   ]
+  },
+  {
+   "id": "intro",
+   "dur": 2.2,
+   "lines": []
+  },
+  {
+   "id": "plan",
+   "dur": 26,
+   "lines": [
+    [
+     "turtel",
+     "Squad! Big news!",
+     0.6
+    ],
+    [
+     "turtel",
+     "The Mega Squad movie comes out tonight!",
+     2.6
+    ],
+    [
+     "zip",
+     "YES! Can we watch it?",
+     6.2
+    ],
+    [
+     "turtel",
+     "We'll make our own jungle cinema.",
+     8.6
+    ],
+    [
+     "ellie",
+     "We need a screen, a light, snacks and seats.",
+     11.6
+    ],
+    [
+     "pip",
+     "And talking! Lots of talking!",
+     15.8
+    ],
+    [
+     "zip",
+     "NO talking, Pip!",
+     18.6
+    ],
+    [
+     "pip",
+     "Quiet talking?",
+     20.6
+    ],
+    [
+     "mango",
+     "Zero talking.",
+     22.6
+    ]
+   ]
+  },
+  {
+   "id": "screen",
+   "dur": 30,
+   "lines": [
+    [
+     "mango",
+     "Leave the screen to me!",
+     0.6
+    ],
+    [
+     "zip",
+     "Mango? Where did you go?",
+     7.4
+    ],
+    [
+     "mango",
+     "Mmmf! I'm IN the screen!",
+     9.8
+    ],
+    [
+     "ellie",
+     "A screen, not a costume.",
+     13.2
+    ],
+    [
+     "turtel",
+     "Perfect! Wait... there's a hole.",
+     15.6
+    ],
+    [
+     "mango",
+     "Now it has a face!",
+     18.8
+    ],
+    [
+     "pip",
+     "Best movie ever. Five stars.",
+     21
+    ],
+    [
+     "turtel",
+     "Ellie, patch it with a leaf.",
+     23.8
+    ],
+    [
+     "mango",
+     "Hey! I'm still in here!",
+     26.6
+    ]
+   ]
+  },
+  {
+   "id": "light",
+   "dur": 30,
+   "lines": [
+    [
+     "turtel",
+     "Now we need a light.",
+     0.6
+    ],
+    [
+     "pip",
+     "Fireflies! They glow!",
+     2.6
+    ],
+    [
+     "zip",
+     "Super speed! Be right back!",
+     5
+    ],
+    [
+     "zip",
+     "Got a jar full!",
+     9.6
+    ],
+    [
+     "ellie",
+     "Zip... those are bees.",
+     11.8
+    ],
+    [
+     "zip",
+     "Oh. Hi, bees.",
+     14
+    ],
+    [
+     "mango",
+     "Why is it always bees?!",
+     19.2
+    ],
+    [
+     "zip",
+     "Try number two!",
+     21.8
+    ],
+    [
+     "turtel",
+     "Fireflies! Well done, Zip.",
+     24.2
+    ],
+    [
+     "pip",
+     "Hi, little glowy friends!",
+     27.3
+    ]
+   ]
+  },
+  {
+   "id": "snacks",
+   "dur": 30,
+   "lines": [
+    [
+     "ellie",
+     "Snacks! I brought corn.",
+     0.4
+    ],
+    [
+     "zip",
+     "Corn isn't popcorn.",
+     3.5
+    ],
+    [
+     "ellie",
+     "It needs heat.",
+     5.2
+    ],
+    [
+     "zip",
+     "I can run around it really fast!",
+     6.8
+    ],
+    [
+     "pip",
+     "It's raining popcorn!",
+     16.6
+    ],
+    [
+     "mango",
+     "Where did it all go?",
+     19.6
+    ],
+    [
+     "turtel",
+     "Snooze ate all of it.",
+     22
+    ],
+    [
+     "snooze",
+     "Mmm... more please.",
+     24.4
+    ]
+   ]
+  },
+  {
+   "id": "seats",
+   "dur": 28,
+   "lines": [
+    [
+     "turtel",
+     "Everyone, take a seat!",
+     0.6
+    ],
+    [
+     "zip",
+     "Ellie! We can't see!",
+     3.6
+    ],
+    [
+     "ellie",
+     "Oh! Sorry!",
+     6
+    ],
+    [
+     "mango",
+     "Now I see half an ear.",
+     8.8
+    ],
+    [
+     "ellie",
+     "I'll lie down.",
+     11.2
+    ],
+    [
+     "pip",
+     "Now there's a trunk in the movie.",
+     13.8
+    ],
+    [
+     "turtel",
+     "Ellie, sit at the back.",
+     16.8
+    ],
+    [
+     "ellie",
+     "But then I'm alone back there.",
+     19
+    ],
+    [
+     "turtel",
+     "Not alone. We'll sit on you!",
+     21.6
+    ],
+    [
+     "zip",
+     "Best seats in the jungle!",
+     25
+    ]
+   ]
+  },
+  {
+   "id": "movie",
+   "dur": 40,
+   "lines": [
+    [
+     "pip",
+     "Ooh! Who's that?",
+     2.4
+    ],
+    [
+     "zip",
+     "Shh! The hero.",
+     4.2
+    ],
+    [
+     "pip",
+     "Is he strong? He looks strong.",
+     6.3
+    ],
+    [
+     "mango",
+     "Pip! Shh!",
+     8.9
+    ],
+    [
+     "pip",
+     "Who's the guy with horns?",
+     11
+    ],
+    [
+     "turtel",
+     "The villain. Shh.",
+     13
+    ],
+    [
+     "pip",
+     "I bet that's his brother.",
+     16.6
+    ],
+    [
+     "zip",
+     "Wait... it IS his brother!",
+     19.6
+    ],
+    [
+     "mango",
+     "Pip, did you see this already?!",
+     22.4
+    ],
+    [
+     "pip",
+     "No! I just talk a lot.",
+     25
+    ],
+    [
+     "ellie",
+     "Then please talk a little less.",
+     27.6
+    ],
+    [
+     "pip",
+     "Okay. Talking less. Starting... now.",
+     30.4
+    ],
+    [
+     "pip",
+     "Is it over? Who wins?",
+     35
+    ]
+   ]
+  },
+  {
+   "id": "low",
+   "dur": 24,
+   "lines": [
+    [
+     "zip",
+     "No, no, NO! The lights!",
+     1
+    ],
+    [
+     "mango",
+     "The fireflies went home!",
+     4.2
+    ],
+    [
+     "ellie",
+     "Right before the big ending.",
+     6.4
+    ],
+    [
+     "zip",
+     "We'll never know who wins.",
+     9.2
+    ],
+    [
+     "turtel",
+     "Hmm. Maybe we can know.",
+     12.4
+    ],
+    [
+     "turtel",
+     "Pip. You guessed everything so far.",
+     15
+    ],
+    [
+     "pip",
+     "I DID guess everything!",
+     18.4
+    ],
+    [
+     "turtel",
+     "So tell us the ending.",
+     20.6
+    ]
+   ]
+  },
+  {
+   "id": "payoff",
+   "dur": 44,
+   "lines": [
+    [
+     "pip",
+     "Okay! The hero stands up...",
+     1
+    ],
+    [
+     "pip",
+     "The villain laughs!",
+     4.4
+    ],
+    [
+     "mango",
+     "Mwa ha ha!",
+     6.6
+    ],
+    [
+     "pip",
+     "The hero runs SUPER fast!",
+     9.8
+    ],
+    [
+     "pip",
+     "Then a GIANT appears!",
+     13.2
+    ],
+    [
+     "ellie",
+     "Hello. I'm the giant.",
+     15.6
+    ],
+    [
+     "pip",
+     "The giant helps the hero!",
+     18.6
+    ],
+    [
+     "pip",
+     "And the brothers hug. The end!",
+     21.4
+    ],
+    [
+     "zip",
+     "Wait! The real movie is back!",
+     27.4
+    ],
+    [
+     "mango",
+     "It's the SAME ending!",
+     30.3
+    ],
+    [
+     "turtel",
+     "Pip, you're the best talker in the jungle.",
+     33
+    ],
+    [
+     "pip",
+     "So I can talk during the next movie?",
+     36.6
+    ],
+    [
+     "zip",
+     "NO!",
+     40.2
+    ]
+   ]
+  },
+  {
+   "id": "button",
+   "dur": 20.8,
+   "lines": [
+    [
+     "zip",
+     "Wait! There's more after the end!",
+     0.6
+    ],
+    [
+     "king",
+     "Bzzz! Did you miss me?",
+     4.6
+    ],
+    [
+     "mango",
+     "NOT HIM!",
+     7.6
+    ],
+    [
+     "king",
+     "I'll be back. In part two!",
+     9.6
+    ],
+    [
+     "snooze",
+     "Is the movie... starting?",
+     12.6
+    ]
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 15,
+   "lines": []
+  }
+ ]
+}

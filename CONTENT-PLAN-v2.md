@@ -113,11 +113,11 @@ What looked weak in Day 1, Day 2 and the first Shorts, and the fix for each, mos
 | Sun 13 Dec | **Who Ate the Last Mango?** (mystery) | The Twist: Leo Was Sleepwalking | ✅ made (Main + Short) |
 | Mon 14 Dec | **Turtel Discovers a Superpower?!** | Captain Shell's Origin in 30 Seconds | ✅ made (Main + Short) |
 | Tue 15 Dec | **If Jungle Animals Were Superheroes** (rides Avengers: Doomsday; ORIGINAL heroes only) | The Speedy Rabbit Is TOO Fast | ✅ made (Main + Short) |
-| Wed 16 Dec | **Superhero Training Day** | Mango Tries a Superhero Landing | IN PROGRESS – Claude |
-| Thu 17 Dec | **Jungle Heroes vs the Mosquito King** | POV: The Villain's Plan Is Tiny | To do |
-| Fri 18 Dec | **Superhero Movie Night in the Jungle** (Avengers: Doomsday release day) | POV: Your Friend Talks During the Movie | To do |
-| Sat 19 Dec | **New Friend: Hugo the Hippo** (the "rock" from the Waterfall episode) | This Rock Has Eyes… Again | To do |
-| Sun 20 Dec | **Decorating the Jungle Christmas Tree** | Zip Decorates in 3 Seconds | To do |
+| Wed 16 Dec | **Superhero Training Day** | Mango Tries a Superhero Landing | ✅ made (Main + Short) |
+| Thu 17 Dec | **Jungle Heroes vs the Mosquito King** | POV: The Villain's Plan Is Tiny | ✅ made (Main + Short) |
+| Fri 18 Dec | **Superhero Movie Night in the Jungle** (Avengers: Doomsday release day) | POV: Your Friend Talks During the Movie | ✅ made (Main + Short) |
+| Sat 19 Dec | **New Friend: Hugo the Hippo** (the "rock" from the Waterfall episode) | This Rock Has Eyes… Again | ✅ made (Main + Short) |
+| Sun 20 Dec | **Decorating the Jungle Christmas Tree** | Zip Decorates in 3 Seconds | ✅ made (Main + Short) |
 | Mon 21 Dec | **Jungle Secret Santa** | Mango's Secret Santa Gift (it's a mango) | To do |
 | Tue 22 Dec | **Snooze Waits Up for Santa** (Ollie the owl keeps watch) | Snooze vs Staying Awake | To do |
 | Wed 23 Dec | **The Christmas Lights Disaster** | POV: Who Tangled the Lights? | To do |
@@ -141,6 +141,21 @@ What looked weak in Day 1, Day 2 and the first Shorts, and the fix for each, mos
 | Penny | penguin | tourist from the cold, always too hot | en-AU-NatashaNeural, rate +12%, pitch +8Hz | Sun 27 Dec |
 
 Each new animal needs a side pose and a front pose, at least 5 expressions (happy, shocked, angry, sad, smug), a walk or hop cycle and lip-sync mouth shapes, all in the same paper-cutout style. Test each voice once before using it.
+
+### Running jokes & catchphrases (Upgrade E1 — use 1–2 per episode)
+| Character | Signature catchphrase / running gag |
+|---|---|
+| **Turtel** | *"Slow and steady…"* (while everyone else is panicking) |
+| **Zip** | Hides his secret middle name **"Gerald"**; boasts *"Already done!"* before checking |
+| **Mango** | *"Not my fault!"* / blames wind, gravity, or *"a mysterious jungle breeze"* |
+| **Pip** | Live-reports everything to her **"three followers"** (one of whom is Snooze's snore) |
+| **Ellie** | *"I'm an elephant, not a lift!"* / refuses stairs smaller than a boulder |
+| **Snooze** | Measuring every nap *"since Tuesday"* / arriving 3 scenes after everyone walked away |
+| **Leo** | *"The King does NOT panic!"* (immediately panics at tiny things like butterflies) |
+| **Fifi** | Strike-a-pose *"Obviously fabulous"* (even while failing hide-and-seek) |
+| **Coco** | *"Please don't mind the teeth!"* (while handing out snacks gently) |
+| **Jaya** | *"No splash, no style!"* (treats every puddle like an Olympic pool) |
+| **Hugo** | *"I'm a hippo, not a rock!"* (until someone tries to sit on him again) |
 
 ### Trend research (30 Nov 2026)
 - Swapped: the Mango heist was dropped (too close to Wed 2 "Who Took the Snacks?"). Ellie/Leo moved to Fri 4. Sun 6 is now a "two versions of the same thing" split, a top Shorts format in the 24 Nov 2026 weekly roundup ([mellow.world](https://www.mellow.world/hub/blog/trends-this-week)).

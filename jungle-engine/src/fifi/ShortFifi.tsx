@@ -118,7 +118,7 @@ export const ShortFifi: React.FC = () => {
           scale={1.05}
           t={tc}
           mouth={mMouth}
-          surprised={tc > 25 ? 1 : 0}
+          shock={tc > 25 ? 1 : 0}
           autoBlink
         />
 

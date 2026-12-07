@@ -16,10 +16,11 @@ type TurtelProps = {
   t?: number;
   sad?: number;
   gear?: number;           // 0..1 'Action Turtel' outfit: headband, vest, gloves, glowing rim
-} & EyeActing;
+} & EyeActing & {gesture?: Gesture};
 
 // Paper-cutout Turtel, side view, facing right. (x, y) is the ground point under the shell.
-export const Turtel: React.FC<TurtelProps> = ({x, y, scale = 1, stepFrame = 0, walking, mouth = 0, blink, surprised = 0, wave = 0, squash = 0, glasses, t = 0, sad = 0, gear = 0, look, lookY, autoBlink, brow}) => {
+export const Turtel: React.FC<TurtelProps> = ({x, y, scale = 1, stepFrame = 0, walking, mouth = 0, blink, surprised = 0, wave = 0, squash = 0, glasses, t = 0, sad = 0, gear = 0, look, lookY, autoBlink, brow, gesture}) => {
+  const tRig: ArmRig = {sh: [110, -48], sh2: [-30, -48], face: [188, -128], eye: [208, -138], L: 88, w: 32, hand: 18, color: C.skin, dark: C.skinDark};
   const tEye = lookXY({look, lookY}, 6, 5);
   const tBlink = blinkNow({blink, autoBlink}, t, 0);
   const boil = useBoil();
@@ -119,6 +120,7 @@ export const Turtel: React.FC<TurtelProps> = ({x, y, scale = 1, stepFrame = 0, w
           {leg(-60, 0, false)}
           {leg(80, Math.PI, false, -wave * 115 + (wave > 0.5 ? Math.sin(t * 14) * 12 : 0))}
         </g>
+        <GestureArms kind={gesture} t={t} rig={tRig} filter={f} />
         {gear > 0 && (
           <g opacity={Math.min(1, gear * 2)} filter={f}>
             <rect x={-82} y={-22} width={46} height={18} rx={6} fill="#2B2340" transform={`translate(${walking ? Math.cos(ph) * 10 : 0} ${walking ? -Math.max(0, Math.sin(ph)) * 16 : 0})`} />
